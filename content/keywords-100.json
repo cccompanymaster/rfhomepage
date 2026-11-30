@@ -813,6 +813,18 @@
       "kw": "자동완성 마케팅",
       "slug": "autocomplete-marketing-risk",
       "cluster": "marketing"
+    },
+    {
+      "n": 134,
+      "kw": "네이버 SEO",
+      "slug": "naver-seo-homepage",
+      "cluster": "marketing"
+    },
+    {
+      "n": 135,
+      "kw": "네이버 마케팅",
+      "slug": "naver-marketing-channel-map",
+      "cluster": "marketing"
     }
   ]
 }
