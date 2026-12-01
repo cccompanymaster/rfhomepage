@@ -6,7 +6,23 @@
     <atom:link href="https://noahhomepage.co.kr/columns/feed.xml" rel="self" type="application/rss+xml" />
     <description>홈페이지 제작 비용·업종별 제작·SEO·운영까지 정리한 칼럼</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>스마트스토어 마케팅·광고 시작하기 — 상품 정보, 단골, 광고 순서로</title>
+      <link>https://noahhomepage.co.kr/columns/smartstore-marketing-start</link>
+      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/smartstore-marketing-start</guid>
+      <description>스마트스토어를 연 뒤 무엇부터 할지 정리했습니다. 네이버 쇼핑 검색이 보는 세 가지, 상품명·카테고리 정리, 알림받기·쿠폰으로 단골 만들기, 쇼핑검색광고와 외부 유입, 하지 말아야 할 것까지.</description>
+      <category>온라인 마케팅</category>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>스마트스토어 리뷰, 정직하게 늘리는 법 — 요청하는 때, 혜택 주는 법, 하면 안 되는 것</title>
+      <link>https://noahhomepage.co.kr/columns/smartstore-review-honest</link>
+      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/smartstore-review-honest</guid>
+      <description>스마트스토어 리뷰를 정직하게 늘리는 방법을 정리했습니다. 리뷰를 부탁하는 때와 방법, 혜택을 주는 원칙, 체험단 리뷰의 대가 표시, 가구매·빈 박스 후기로 제재받은 실제 사례, 나쁜 리뷰에 답하는 법까지.</description>
+      <category>온라인 마케팅</category>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>홈페이지를 네이버에 잘 보이게 — 네이버 SEO, 검색 화면에서 홈페이지가 서는 자리부터</title>
       <link>https://noahhomepage.co.kr/columns/naver-seo-homepage</link>
@@ -308,22 +324,6 @@
       <link>https://noahhomepage.co.kr/columns/cheap-homepage</link>
       <guid isPermaLink="true">https://noahhomepage.co.kr/columns/cheap-homepage</guid>
       <description>저렴한 홈페이지 제작이 가능한 이유와 방식별 장단점을 비교합니다. 가격이 낮아도 꼭 확인해야 할 5가지 조건과, &#x27;싼 게 비지떡&#x27;을 피하는 판단 기준을 정리했습니다.</description>
-      <category>비용·견적</category>
-      <pubDate>Wed, 19 Aug 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>반응형 홈페이지 제작 비용, 일반 홈페이지와 뭐가 얼마나 다를까</title>
-      <link>https://noahhomepage.co.kr/columns/responsive-cost</link>
-      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/responsive-cost</guid>
-      <description>반응형 홈페이지 제작 비용이 따로 책정되는 이유를 설명합니다. 반응형과 적응형의 차이, 비용이 올라가는 구간, 견적서에서 반응형 포함 여부를 확인하는 방법을 정리했습니다.</description>
-      <category>비용·견적</category>
-      <pubDate>Wed, 19 Aug 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>쇼핑몰 제작 비용 — 임대형과 독립몰, 구조부터 알아야 안 놀란다</title>
-      <link>https://noahhomepage.co.kr/columns/shop-cost</link>
-      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/shop-cost</guid>
-      <description>쇼핑몰 제작 비용을 임대형과 독립몰로 나눠 설명합니다. 초기 제작비 외에 결제(PG) 수수료, 호스팅, 운영비까지 쇼핑몰 특유의 비용 구조를 소상공인 관점에서 정리했습니다.</description>
       <category>비용·견적</category>
       <pubDate>Wed, 19 Aug 2026 09:00:00 +0900</pubDate>
     </item>

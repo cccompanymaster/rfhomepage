@@ -825,6 +825,18 @@
       "kw": "네이버 마케팅",
       "slug": "naver-marketing-channel-map",
       "cluster": "marketing"
+    },
+    {
+      "n": 136,
+      "kw": "스마트스토어 마케팅",
+      "slug": "smartstore-marketing-start",
+      "cluster": "marketing"
+    },
+    {
+      "n": 137,
+      "kw": "스마트스토어 리뷰",
+      "slug": "smartstore-review-honest",
+      "cluster": "marketing"
     }
   ]
 }
