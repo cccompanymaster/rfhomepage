@@ -837,6 +837,18 @@
       "kw": "스마트스토어 리뷰",
       "slug": "smartstore-review-honest",
       "cluster": "marketing"
+    },
+    {
+      "n": 138,
+      "kw": "네이버 쇼핑라이브",
+      "slug": "naver-shopping-live-basics",
+      "cluster": "marketing"
+    },
+    {
+      "n": 139,
+      "kw": "네이버 클립",
+      "slug": "naver-clip-store-promo",
+      "cluster": "marketing"
     }
   ]
 }

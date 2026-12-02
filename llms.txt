@@ -73,7 +73,7 @@
 - [홈페이지 예약 기능, 직접 만들까 네이버 예약을 붙일까](https://noahhomepage.co.kr/columns/booking-system): 방법별·업종별 비교
 - [제작 과정·자주 묻는 질문](https://noahhomepage.co.kr/process#faq): 포함 항목, 수정 범위, 호스팅·도메인
 
-## 홈페이지 제작 칼럼 (137편)
+## 홈페이지 제작 칼럼 (139편)
 
 - [칼럼 전체](https://noahhomepage.co.kr/columns/)
 - [비용·견적](https://noahhomepage.co.kr/columns/topic/cost): 제작비 구성, 견적 비교 기준
@@ -89,6 +89,8 @@
 
 ### 최근 칼럼
 
+- [네이버 클립, 가게 홍보에 쓸 수 있을까 — 장소 태그로 플레이스와 잇는 법](https://noahhomepage.co.kr/columns/naver-clip-store-promo): 쓸 수 있습니다.
+- [네이버 쇼핑라이브 기본 — 작은 스토어가 첫 방송 전에 알아 둘 것](https://noahhomepage.co.kr/columns/naver-shopping-live-basics): 스마트스토어 판매자는 일정 등급(새싹) 이상이면 직접 방송할 수 있다고 안내돼 왔습니다.
 - [스마트스토어 리뷰, 정직하게 늘리는 법 — 요청하는 때, 혜택 주는 법, 하면 안 되는 것](https://noahhomepage.co.kr/columns/smartstore-review-honest): 배송이 끝난 뒤 실제 구매자에게 리뷰를 부탁하고, 혜택은 별점과 상관없이 같게 주며, 받은 리뷰에 답하는 것이 기본입니다.
 - [스마트스토어 마케팅·광고 시작하기 — 상품 정보, 단골, 광고 순서로](https://noahhomepage.co.kr/columns/smartstore-marketing-start): 상품명·카테고리·상세 정보를 검색에 맞게 정리하는 것이 먼저입니다.
 - [소상공인 네이버 마케팅, 채널별 지도 — 무료부터 광고까지 무엇을 어떤 순서로](https://noahhomepage.co.kr/columns/naver-marketing-channel-map): 무료인 스마트플레이스 등록과 정보 정리가 먼저입니다.
@@ -97,5 +99,3 @@
 - [카페·맘카페 마케팅의 규칙 — 카페 운영 규칙과 광고법, 두 겹을 지키는 법](https://noahhomepage.co.kr/columns/cafe-marketing-rules): 카페 규칙이 허용하는 게시판에서, 업체라는 사실을 밝히고 올리면 됩니다.
 - [바이럴 마케팅 대행, 무엇을 사는 건가 — 견적서에서 '광고 아닌 척'을 걸러 내는 법](https://noahhomepage.co.kr/columns/viral-marketing-agency-risk): 보통 블로그·카페·SNS·커뮤니티에 우리 가게 이야기가 퍼지도록 글을 올려 줍니다.
 - [네이버 브랜드 커넥트란 — 작은 가게·스마트스토어가 창작자와 협업하는 네 가지 방법](https://noahhomepage.co.kr/columns/naver-brand-connect): 네이버가 운영하는 사업자와 창작자(인플루언서·블로거) 협업 플랫폼입니다.
-- [인플루언서 마케팅, 작은 가게는 어떻게 할까 — 네이버 인플루언서와 협업 전에 정할 것](https://noahhomepage.co.kr/columns/influencer-marketing-naver): 할 수 있지만 팔로워 수보다 우리 동네·업종 손님이 실제로 보는 채널인지가 중요합니다.
-- [사장님이 직접 하는 네이버 블로그 마케팅 — 시작 순서와 글감 20개](https://noahhomepage.co.kr/columns/owner-naver-blog-start): 가게 이름으로 블로그를 하나 만들고, 손님이 자주 묻는 질문과 메뉴·가격·오시는 길부터 한 편씩 쓰세요.
