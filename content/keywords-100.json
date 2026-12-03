@@ -849,6 +849,18 @@
       "kw": "네이버 클립",
       "slug": "naver-clip-store-promo",
       "cluster": "marketing"
+    },
+    {
+      "n": 140,
+      "kw": "병원 마케팅",
+      "slug": "hospital-marketing-ad-rules",
+      "cluster": "marketing"
+    },
+    {
+      "n": 141,
+      "kw": "학원 마케팅",
+      "slug": "academy-marketing-start",
+      "cluster": "marketing"
     }
   ]
 }
