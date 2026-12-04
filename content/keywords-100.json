@@ -861,6 +861,18 @@
       "kw": "학원 마케팅",
       "slug": "academy-marketing-start",
       "cluster": "marketing"
+    },
+    {
+      "n": 142,
+      "kw": "식당 마케팅",
+      "slug": "restaurant-marketing-start",
+      "cluster": "marketing"
+    },
+    {
+      "n": 143,
+      "kw": "플레이스 마케팅",
+      "slug": "place-marketing-agency-check",
+      "cluster": "marketing"
     }
   ]
 }
