@@ -6,7 +6,23 @@
     <atom:link href="https://noahhomepage.co.kr/columns/feed.xml" rel="self" type="application/rss+xml" />
     <description>홈페이지 제작 비용·업종별 제작·SEO·운영까지 정리한 칼럼</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>구글 상위노출 대행, 무엇을 해 주고 무엇은 약속할 수 없나 — 구글이 밝힌 기준으로 고르기</title>
+      <link>https://noahhomepage.co.kr/columns/google-seo-agency-check</link>
+      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/google-seo-agency-check</guid>
+      <description>구글 상위노출(SEO) 대행이 정상적으로 해 줄 수 있는 일과 약속할 수 없는 일을 정리했습니다. 2026년 6월 구글이 새로 낸 외부 SEO 업체 안내, 스팸 정책에 걸리는 제안, 상담 때 물어볼 질문까지.</description>
+      <category>온라인 마케팅</category>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>AI 상위노출(AEO·GEO) 대행, 무엇을 사는 건가 — &#x27;AI 답변에 우리 가게가 나오게&#x27; 상품 고르는 법</title>
+      <link>https://noahhomepage.co.kr/columns/ai-seo-agency-check</link>
+      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/ai-seo-agency-check</guid>
+      <description>AEO·GEO라 불리는 AI 상위노출 대행이 실제로 하는 일을 정리했습니다. 구글·OpenAI가 밝힌 기준, 2026년 6월 구글이 AEO·GEO 서비스에 대해 낸 주의, &#x27;AI 노출 점수&#x27;를 볼 때 주의할 점, 상품을 고를 때 물어볼 것까지.</description>
+      <category>온라인 마케팅</category>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>식당 마케팅, 무엇부터 할까 — 플레이스·리뷰·SNS 순서와 가격·원산지 표시</title>
       <link>https://noahhomepage.co.kr/columns/restaurant-marketing-start</link>
@@ -310,22 +326,6 @@
       <description>홈페이지에 예약 기능을 직접 만들지, 네이버 예약 같은 외부 도구를 연결할지 비용·관리·업종별로 비교했습니다. 동네 가게라면 대부분 직접 만들 필요가 없습니다.</description>
       <category>제작 방식 비교</category>
       <pubDate>Fri, 30 Oct 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>20만원으로 홈페이지 만들 수 있을까? 되는 것과 안 되는 것</title>
-      <link>https://noahhomepage.co.kr/columns/homepage-200k</link>
-      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/homepage-200k</guid>
-      <description>20만원대 홈페이지 제작이 가능한 구조와 그 가격에 기대할 수 있는 범위, 따로 드는 비용을 정리했습니다. 노아홈페이지의 실제 포함·불포함 항목을 기준으로 설명합니다.</description>
-      <category>비용·견적</category>
-      <pubDate>Fri, 09 Oct 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>1인 사업자도 홈페이지가 필요할까? 판단 기준과 최소 구성</title>
-      <link>https://noahhomepage.co.kr/columns/solo-business-homepage</link>
-      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/solo-business-homepage</guid>
-      <description>혼자 일하는 사업자에게 홈페이지가 필요한 경우와 아직 없어도 되는 경우를 나눠 봤습니다. 필요하다면 무엇을 얼마나 만들면 되는지 최소 구성도 함께 정리했습니다.</description>
-      <category>제작 가이드</category>
-      <pubDate>Fri, 09 Oct 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>

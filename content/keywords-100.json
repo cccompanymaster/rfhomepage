@@ -873,6 +873,18 @@
       "kw": "플레이스 마케팅",
       "slug": "place-marketing-agency-check",
       "cluster": "marketing"
+    },
+    {
+      "n": 144,
+      "kw": "구글 상위노출",
+      "slug": "google-seo-agency-check",
+      "cluster": "marketing"
+    },
+    {
+      "n": 145,
+      "kw": "AI 상위노출",
+      "slug": "ai-seo-agency-check",
+      "cluster": "marketing"
     }
   ]
 }
