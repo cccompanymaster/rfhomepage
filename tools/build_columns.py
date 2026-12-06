@@ -254,17 +254,18 @@ def load_all():
 
 
 def related(art, all_cols):
-    same = [a for a in all_cols if a['cluster'] == art['cluster'] and a['slug'] != art['slug']]
-    other = [a for a in all_cols if a['cluster'] != art['cluster']]
-    idx = art['n']
-    picks = [same[(idx + i) % len(same)] for i in range(min(3, len(same)))] if same else []
-    if other:
-        picks.append(other[(idx * 7) % len(other)])
-    seen, res = set(), []
-    for p in picks:
-        if p['slug'] not in seen:
-            seen.add(p['slug']); res.append(p)
-    return res[:4]
+    # Stable ties keep a new article from reshuffling the whole archive.
+    import hashlib
+    def terms(a):
+        return set(re.findall(r'[가-힣A-Za-z0-9]{2,}', (a['kw'] + ' ' + a['title']).lower())) - {'홈페이지', '제작'}
+    query = terms(art)
+    def rank(a):
+        tie = hashlib.sha256((art['slug'] + '/' + a['slug']).encode()).digest()
+        return (-len(query & terms(a)), tie)
+    pool = [a for a in all_cols if a['slug'] != art['slug']]
+    same = sorted((a for a in pool if a['cluster'] == art['cluster']), key=rank)
+    other = sorted((a for a in pool if a['cluster'] != art['cluster']), key=rank)
+    return (same[:3] + other[:1] + same[3:] + other[1:])[:4]
 
 
 def build_article(art, all_cols, slugset, by_cluster):
@@ -829,9 +830,13 @@ def update_sitemap(cols):
     sm = open(p, encoding='utf-8').read()
     sm = re.sub(r'\s*<url><loc>https://noahhomepage\.co\.kr/columns[^<]*</loc>.*?</url>', '', sm)
     today = max((a['updated'] for a in cols), default=date.today().isoformat())
+    # The front page reflects new posts as its topic counts change.
+    sm = re.sub(r'(<loc>https://noahhomepage\.co\.kr/</loc><lastmod>)([^<]+)',
+                lambda m: m[1] + max(m[2], max(a['date'] for a in cols)), sm)
     add = [f'  <url><loc>{SITE}/columns/</loc><lastmod>{today}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>']
     for cl in [k for k in CLUSTERS if any(a['cluster'] == k for a in cols)]:   # 글이 있는 주제 허브만
-        add.append(f'  <url><loc>{SITE}/columns/topic/{cl}</loc><lastmod>{today}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>')
+        topic_date = max(a['updated'] for a in cols if a['cluster'] == cl)
+        add.append(f'  <url><loc>{SITE}/columns/topic/{cl}</loc><lastmod>{topic_date}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>')
     for a in cols:
         add.append(f'  <url><loc>{SITE}/columns/{a["slug"]}</loc><lastmod>{a["updated"]}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>')
     sm = sm.replace('</urlset>', '\n'.join(add) + '\n</urlset>')
@@ -846,6 +851,10 @@ def sync_counts(cols):
     p = os.path.join(ROOT, 'index.html')
     s = open(p, encoding='utf-8').read()
     s2 = re.sub(r'칼럼 \d+편 전체 보기', f'칼럼 {n}편 전체 보기', s)
+    for cl in CLUSTERS:
+        count = sum(a['cluster'] == cl for a in cols)
+        link = rf'(<a href="/columns/topic/{re.escape(cl)}" class="hub-link">\s*<span class="hub-n">)\d+편'
+        s2 = re.sub(link, lambda m: m[1] + f'{count}편', s2)
     if s2 != s:
         open(p, 'w', encoding='utf-8').write(s2)
     p = os.path.join(ROOT, 'llms.txt')

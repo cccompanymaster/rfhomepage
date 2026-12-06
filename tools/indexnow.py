@@ -28,7 +28,6 @@ HOST = 'noahhomepage.co.kr'
 SITE = f'https://{HOST}'
 KEY = 'd1ebd682684f953fad9c2a85b7c238bf'
 ENDPOINTS = ['https://api.indexnow.org/indexnow', 'https://searchadvisor.naver.com/indexnow']
-PRIMARY = ENDPOINTS[0]
 
 
 def sitemap_urls(since=None):
@@ -63,11 +62,19 @@ def changed_urls(base, head):
                                cwd=ROOT, check=True, capture_output=True, text=True).stdout.split()
     except subprocess.CalledProcessError as e:
         sys.exit(f'✗ git diff 실패: {e.stderr.strip()}')
+    # A rotation of suggested links alone is not a new publication.
+    def primary(ref, name):
+        raw = subprocess.check_output(['git', 'show', f'{ref}:{name}'], cwd=ROOT)
+        return re.sub(rb'<div class="rel grid [^"]+">.*?</div>', b'', raw, flags=re.S)
+    existing = set(subprocess.check_output(['git','ls-tree','-r','--name-only',base,'columns'],
+                                           cwd=ROOT, text=True).splitlines())
     listed = set(sitemap_urls())
     urls = []
     for n in names:
         u = file_to_url(n)
         if u and u in listed and u not in urls:
+            if n in existing and re.fullmatch(r'columns/[a-z0-9-]+\.html', n) and primary(base, n) == primary(head, n):
+                continue
             urls.append(u)
     return urls
 
@@ -75,19 +82,20 @@ def changed_urls(base, head):
 def submit(urls):
     body = json.dumps({'host': HOST, 'key': KEY, 'keyLocation': f'{SITE}/{KEY}.txt',
                        'urlList': urls[:10000]}).encode()
-    ok_primary = False
+    accepted = set()
     for ep in ENDPOINTS:
         req = urllib.request.Request(ep, data=body, headers={'Content-Type': 'application/json; charset=utf-8'})
         try:
             with urllib.request.urlopen(req, timeout=20) as r:
                 print(f'✓ {ep}  {r.status}  ({len(urls)}개)')
-                ok_primary |= ep == PRIMARY
+                if r.status in (200, 202):
+                    accepted.add(ep)
         except urllib.error.HTTPError as e:
             # 200·202 = 접수, 403 = 키 파일 확인 실패(배포 전), 422 = 도메인/키 불일치, 429 = 너무 잦음
             print(f'✗ {ep}  {e.code} {e.reason}')
         except Exception as e:
             print(f'✗ {ep}  {e}')
-    return ok_primary
+    return accepted == set(ENDPOINTS)
 
 
 def main():
