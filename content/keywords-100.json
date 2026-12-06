@@ -885,6 +885,18 @@
       "kw": "AI 상위노출",
       "slug": "ai-seo-agency-check",
       "cluster": "marketing"
+    },
+    {
+      "n": 146,
+      "kw": "팝업 배너",
+      "slug": "homepage-popup-banner",
+      "cluster": "ops"
+    },
+    {
+      "n": 147,
+      "kw": "고객 후기",
+      "slug": "homepage-customer-reviews",
+      "cluster": "ops"
     }
   ]
 }

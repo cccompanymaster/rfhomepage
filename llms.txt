@@ -73,7 +73,7 @@
 - [홈페이지 예약 기능, 직접 만들까 네이버 예약을 붙일까](https://noahhomepage.co.kr/columns/booking-system): 방법별·업종별 비교
 - [제작 과정·자주 묻는 질문](https://noahhomepage.co.kr/process#faq): 포함 항목, 수정 범위, 호스팅·도메인
 
-## 홈페이지 제작 칼럼 (145편)
+## 홈페이지 제작 칼럼 (147편)
 
 - [칼럼 전체](https://noahhomepage.co.kr/columns/)
 - [비용·견적](https://noahhomepage.co.kr/columns/topic/cost): 제작비 구성, 견적 비교 기준
@@ -89,6 +89,8 @@
 
 ### 최근 칼럼
 
+- [홈페이지에 고객 후기 올릴 때 지킬 것 — 표시, 숨기지 않기, 동의, AI 가상 후기](https://noahhomepage.co.kr/columns/homepage-customer-reviews): 실제 고객의 후기를 동의를 받아 원문 그대로 올리면 됩니다.
+- [홈페이지 팝업 배너, 언제 쓰고 어떻게 만들까 — 모바일에서 손님을 쫓지 않는 법](https://noahhomepage.co.kr/columns/homepage-popup-banner): 휴무·이벤트·가격 변경처럼 지금 꼭 알릴 것에 짧게 쓰면 괜찮습니다.
 - [AI 상위노출(AEO·GEO) 대행, 무엇을 사는 건가 — 'AI 답변에 우리 가게가 나오게' 상품 고르는 법](https://noahhomepage.co.kr/columns/ai-seo-agency-check): AI가 읽고 인용하기 쉬운 구조와 콘텐츠를 다듬는 작업을 사는 것이지, 인용 자체를 사는 것은 아닙니다.
 - [구글 상위노출 대행, 무엇을 해 주고 무엇은 약속할 수 없나 — 구글이 밝힌 기준으로 고르기](https://noahhomepage.co.kr/columns/google-seo-agency-check): 대행사는 키워드 분석, 페이지 구조·속도·메타 개선, 콘텐츠 보강을 해 줄 수 있지만 순위는 약속할 수 없습니다.
 - [플레이스 마케팅 대행 맡기기 전 확인할 것 — 정상 업무, 계정 권한, 계약서](https://noahhomepage.co.kr/columns/place-marketing-agency-check): 맡길 수 있지만 사진·소개글 정비, 플레이스 광고 운영처럼 정상 업무인지 먼저 확인하세요.
@@ -97,5 +99,3 @@
 - [병원·치과·피부과 마케팅과 의료광고 규칙 — 체험단·후기가 위험한 이유부터](https://noahhomepage.co.kr/columns/hospital-marketing-ad-rules): 위험합니다.
 - [네이버 클립, 가게 홍보에 쓸 수 있을까 — 장소 태그로 플레이스와 잇는 법](https://noahhomepage.co.kr/columns/naver-clip-store-promo): 쓸 수 있습니다.
 - [네이버 쇼핑라이브 기본 — 작은 스토어가 첫 방송 전에 알아 둘 것](https://noahhomepage.co.kr/columns/naver-shopping-live-basics): 스마트스토어 판매자는 일정 등급(새싹) 이상이면 직접 방송할 수 있다고 안내돼 왔습니다.
-- [스마트스토어 리뷰, 정직하게 늘리는 법 — 요청하는 때, 혜택 주는 법, 하면 안 되는 것](https://noahhomepage.co.kr/columns/smartstore-review-honest): 배송이 끝난 뒤 실제 구매자에게 리뷰를 부탁하고, 혜택은 별점과 상관없이 같게 주며, 받은 리뷰에 답하는 것이 기본입니다.
-- [스마트스토어 마케팅·광고 시작하기 — 상품 정보, 단골, 광고 순서로](https://noahhomepage.co.kr/columns/smartstore-marketing-start): 상품명·카테고리·상세 정보를 검색에 맞게 정리하는 것이 먼저입니다.

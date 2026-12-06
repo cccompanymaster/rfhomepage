@@ -6,7 +6,23 @@
     <atom:link href="https://noahhomepage.co.kr/columns/feed.xml" rel="self" type="application/rss+xml" />
     <description>홈페이지 제작 비용·업종별 제작·SEO·운영까지 정리한 칼럼</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 05 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>홈페이지 팝업 배너, 언제 쓰고 어떻게 만들까 — 모바일에서 손님을 쫓지 않는 법</title>
+      <link>https://noahhomepage.co.kr/columns/homepage-popup-banner</link>
+      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/homepage-popup-banner</guid>
+      <description>홈페이지 팝업 배너를 써도 되는 때와 피할 때, 구글이 말하는 &#x27;방해형 팝업&#x27;, 모바일에서 거슬리지 않게 만드는 조건, 팝업 대신 쓸 수 있는 방법까지 정리했습니다.</description>
+      <category>운영·유지보수</category>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>홈페이지에 고객 후기 올릴 때 지킬 것 — 표시, 숨기지 않기, 동의, AI 가상 후기</title>
+      <link>https://noahhomepage.co.kr/columns/homepage-customer-reviews</link>
+      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/homepage-customer-reviews</guid>
+      <description>홈페이지에 고객 후기를 올릴 때 지킬 것을 정리했습니다. 대가를 준 후기의 표시, 불만 후기를 숨겼다가 제재받은 사례와 2026년 사용후기 정보공개 제도, 고객 동의, AI 가상인물 표시 의무, 병원·학원처럼 따로 조심할 업종까지.</description>
+      <category>운영·유지보수</category>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>구글 상위노출 대행, 무엇을 해 주고 무엇은 약속할 수 없나 — 구글이 밝힌 기준으로 고르기</title>
       <link>https://noahhomepage.co.kr/columns/google-seo-agency-check</link>
@@ -309,22 +325,6 @@
       <guid isPermaLink="true">https://noahhomepage.co.kr/columns/kakao-share-preview</guid>
       <description>홈페이지를 고쳤는데 카카오톡으로 링크를 보내면 예전 이미지와 제목이 나올 때 확인할 순서를 정리했습니다. 공유 디버거 캐시 초기화와 이미지 주소 바꾸기까지.</description>
       <category>운영·유지보수</category>
-      <pubDate>Fri, 30 Oct 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>www 붙이면 홈페이지가 안 열릴 때 — 원인 3가지와 해결 순서</title>
-      <link>https://noahhomepage.co.kr/columns/www-not-working</link>
-      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/www-not-working</guid>
-      <description>주소 앞에 www를 붙이면 홈페이지가 안 열리거나 보안 경고가 뜰 때 원인과 해결 순서를 정리했습니다. 대표 주소 정하기, DNS, 인증서, 301 리다이렉트까지.</description>
-      <category>운영·유지보수</category>
-      <pubDate>Fri, 30 Oct 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>홈페이지 예약 기능, 직접 만들까 네이버 예약을 붙일까</title>
-      <link>https://noahhomepage.co.kr/columns/booking-system</link>
-      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/booking-system</guid>
-      <description>홈페이지에 예약 기능을 직접 만들지, 네이버 예약 같은 외부 도구를 연결할지 비용·관리·업종별로 비교했습니다. 동네 가게라면 대부분 직접 만들 필요가 없습니다.</description>
-      <category>제작 방식 비교</category>
       <pubDate>Fri, 30 Oct 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
