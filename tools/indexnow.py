@@ -80,14 +80,18 @@ def changed_urls(base, head):
 
 
 def submit(urls):
-    body = json.dumps({'host': HOST, 'key': KEY, 'keyLocation': f'{SITE}/{KEY}.txt',
-                       'urlList': urls[:10000]}).encode()
     accepted = set()
     for ep in ENDPOINTS:
+        # Naver returns 422 "Invalid urls" for the bare homepage alone.
+        targets = urls[:10000]
+        if ep == 'https://searchadvisor.naver.com/indexnow' and targets == [SITE + '/']:
+            targets.append(SITE + '/columns/')
+        body = json.dumps({'host': HOST, 'key': KEY, 'keyLocation': f'{SITE}/{KEY}.txt',
+                           'urlList': targets}).encode()
         req = urllib.request.Request(ep, data=body, headers={'Content-Type': 'application/json; charset=utf-8'})
         try:
             with urllib.request.urlopen(req, timeout=20) as r:
-                print(f'✓ {ep}  {r.status}  ({len(urls)}개)')
+                print(f'✓ {ep}  {r.status}  ({len(targets)}개)')
                 if r.status in (200, 202):
                     accepted.add(ep)
         except urllib.error.HTTPError as e:

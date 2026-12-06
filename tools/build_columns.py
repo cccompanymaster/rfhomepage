@@ -855,6 +855,11 @@ def sync_counts(cols):
         count = sum(a['cluster'] == cl for a in cols)
         link = rf'(<a href="/columns/topic/{re.escape(cl)}" class="hub-link">\s*<span class="hub-n">)\d+편'
         s2 = re.sub(link, lambda m: m[1] + f'{count}편', s2)
+    recent = sorted(cols, key=lambda a: (a['date'], a['n']), reverse=True)[:3]
+    rows = [f'          <li><a class="tap-link" href="/columns/{a["slug"]}">{esc(a["title"])}</a></li>' for a in recent]
+    links = '\n'.join(['<!-- recent-columns -->', '      <h3 class="mt-8 mb-3 text-lg font-bold">최근 칼럼</h3>',
+                       '      <ul class="space-y-3 text-sm">', *rows, '      </ul>', '      <!-- /recent-columns -->'])
+    s2 = re.sub(r'<!-- recent-columns -->.*?<!-- /recent-columns -->', lambda _: links, s2, flags=re.S)
     if s2 != s:
         open(p, 'w', encoding='utf-8').write(s2)
     p = os.path.join(ROOT, 'llms.txt')
