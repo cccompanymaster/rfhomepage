@@ -692,14 +692,30 @@ def build_index(cols):
         const slice = list.slice((page - 1) * PER, page * PER);
 
         $('#count').textContent = list.length ? `총 ${{list.length}}편 · ${{page}}/${{pages}} 페이지` : '';
-        $('#grid').innerHTML = slice.length ? slice.map(c => `
-          <a class="card" href="/columns/${{c.slug}}">
-            <span class="cat">${{c.cat}}</span>
-            <h3>${{c.title}}</h3>
-            <p>${{c.desc}}</p>
-            <p class="meta">${{c.date.replace(/-/g, '.')}} · 약 ${{c.readMin}}분</p>
-          </a>`).join('')
-          : `<p class="sm:col-span-2 lg:col-span-3 text-center py-20" style="color:var(--text-quiet)">검색 결과가 없습니다. 다른 키워드로 찾아보세요.</p>`;
+        const grid = $('#grid');
+        grid.replaceChildren();
+        if (!slice.length) {{
+          const empty = document.createElement('p');
+          empty.className = 'sm:col-span-2 lg:col-span-3 text-center py-20';
+          empty.style.color = 'var(--text-quiet)';
+          empty.textContent = '검색 결과가 없습니다. 다른 키워드로 찾아보세요.';
+          grid.append(empty);
+        }}
+        for (const c of slice) {{
+          const card = document.createElement('a');
+          card.className = 'card';
+          card.href = '/columns/' + encodeURIComponent(c.slug);
+          const meta = c.date.replace(/-/g, '.') + ' · 약 ' + c.readMin + '분';
+          for (const [tag, cls, value] of [
+            ['span', 'cat', c.cat], ['h3', '', c.title], ['p', '', c.desc], ['p', 'meta', meta],
+          ]) {{
+            const el = document.createElement(tag);
+            el.className = cls;
+            el.textContent = value;
+            card.append(el);
+          }}
+          grid.append(card);
+        }}
 
         let p = '';
         if (pages > 1) {{
