@@ -930,6 +930,13 @@ def main():
     if '--og' in sys.argv:
         n = build_og_images(cols)
         print(f'✓ OG 이미지 {n}장')
+
+    # 관리자 화면(/admin) 데이터 — 실패해도 칼럼 발행은 막지 않음
+    try:
+        import build_admin
+        build_admin.main()
+    except Exception as e:  # noqa: BLE001
+        print(f'  주의 관리자 데이터를 만들지 못함: {e}')
     return cols
 
 

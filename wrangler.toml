@@ -4,7 +4,14 @@ compatibility_date = "2024-11-01"
 # 이 프로젝트는 정적 HTML 사이트입니다.
 # Workers Static Assets로 배포 — 빌드 단계 없이 파일을 그대로 업로드.
 # https://developers.cloudflare.com/workers/static-assets/
+#
+# 관리자 화면(/admin)만 작은 워커(worker/index.js)가 비밀번호를 확인한 뒤 보여 줍니다.
+# 나머지 주소는 예전처럼 정적 파일이 그대로 나갑니다 (run_worker_first 가 /admin 만 워커로 보냄).
+# 비밀번호는 저장소가 아니라 Cloudflare 대시보드의 비밀 값 ADMIN_PASSWORD — ADMIN_SETUP.md 참고.
+main = "worker/index.js"
 
 [assets]
 directory = "."
+binding = "ASSETS"
 not_found_handling = "404-page"
+run_worker_first = ["/admin", "/admin/*"]

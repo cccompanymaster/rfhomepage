@@ -30,6 +30,8 @@ node_modules/
 content/
 tools/
 scripts/
+# 관리자 워커 코드·데이터 — 정적 파일로 올리지 않고 워커 안에만 묶음
+worker/
 _workspace/
 package.json
 package-lock.json

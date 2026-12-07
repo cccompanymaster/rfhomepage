@@ -33,7 +33,8 @@
    - 칼럼 수(홈 "칼럼 N편")와 llms.txt 칼럼 구역은 `build_columns.py`가 자동으로 맞춥니다.
 7. **대기열 표시** — `content/column-queue.md`에서 쓴 줄을 `발행 YYYY-MM-DD /columns/<slug>`로
 8. **올리기** — 이 작업으로 바뀐 파일만 커밋:
-   `content/columns/batch-13.json content/keywords-100.json content/column-queue.md columns/ sitemap.xml llms.txt index.html`
+   `content/columns/batch-13.json content/keywords-100.json content/column-queue.md columns/ sitemap.xml llms.txt index.html worker/admin-data.json`
+   (`worker/admin-data.json`은 관리자 화면 /admin 데이터 — build_columns.py가 자동으로 만듭니다)
    (+ build_assets가 바꾼 캐시 버전만 있는 파일). 커밋 후 `git push -u origin claude/homepage-reference-designs-SXEMC`, 네트워크 오류면 2·4·8·16초 간격으로 최대 4번 재시도.
    - 푸시되면 Cloudflare가 배포하고 GitHub Actions의 IndexNow가 새 글을 검색엔진에 알립니다.
 9. **보고** — 한국어로 짧게: 오늘 2편 제목과 주소(https://noahhomepage.co.kr/columns/<slug>), 확인한 주요 출처, 남은 대기 주제 수, 문제가 있었다면 그 내용.
