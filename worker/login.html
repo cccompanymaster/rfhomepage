@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>로그인 · NOAH 관리자</title>
+<link rel="stylesheet" href="/assets/fonts/pretendard/pretendard.css">
+<style>
+:root { --bg: #f6f5f2; --ink: #16181d; --sub: #5b6270; --line: #e4e2dc; --brand: #e8431a; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--bg); color: var(--ink);
+  font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  font-size: 15px; line-height: 1.6; padding: 24px 16px; }
+.card { width: 100%; max-width: 380px; background: #fff; border: 1px solid var(--line); border-radius: 14px;
+  box-shadow: 0 1px 2px rgba(20,20,30,.05), 0 8px 28px rgba(20,20,30,.06); padding: 28px 24px; }
+.logo { font-weight: 800; letter-spacing: -.02em; font-size: 18px; margin: 0 0 4px; }
+.logo b { color: var(--brand); }
+p.sub { color: var(--sub); margin: 0 0 20px; font-size: 14px; }
+label { display: block; font-size: 13px; color: var(--sub); margin-bottom: 6px; }
+input[type=password] { width: 100%; font: inherit; padding: 11px 12px; border: 1px solid var(--line); border-radius: 10px; }
+input[type=password]:focus { outline: 2px solid var(--ink); outline-offset: 1px; }
+button { width: 100%; margin-top: 14px; font: inherit; font-weight: 700; padding: 11px 12px; border-radius: 10px;
+  border: 0; background: var(--ink); color: #fff; cursor: pointer; }
+button:hover { background: #2a2d35; }
+.err { background: #fdeee8; color: #a3300f; border-radius: 10px; padding: 9px 12px; font-size: 14px; margin: 0 0 14px; }
+.foot { color: var(--sub); font-size: 12px; margin: 16px 0 0; }
+</style>
+</head>
+<body>
+<main class="card">
+  <h1 class="logo">NOAH <b>관리자</b></h1>
+  <p class="sub">칼럼 대기 주제와 원고를 보려면 비밀번호를 입력하세요.</p>
+  {{MESSAGE}}
+  <form method="post" action="/admin/login">
+    <label for="pw">관리자 비밀번호</label>
+    <input id="pw" name="password" type="password" autocomplete="current-password" required autofocus>
+    <button type="submit">로그인</button>
+  </form>
+  <p class="foot">로그인은 8시간 동안, 또는 브라우저를 닫을 때까지 유지됩니다. 같이 쓰는 컴퓨터에서는 다 보고 나서 '로그아웃'을 눌러 주세요.</p>
+</main>
+</body>
+</html>

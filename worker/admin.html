@@ -28,6 +28,9 @@ header.top .wrap { display: flex; align-items: center; gap: 16px; min-height: 56
 .top .meta { color: #b8bcc6; font-size: 13px; margin-left: auto; }
 .top a.site { color: #fff; font-size: 13px; text-decoration: none; border: 1px solid #3a3e48; border-radius: 999px; padding: 4px 12px; }
 .top a.site:hover { border-color: #fff; }
+.top form.out { margin: 0; }
+.top form.out button { color: #fff; background: transparent; font-size: 13px; border: 1px solid #3a3e48; border-radius: 999px; padding: 4px 12px; cursor: pointer; }
+.top form.out button:hover { border-color: #fff; }
 
 .stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin: 24px 0 8px; }
 .stat { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; box-shadow: var(--shadow); }
@@ -135,6 +138,7 @@ footer.foot { color: var(--mute); font-size: 12px; padding: 28px 0 40px; }
     <span class="logo">NOAH <b>관리자</b> · 칼럼</span>
     <span class="meta" id="gen">불러오는 중…</span>
     <a class="site" href="/columns/" target="_blank" rel="noopener">사이트 칼럼 목록 ↗</a>
+    <form class="out" method="post" action="/admin/logout"><button type="submit">로그아웃</button></form>
   </div>
 </header>
 
@@ -426,7 +430,11 @@ footer.foot { color: var(--mute); font-size: 12px; padding: 28px 0 40px; }
   window.addEventListener('hashchange', route);
 
   fetch('/admin/data.json', { credentials: 'same-origin', cache: 'no-store' })
-    .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function (r) {
+      if (r.status === 401) { location.replace('/admin/'); throw new Error('로그인이 끝났습니다'); }
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    })
     .then(function (d) {
       D = d;
       renderStats();
