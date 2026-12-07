@@ -897,6 +897,18 @@
       "kw": "고객 후기",
       "slug": "homepage-customer-reviews",
       "cluster": "ops"
+    },
+    {
+      "n": 148,
+      "kw": "저작권 경고장",
+      "slug": "copyright-warning-letter",
+      "cluster": "guide"
+    },
+    {
+      "n": 149,
+      "kw": "웹 접근성",
+      "slug": "web-accessibility-small-business",
+      "cluster": "guide"
     }
   ]
 }
