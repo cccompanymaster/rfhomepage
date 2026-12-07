@@ -80,8 +80,8 @@ jobs:
           # 로그인 화면이 실제로 나오는지 (관리자 화면 대신)
           if curl -s -A "$UA" --max-time 20 "$SITE/admin/" | grep -q 'name="password"'; then
             echo "로그인 화면: 나옴"
-          elif curl -s -A "$UA" --max-time 20 "$SITE/admin/" | grep -q '관리자 비밀번호가 아직 설정되지 않았습니다'; then
-            echo "로그인 화면: 비밀번호 미설정(503) — 화면은 잠겨 있음"
+          elif curl -s -A "$UA" --max-time 20 "$SITE/admin/" | grep -q '이 화면은 잠겨 있습니다'; then
+            echo "::warning::관리자 비밀번호(ADMIN_PASSWORD)가 Cloudflare에 없거나 12자 미만 — 화면은 잠겨 있어 아무도 들어갈 수 없음"
           else
             echo "::error::/admin/ 에서 로그인 화면이 보이지 않습니다"; fail=1
           fi

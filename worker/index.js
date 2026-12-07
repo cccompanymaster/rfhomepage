@@ -42,6 +42,12 @@ function loginPage(message, status = 401) {
   const m = message ? `<p class="err" role="alert">${message}</p>` : '';
   return page(LOGIN.replace('{{MESSAGE}}', m), status);
 }
+function locked(why) {
+  const box = `<div class="locked" role="alert"><strong>이 화면은 잠겨 있습니다.</strong><br>${why}<br>`
+    + 'Cloudflare → Workers &amp; Pages → rfhomepage → Settings → Variables and Secrets에서 '
+    + '<b>Type: Secret</b>, 이름 <code>ADMIN_PASSWORD</code>, 12자 이상 값을 넣고 배포하면 로그인할 수 있습니다. (안내: 저장소의 ADMIN_SETUP.md)</div>';
+  return page(LOGIN.replace('{{MESSAGE}}', '').replace(/<form[\s\S]*?<\/form>/, box), 503);
+}
 function redirect(to, extra = {}) {
   return new Response(null, { status: 303, headers: { Location: to, ...NO_INDEX, ...extra } });
 }
@@ -106,8 +112,12 @@ export default {
     if (!isAdmin) return env.ASSETS.fetch(request);
 
     if (!env.ADMIN_PASSWORD || env.ADMIN_PASSWORD.length < 12) {
-      return respond('관리자 비밀번호가 아직 설정되지 않았습니다. ADMIN_SETUP.md를 보고 Cloudflare에서 ADMIN_PASSWORD(12자 이상)를 넣어 주세요.',
-        503, TEXT);
+      // 비밀번호가 없으면 아무도 들어올 수 없게 잠근 채, 잠겨 있다는 화면만 보여 줌
+      const why = env.ADMIN_PASSWORD
+        ? 'Cloudflare에 넣은 관리자 비밀번호가 12자보다 짧아 쓸 수 없습니다.'
+        : '관리자 비밀번호가 아직 Cloudflare에 설정되지 않았습니다.';
+      if (path === '/admin/data.json') return respond('{"error":"locked"}', 503, 'application/json; charset=utf-8');
+      return locked(why);
     }
 
     // 로그인
