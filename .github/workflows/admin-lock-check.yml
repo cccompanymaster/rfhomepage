@@ -1,0 +1,95 @@
+# 관리자 화면(/admin) 잠금 점검 — 로그인 없이 화면·데이터가 열리면 실패로 표시합니다.
+#
+# 언제: 관리자 워커가 바뀐 푸시(배포가 끝난 뒤) · 매주 월요일 · Actions 탭에서 수동 실행
+# 무엇: 로그인 없이 / 가짜 쿠키로 / 예전 기본 로그인 헤더로 / 우회 주소로 요청해서
+#       관리자 화면 내용과 원고 데이터가 한 번도 나오지 않는지 확인합니다.
+name: 관리자 잠금 점검
+
+on:
+  push:
+    branches: [claude/homepage-reference-designs-SXEMC]
+    paths: ['worker/index.js', 'worker/admin.html', 'worker/login.html', 'wrangler.toml', '.assetsignore', '.github/workflows/admin-lock-check.yml']
+  schedule:
+    - cron: '17 1 * * 1'          # 매주 월 10:17 (한국 시간)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  checks: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SITE: https://noahhomepage.co.kr
+    steps:
+      - name: Cloudflare 배포 완료 대기 (푸시일 때만)
+        if: github.event_name == 'push'
+        run: |
+          for i in $(seq 1 60); do
+            c=$(gh api "repos/${{ github.repository }}/commits/${{ github.sha }}/check-runs" \
+                  --jq '[.check_runs[] | select(.name | test("Workers Builds")) | (.conclusion // .status)] | first // "none"')
+            echo "[$i] Cloudflare: $c"
+            case "$c" in
+              success) sleep 30; exit 0 ;;
+              failure|cancelled|timed_out|action_required) echo "::error::Cloudflare 배포 실패"; exit 1 ;;
+            esac
+            if [ "$c" = "none" ] && [ "$i" -ge 12 ]; then sleep 120; exit 0; fi
+            sleep 15
+          done
+          exit 1
+
+      - name: 로그인 없이 열리는지 확인
+        run: |
+          set -u
+          fail=0
+          UA='Mozilla/5.0 (admin-lock-check)'
+          # 원고 데이터에만 있는 문자열 / 관리자 화면에만 있는 문자열
+          DATA_MARK='"columns":['
+          PAGE_MARK='칼럼 관리 · NOAH 관리자'
+          probe() {   # 이름, 추가 curl 인자..., 마지막 인자 = 경로
+            name="$1"; shift
+            path="${@: -1}"; set -- "${@:1:$(($#-1))}"
+            body=$(mktemp)
+            code=$(curl -s -o "$body" -w '%{http_code}' -A "$UA" --max-time 20 "$@" "$SITE$path")
+            leak=""
+            grep -qF "$DATA_MARK" "$body" && leak="원고 데이터 노출"
+            grep -qF "$PAGE_MARK" "$body" && leak="${leak:+$leak, }관리자 화면 노출"
+            printf '%-34s %-28s %s %s\n' "$name" "$path" "$code" "${leak:-OK}"
+            if [ -n "$leak" ] || [ "$code" = "200" -a "$path" != "/admin/" ]; then fail=1; fi
+            rm -f "$body"
+          }
+          echo "요청                               주소                         코드 결과"
+          probe '로그인 없이'                   /admin/
+          probe '로그인 없이'                   /admin
+          probe '로그인 없이'                   /admin/data.json
+          probe '로그인 없이'                   /admin/index.html
+          probe '대문자 주소'                   /ADMIN/data.json
+          probe '인코딩 우회'                   -L /%61dmin/data.json
+          probe '끝 슬래시 두 번'               -L //admin/data.json
+          probe '워커 파일 직접'                /worker/admin-data.json
+          probe '워커 파일 직접'                /worker/admin.html
+          probe '워커 파일 직접'                /worker/index.js
+          probe '원고 원본 직접'                /content/column-queue.md
+          probe '가짜 쿠키'                     -H 'Cookie: __Host-noah_admin=9999999999.AAAA.AAAA' /admin/data.json
+          probe '가짜 쿠키'                     -H 'Cookie: __Host-noah_admin=9999999999.AAAA.AAAA' /admin/
+          probe '예전 기본 로그인 헤더'         -u admin:admin /admin/data.json
+          probe '빈 비밀번호 로그인 시도'       -X POST -H "Origin: $SITE" -d password= /admin/login
+          # 로그인 화면이 실제로 나오는지 (관리자 화면 대신)
+          if curl -s -A "$UA" --max-time 20 "$SITE/admin/" | grep -q 'name="password"'; then
+            echo "로그인 화면: 나옴"
+          elif curl -s -A "$UA" --max-time 20 "$SITE/admin/" | grep -q '관리자 비밀번호가 아직 설정되지 않았습니다'; then
+            echo "로그인 화면: 비밀번호 미설정(503) — 화면은 잠겨 있음"
+          else
+            echo "::error::/admin/ 에서 로그인 화면이 보이지 않습니다"; fail=1
+          fi
+          if [ "$fail" = 1 ]; then echo "::error::관리자 화면 잠금에 문제가 있습니다"; exit 1; fi
+          echo "✓ 로그인 없이는 관리자 화면·원고 데이터가 열리지 않습니다"
+
+      - name: 사이트 기본 페이지 확인
+        run: |
+          for p in / /columns/ /pricing; do
+            printf '%-12s %s\n' "$p" "$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 "$SITE$p")"
+          done
