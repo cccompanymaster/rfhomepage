@@ -331,6 +331,7 @@
     };
     const $=(s,p=document)=>p.querySelector(s), $$=(s,p=document)=>[...p.querySelectorAll(s)];
     const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+    const imageSource = name => 'src="' + esc('../assets/images/' + name) + '"';
     function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),2800);}
     function closeMenu(){$('#m-menu').classList.remove('open');document.body.style.overflow='';}
     $('#foot-year').textContent=new Date().getFullYear();
@@ -382,7 +383,7 @@
       if(p.intro)return `<div class="pj-card p-8 flex flex-col justify-center" style="background:var(--dark);color:#fff"><p class="en text-xs tracking-[.25em]" style="color:var(--accent)">SELECTED WORK</p><h3 class="en text-2xl font-bold mt-4 leading-snug">목적에 맞는 구조가<br/>결과를 만듭니다.</h3><p class="text-sm mt-4" style="color:rgba(255,255,255,.6)">옆으로 넘기며 살펴보세요 →</p></div>`;
       if(p.all)return `<a href="#cats" class="pj-card p-8 flex flex-col items-center justify-center text-center" style="border-style:dashed"><p class="en text-xl font-bold">All Works</p><p class="text-sm mt-2" style="color:var(--muted)">분야별 사례 전체 보기 ↓</p></a>`;
       return `<div class="pj-card">
-        <div class="p-art"><img src="../assets/images/${p.img}" alt="${p.name}" loading="lazy" /><span class="pl">${p.name.toUpperCase()}</span></div>
+        <div class="p-art"><img ${imageSource(p.img)} alt="${p.name}" loading="lazy" /><span class="pl">${p.name.toUpperCase()}</span></div>
         <div class="p-5"><div class="flex items-center justify-between"><h3 class="en font-bold">${p.name}</h3><span class="en text-xs" style="color:var(--muted)">${p.year}</span></div>
         <p class="text-xs mt-1.5" style="color:var(--muted)">${p.type} · ${p.role}</p></div>
       </div>`;
@@ -427,7 +428,7 @@
           <div class="grid sm:grid-cols-3 gap-4 reveal">
             ${[1,2,3].map(n=>`
               <div class="mini-card">
-                <div class="p-art" style="aspect-ratio:4/5;font-size:12px"><img src="../assets/images/${CAT_IMGS[c.id][n-1]}" alt="${c.en} Project 0${n}" loading="lazy" /><span class="pl">PROJECT 0${n}</span></div>
+                <div class="p-art" style="aspect-ratio:4/5;font-size:12px"><img ${imageSource(CAT_IMGS[c.id][n-1])} alt="${c.en} Project 0${n}" loading="lazy" /><span class="pl">PROJECT 0${n}</span></div>
                 <div class="p-4"><p class="en text-sm font-bold">Project 0${n}</p><p class="text-[11px] mt-1" style="color:var(--muted)">${c.en} · ${2024+(n%3)} · 기획+디자인+개발</p></div>
               </div>`).join('')}
           </div>

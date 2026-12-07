@@ -374,6 +374,7 @@
 
     const $=(s,p=document)=>p.querySelector(s), $$=(s,p=document)=>[...p.querySelectorAll(s)];
     const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+    const imageSource = name => 'src="' + esc('../assets/images/' + name) + '"';
     function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),2600);}
     function closeMenu(){$('#m-menu').classList.remove('open');document.body.style.overflow='';}
 
@@ -405,7 +406,7 @@
       const s=SVC[k];
       $$('#svc-tabs .svc-tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));
       $('#svc-panel').innerHTML=`
-        <div class="frame-b"><div class="bar"><i></i><i></i><i></i></div><div class="ph-art"><img src="../assets/images/${s.img}" alt="${esc(k)} 샘플" loading="lazy" /><span class="lbl">${esc(k)}</span></div></div>
+        <div class="frame-b"><div class="bar"><i></i><i></i><i></i></div><div class="ph-art"><img ${imageSource(s.img)} alt="${esc(k)} 샘플" loading="lazy" /><span class="lbl">${esc(k)}</span></div></div>
         <div>
           <h3 class="text-2xl font-extrabold">${esc(k)}</h3>
           <dl class="mt-6 space-y-4 text-[15px]">
@@ -437,8 +438,8 @@
       $('#pf-grid').innerHTML=list.length?list.map((p,i)=>`
         <button class="card p-5 text-left" onclick="openPf(${PROJECTS.indexOf(p)})" aria-label="${esc(p.name)} 상세 보기">
           ${p.mobile
-            ? `<div class="frame-m"><div class="notch"></div><div class="ph-art" style="aspect-ratio:9/14"><img src="../assets/images/${p.img}" alt="${esc(p.name)}" loading="lazy" /><span class="lbl">${esc(p.name)}</span></div></div>`
-            : `<div class="frame-b"><div class="bar"><i></i><i></i><i></i></div><div class="ph-art"><img src="../assets/images/${p.img}" alt="${esc(p.name)}" loading="lazy" /><span class="lbl">${esc(p.name)}</span></div></div>`}
+            ? `<div class="frame-m"><div class="notch"></div><div class="ph-art" style="aspect-ratio:9/14"><img ${imageSource(p.img)} alt="${esc(p.name)}" loading="lazy" /><span class="lbl">${esc(p.name)}</span></div></div>`
+            : `<div class="frame-b"><div class="bar"><i></i><i></i><i></i></div><div class="ph-art"><img ${imageSource(p.img)} alt="${esc(p.name)}" loading="lazy" /><span class="lbl">${esc(p.name)}</span></div></div>`}
           <div class="mt-4 flex items-center justify-between"><h3 class="font-bold">${esc(p.name)}</h3><span class="text-xs font-bold px-2.5 py-1 rounded-full" style="background:rgba(64,88,255,.08);color:var(--primary)">${esc(p.ind)}</span></div>
         </button>`).join('')
         :`<p class="sm:col-span-2 lg:col-span-3 text-center py-16" style="color:var(--muted)">해당 분야 사례를 준비 중입니다.</p>`;
@@ -448,7 +449,7 @@
     function openPf(i){
       const p=PROJECTS[i];
       $('#est-body').innerHTML=`
-        <div class="frame-b mb-5"><div class="bar"><i></i><i></i><i></i></div><div class="ph-art"><img src="../assets/images/${p.img}" alt="${esc(p.name)}" loading="lazy" /><span class="lbl">${esc(p.name)}</span></div></div>
+        <div class="frame-b mb-5"><div class="bar"><i></i><i></i><i></i></div><div class="ph-art"><img ${imageSource(p.img)} alt="${esc(p.name)}" loading="lazy" /><span class="lbl">${esc(p.name)}</span></div></div>
         <h3 class="font-extrabold text-xl">${esc(p.name)} <span class="text-sm font-bold ml-1" style="color:var(--primary)">${esc(p.ind)}</span></h3>
         <dl class="mt-4 space-y-2 text-sm" style="color:var(--muted)">
           <div class="flex gap-3"><dt class="font-bold w-16" style="color:var(--text)">역할</dt><dd>${esc(p.role)}</dd></div>

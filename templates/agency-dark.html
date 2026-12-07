@@ -355,6 +355,7 @@
     };
     const $=(s,p=document)=>p.querySelector(s), $$=(s,p=document)=>[...p.querySelectorAll(s)];
     const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+    const imageSource = name => 'src="' + esc('../assets/images/' + name) + '"';
     function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),2800);}
     function closeMenu(){$('#fmenu').classList.remove('open');document.body.style.overflow='';}
     $('#foot-year').textContent=new Date().getFullYear();
@@ -381,7 +382,7 @@
       hueA:['#FF623D','#C9FF4A'][i%2], hueB:['#C9FF4A','#FF623D'][i%2],
       img:['manufacture/04-cmm.webp','studio/01-photographer.webp','interior/02-site.webp','law/02-late-work.webp','cafe/03-empty-seat.webp','pension/04-view.webp','beauty/02-relaxed.webp','restaurant/02-dish.webp','dental/04-room-active.webp'][i],
     }));
-    function artImg(w){ return `<img src="../assets/images/${w.img}" alt="${esc(w.name)} — ${esc(w.ind)}" loading="lazy" />`; }
+    function artImg(w){ return `<img ${imageSource(w.img)} alt="${esc(w.name)} — ${esc(w.ind)}" loading="lazy" />`; }
     function artSvg(w){ return `<svg viewBox="0 0 400 400" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><rect width="400" height="400" fill="#1C1F25"/><circle cx="${120+(w.name.charCodeAt(9)%160)}" cy="${100+(w.name.charCodeAt(9)%120)}" r="${60+(w.name.charCodeAt(9)%50)}" fill="none" stroke="${w.hueA}" stroke-width="1.2"/><rect x="${40+(w.name.charCodeAt(9)%80)}" y="${220-(w.name.charCodeAt(9)%60)}" width="150" height="90" fill="none" stroke="${w.hueB}" stroke-width="1"/><path d="M0,${330-(w.name.charCodeAt(9)%80)} C130,260 260,360 400,280" fill="none" stroke="rgba(242,240,233,.22)"/></svg>`; }
 
     const wkCats=['All',...CATS];
@@ -438,7 +439,7 @@
     $$('#svc-list .svc-line').forEach(b=>{
       const i=+b.dataset.i;
       const show=()=>{
-        $('#svc-preview').innerHTML=`<img src="../assets/images/${PREV_IMGS[i]}" alt="${SVCS[i][0]} 미리보기" loading="lazy" /><span class="tag">${SVCS[i][0].toUpperCase()}</span>`; };
+        $('#svc-preview').innerHTML=`<img ${imageSource(PREV_IMGS[i])} alt="${SVCS[i][0]} 미리보기" loading="lazy" /><span class="tag">${SVCS[i][0].toUpperCase()}</span>`; };
       b.addEventListener('mouseenter',show); b.addEventListener('focus',show);
       b.addEventListener('click',()=>{ // 모바일 아코디언 (데스크톱에서도 열람 가능)
         const d=$('#svcd-'+i); const open=d.classList.toggle('open');
