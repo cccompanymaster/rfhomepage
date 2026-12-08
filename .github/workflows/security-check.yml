@@ -1,0 +1,93 @@
+# 사이트 보안 점검 — 실제 사이트(noahhomepage.co.kr)를 밖에서 두드려 봅니다.
+# HTTPS·TLS·인증서 / 보안 헤더 / 노출되면 안 되는 파일 / DNS(DNSSEC·CAA·메일 위조 방지) / 관리자 화면
+# 결과는 Actions 탭의 실행 기록에 표로 남습니다. 읽기만 하고 아무것도 바꾸지 않습니다.
+name: 사이트 보안 점검
+
+on:
+  schedule:
+    - cron: '23 1 * * 1'          # 매주 월 10:23 (한국 시간)
+  workflow_dispatch:
+  push:
+    branches: [claude/homepage-reference-designs-SXEMC]
+    paths: ['.github/workflows/security-check.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      HOST: noahhomepage.co.kr
+      SITE: https://noahhomepage.co.kr
+    steps:
+      - name: 1. HTTPS 강제 · TLS 버전 · 인증서
+        run: |
+          set -u
+          echo "## HTTP → HTTPS"
+          for u in "http://$HOST/" "http://www.$HOST/" "https://www.$HOST/"; do
+            printf '%-36s %s\n' "$u" "$(curl -s -o /dev/null -w '%{http_code} → %{redirect_url}' --max-time 15 "$u")"
+          done
+          echo "## TLS 버전 (1.0·1.1은 거절, 1.2·1.3은 허용이 정상)"
+          for v in 1.0 1.1 1.2 1.3; do
+            if curl -s -o /dev/null --max-time 15 --tlsv$v --tls-max $v "https://$HOST/"; then r="허용"; else r="거절"; fi
+            echo "TLS $v: $r"
+          done
+          echo "## 인증서"
+          echo | openssl s_client -servername "$HOST" -connect "$HOST:443" 2>/dev/null | openssl x509 -noout -issuer -subject -dates -ext subjectAltName 2>/dev/null | sed 's/^/  /'
+
+      - name: 2. 보안 헤더
+        run: |
+          set -u
+          for p in / /pricing /columns/ /checkout /intake /admin/; do
+            echo "## $p"
+            h=$(curl -sI --max-time 15 "$SITE$p")
+            echo "$h" | head -1 | sed 's/^/  /'
+            for k in strict-transport-security content-security-policy x-frame-options x-content-type-options referrer-policy permissions-policy cross-origin-opener-policy x-robots-tag cache-control server x-powered-by; do
+              v=$(echo "$h" | grep -i "^$k:" | head -1 | cut -d: -f2- | tr -d '\r' | cut -c1-110)
+              printf '  %-28s %s\n' "$k" "${v:-(없음)}"
+            done
+          done
+
+      - name: 3. 노출되면 안 되는 파일
+        run: |
+          set -u
+          bad=0
+          printf '%-44s %s\n' 경로 코드
+          for p in /.git/config /.git/HEAD /.env /.dev.vars /wrangler.toml /.assetsignore /_headers /_redirects \
+                   /package.json /tailwind.config.js /content/column-queue.md /content/columns/batch-13.json \
+                   /tools/build_columns.py /worker/index.js /worker/admin-data.json /.github/workflows/indexnow.yml \
+                   /ADMIN_SETUP.md /APPSSCRIPT_SETUP.md /CLOUDFLARE_DEPLOY.md /README.md /node_modules/ /.wrangler/ \
+                   /assets/css/tw.src.css /scripts/build-columns.py /backup.zip /admin.php /wp-login.php /server-status; do
+            c=$(curl -s -o /dev/null -w '%{http_code}' --max-time 15 "$SITE$p")
+            mark=""; [ "$c" = "200" ] && { mark="  ← 열림"; bad=1; }
+            printf '%-44s %s%s\n' "$p" "$c" "$mark"
+          done
+          [ "$bad" = 1 ] && echo "::warning::열리면 안 되는 파일이 열립니다(위 ← 표시)" || echo "✓ 모두 막혀 있음"
+
+      - name: 4. DNS — DNSSEC · CAA · 메일 위조 방지(SPF·DMARC)
+        run: |
+          set -u
+          sudo apt-get install -y -qq dnsutils >/dev/null 2>&1 || true
+          q(){ dig +short "$@" @1.1.1.1 2>/dev/null | tr '\n' ' '; }
+          echo "NS      : $(q NS $HOST)"
+          echo "A/AAAA  : $(q A $HOST) $(q AAAA $HOST)"
+          echo "DS(DNSSEC): $(q DS $HOST)"
+          echo "CAA     : $(q CAA $HOST)"
+          echo "MX      : $(q MX $HOST)"
+          echo "SPF(TXT): $(dig +short TXT $HOST @1.1.1.1 | grep -i 'v=spf1' | tr '\n' ' ')"
+          echo "DMARC   : $(q TXT _dmarc.$HOST)"
+          echo "www     : $(q CNAME www.$HOST) $(q A www.$HOST)"
+
+      - name: 5. 기타 — security.txt · 관리자 쿠키 · 혼합 콘텐츠
+        run: |
+          set -u
+          printf 'security.txt          %s\n' "$(curl -s -o /dev/null -w '%{http_code}' --max-time 15 "$SITE/.well-known/security.txt")"
+          printf '/admin/ (로그인 전)    %s\n' "$(curl -s -o /dev/null -w '%{http_code}' --max-time 15 "$SITE/admin/")"
+          printf '/admin/data.json      %s\n' "$(curl -s -o /dev/null -w '%{http_code}' --max-time 15 "$SITE/admin/data.json")"
+          echo "## 홈·가격·결제 페이지 안의 http:// 리소스(혼합 콘텐츠)"
+          for p in / /pricing /checkout; do
+            n=$(curl -s --max-time 15 "$SITE$p" | grep -oE '(src|href)="http://[^"]+' | grep -v 'http://www.w3.org' | wc -l)
+            echo "  $p: $n개"
+          done
