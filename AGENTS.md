@@ -143,6 +143,7 @@ python3 tools/check_columns.py --since 2026-11-19   # 발행 전 점검 — 실�
 | `content/seo-measure.md` | 주간 SEO 측정 기록 |
 | `content/security-check.md` | 보안 점검 결과 |
 | `SECURITY_TODO.md` | 대표님 보안 작업 지침(단계별) |
+| `content/cowork-security-prompt.md` | 보안 설정 작업 지시서(Claude Cowork에게 맡길 때) |
 | `ADMIN_SETUP.md` | 관리자 화면 비밀번호·구조 |
 | `APPSSCRIPT_SETUP.md` | 폼 접수용 구글 앱스 스크립트 |
 | `CLOUDFLARE_DEPLOY.md` | Cloudflare 배포 안내 |
