@@ -125,8 +125,7 @@ python3 tools/check_columns.py --since 2026-11-19   # 발행 전 점검 — 실�
 
 ## 13. 대표님 쪽에 남아 있는 일 (2026-12-08 기준)
 
-- Cloudflare: `ADMIN_PASSWORD` Secret, DNSSEC, SPF·DMARC(메일 사칭 막기), `/admin/login` 요청 제한 규칙, 계정 2단계 인증 — `content/security-check.md`
-- 강화한 구글 앱스 스크립트(상담·주문 폼) 다시 배포 — `APPSSCRIPT_SETUP.md`
+- 보안 작업(계정 2단계 인증, `ADMIN_PASSWORD`, 폼 스크립트 강화판, SPF·DMARC, DNSSEC, 로그인 시도 제한, GitHub 비밀값 차단) — 단계별 지침 **`SECURITY_TODO.md`**
 - GA4 설정(보관 기간·전환 표시·맞춤 측정기준·AI 검색 채널) — `content/analytics-setup.md`
 - 외부 등록처 가격 149,000원으로 고치기(크몽·스마트플레이스·구글 비즈니스)
 - 정할 것: 가격 페이지 AI 상위노출 옵션의 "llms.txt 관리" 항목을 뺄지 보조 작업으로 둘지(구글은 llms.txt를 쓰지 않는다고 밝힘)
@@ -142,7 +141,8 @@ python3 tools/check_columns.py --since 2026-11-19   # 발행 전 점검 — 실�
 | `content/pricing-review.md` | 가격 결정과 변경 이력 |
 | `content/analytics-setup.md` | 방문·광고 성과 측정 설정 |
 | `content/seo-measure.md` | 주간 SEO 측정 기록 |
-| `content/security-check.md` | 보안 점검 결과·남은 조치 |
+| `content/security-check.md` | 보안 점검 결과 |
+| `SECURITY_TODO.md` | 대표님 보안 작업 지침(단계별) |
 | `ADMIN_SETUP.md` | 관리자 화면 비밀번호·구조 |
 | `APPSSCRIPT_SETUP.md` | 폼 접수용 구글 앱스 스크립트 |
 | `CLOUDFLARE_DEPLOY.md` | Cloudflare 배포 안내 |

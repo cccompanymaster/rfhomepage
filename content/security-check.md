@@ -22,17 +22,9 @@
 | CAA | 없음 (어느 인증기관이든 이 도메인 인증서 발급 가능) | 선택 |
 | CSP `script-src 'unsafe-inline'` | 인라인 스크립트 허용 — 사용자 글이 올라오지 않는 정적 사이트라 위험은 낮음 | 나중에 개선 |
 
-## 대표님이 하실 일 (Cloudflare 대시보드)
+## 대표님이 하실 일
 
-1. **관리자 비밀번호** — Workers & Pages → rfhomepage → Settings → Variables and Secrets → Secret `ADMIN_PASSWORD`(12자 이상). `ADMIN_SETUP.md` 참고
-2. **DNSSEC 켜기** — noahhomepage.co.kr → DNS → Settings → DNSSEC → Enable → 화면에 나온 DS 값을 도메인 등록 업체(가비아 등) 관리 화면의 DNSSEC 칸에 등록
-3. **메일 위조 방지** (이 도메인으로 메일을 보내지 않는 동안) — DNS → Records에 TXT 2개 추가
-   - 이름 `@`, 내용 `v=spf1 -all`
-   - 이름 `_dmarc`, 내용 `v=DMARC1; p=reject;`
-   - 나중에 도메인 이메일을 만들면 그 서비스 안내대로 바꿉니다
-4. **관리자 로그인 시도 제한** — Security → WAF → Rate limiting rules → 경로 `/admin/login`, 같은 IP에서 1분에 5회 넘으면 차단 (무료 요금제에 규칙 1개 포함)
-5. **확인만 할 것** — Security → WAF의 무료 관리형 규칙 켜짐, SSL/TLS → Edge Certificates의 Always Use HTTPS·Minimum TLS 1.2(현재 동작은 정상), 계정 **2단계 인증**, 쓰지 않는 API 토큰 삭제
-6. (예전 안내 그대로) 강화한 구글 앱스 스크립트(상담·주문 폼) 붙여넣고 다시 배포 — `APPSSCRIPT_SETUP.md`
+단계별 작업 지침은 **`SECURITY_TODO.md`**(저장소 맨 위)에 있습니다: 계정 2단계 인증 → 관리자 비밀번호 → 폼 스크립트 강화판 → SPF·DMARC → DNSSEC → 로그인 시도 제한 → GitHub 비밀값 차단 → 확인만 할 것.
 
 ## 이번 점검에서 바꾼 것
 
