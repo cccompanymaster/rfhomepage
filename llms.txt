@@ -73,7 +73,7 @@
 - [홈페이지 예약 기능, 직접 만들까 네이버 예약을 붙일까](https://noahhomepage.co.kr/columns/booking-system): 방법별·업종별 비교
 - [제작 과정·자주 묻는 질문](https://noahhomepage.co.kr/process#faq): 포함 항목, 수정 범위, 호스팅·도메인
 
-## 홈페이지 제작 칼럼 (149편)
+## 홈페이지 제작 칼럼 (151편)
 
 - [칼럼 전체](https://noahhomepage.co.kr/columns/)
 - [비용·견적](https://noahhomepage.co.kr/columns/topic/cost): 제작비 구성, 견적 비교 기준
@@ -89,6 +89,8 @@
 
 ### 최근 칼럼
 
+- [카카오맵에 가게 등록하는 법 — 매장관리로 직접 올리고 정보 지키기](https://noahhomepage.co.kr/columns/kakao-map-register): 카카오비즈니스의 '매장관리'에서 사장님이 직접 등록합니다.
+- [홈페이지 문의 폼 스팸, 막는 법 — 손님 문의는 살리고 봇만 거르는 순서](https://noahhomepage.co.kr/columns/contact-form-spam): 사람 눈에는 안 보이는 숨김 칸(허니팟)과 제출 시간 확인부터 넣고, 그래도 많으면 보이지 않는 캡차(Cloudflare Turnstile·reCAPTCHA)를…
 - [작은 가게 홈페이지도 웹 접근성을 지켜야 할까 — 법의 흐름과 오늘 고칠 수 있는 것](https://noahhomepage.co.kr/columns/web-accessibility-small-business): 장애인차별금지법은 2013년부터 모든 법인으로 웹 접근성 의무를 넓혔고, 최근에는 키오스크·모바일 앱까지 넓어졌습니다.
 - [이미지·폰트 저작권 경고장을 받았을 때 — 돈부터 보내지 말고 확인할 순서](https://noahhomepage.co.kr/columns/copyright-warning-letter): 바로 내지 마세요.
 - [홈페이지에 고객 후기 올릴 때 지킬 것 — 표시, 숨기지 않기, 동의, AI 가상 후기](https://noahhomepage.co.kr/columns/homepage-customer-reviews): 실제 고객의 후기를 동의를 받아 원문 그대로 올리면 됩니다.
@@ -97,5 +99,3 @@
 - [구글 상위노출 대행, 무엇을 해 주고 무엇은 약속할 수 없나 — 구글이 밝힌 기준으로 고르기](https://noahhomepage.co.kr/columns/google-seo-agency-check): 대행사는 키워드 분석, 페이지 구조·속도·메타 개선, 콘텐츠 보강을 해 줄 수 있지만 순위는 약속할 수 없습니다.
 - [플레이스 마케팅 대행 맡기기 전 확인할 것 — 정상 업무, 계정 권한, 계약서](https://noahhomepage.co.kr/columns/place-marketing-agency-check): 맡길 수 있지만 사진·소개글 정비, 플레이스 광고 운영처럼 정상 업무인지 먼저 확인하세요.
 - [식당 마케팅, 무엇부터 할까 — 플레이스·리뷰·SNS 순서와 가격·원산지 표시](https://noahhomepage.co.kr/columns/restaurant-marketing-start): 네이버 플레이스에 메뉴·가격·사진·영업시간을 최신으로 올리는 것이 먼저입니다.
-- [학원 마케팅, 무엇부터 할까 — 학부모가 찾는 정보, 채널별 할 일, 광고 문구의 선](https://noahhomepage.co.kr/columns/academy-marketing-start): 교습비·시간표·강사·위치처럼 학부모가 비교하는 정보를 플레이스와 홈페이지에 정확히 올리는 것이 먼저입니다.
-- [병원·치과·피부과 마케팅과 의료광고 규칙 — 체험단·후기가 위험한 이유부터](https://noahhomepage.co.kr/columns/hospital-marketing-ad-rules): 위험합니다.

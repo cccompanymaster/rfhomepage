@@ -909,6 +909,18 @@
       "kw": "웹 접근성",
       "slug": "web-accessibility-small-business",
       "cluster": "guide"
+    },
+    {
+      "n": 150,
+      "kw": "폼 스팸",
+      "slug": "contact-form-spam",
+      "cluster": "ops"
+    },
+    {
+      "n": 151,
+      "kw": "카카오맵 등록",
+      "slug": "kakao-map-register",
+      "cluster": "seo"
     }
   ]
 }
