@@ -21,6 +21,10 @@ const NO_INDEX = {
   'X-Robots-Tag': 'noindex, nofollow, noarchive',
   'X-Content-Type-Options': 'nosniff',
   'X-Frame-Options': 'DENY',
+  // 사이트 다른 페이지(_headers)와 같은 기본 보안 헤더
+  'Strict-Transport-Security': 'max-age=31536000; includeSubDomains; preload',
+  'Permissions-Policy': 'camera=(), microphone=(), geolocation=(), payment=(), usb=(), browsing-topics=()',
+  'Cross-Origin-Opener-Policy': 'same-origin',
   // same-origin: 같은 사이트 안 요청에만 출처를 보냄 (no-referrer면 로그인 폼의 Origin이 null이 되어 막힘)
   'Referrer-Policy': 'same-origin',
 };
