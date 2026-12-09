@@ -75,3 +75,8 @@ body { background: var(--bg); color: var(--text); }
 body > header a.text-sm, nav[aria-label="위치"] a, footer .flex > a { position: relative; }
 body > header a.text-sm::after, footer .flex > a::after { content: ''; position: absolute; inset: -12px -7px; }
 nav[aria-label="위치"] a::after { content: ''; position: absolute; inset: -14px -4px; }
+
+.column-photo { margin: 1.5rem 0; }
+.column-photo img, .column-photo-thumb { display: block; width: 100%; height: auto; border-radius: 12px; }
+.column-photo-thumb { margin-bottom: .75rem; }
+.column-photo figcaption { color: var(--text-quiet, #605c58); margin-top: .4rem; font-size: .78rem; }

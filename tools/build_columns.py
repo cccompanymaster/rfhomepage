@@ -16,6 +16,7 @@ OG 이미지(없는 것만) 생성:  python3 tools/build_columns.py --og   (전�
 import json, glob, re, os, html, sys
 import subprocess
 from datetime import date, timedelta
+from column_photos import figure, photo_url, thumbnail
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT_DIR = os.path.join(ROOT, 'columns')
@@ -341,7 +342,7 @@ def build_article(art, all_cols, slugset, by_cluster):
         "wordCount": len(plain),
         "articleSection": cat,
         "keywords": art['kw'] + ', ' + ', '.join(art.get('tags', [])),
-        "image": f"{SITE}/assets/images/og/{art['slug']}.png",
+        "image": f"{SITE}{photo_url(art['slug'])}",
         "author": {"@type": "Organization", "@id": f"{SITE}/#org", "name": BRAND, "url": SITE},
         "publisher": {"@type": "Organization", "@id": f"{SITE}/#org", "name": BRAND,
                       "logo": {"@type": "ImageObject", "url": f"{SITE}/favicon.png"}},
@@ -381,9 +382,9 @@ def build_article(art, all_cols, slugset, by_cluster):
     <meta property="og:description" content="{esc(art['desc'])}" />
     <meta property="og:url" content="{SITE}/columns/{art['slug']}" />
     <meta property="og:site_name" content="{BRAND}" />
-    <meta property="og:image" content="{SITE}/assets/images/og/{art['slug']}.png" />
+    <meta property="og:image" content="{SITE}{photo_url(art['slug'])}" />
     <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    <meta property="og:image:height" content="675" />
     <meta property="og:locale" content="ko_KR" />
     <meta property="article:published_time" content="{art['date']}" />
     <meta property="article:modified_time" content="{art['updated']}" />
@@ -391,7 +392,7 @@ def build_article(art, all_cols, slugset, by_cluster):
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="{esc(art['title'])}" />
     <meta name="twitter:description" content="{esc(art['desc'])}" />
-    <meta name="twitter:image" content="{SITE}/assets/images/og/{art['slug']}.png" />
+    <meta name="twitter:image" content="{SITE}{photo_url(art['slug'])}" />
     {HEAD_COMMON}
     <link rel="stylesheet" href="/assets/css/common.css" />
     <link rel="stylesheet" href="/assets/css/columns.css" />{viz_css}
@@ -421,6 +422,7 @@ def build_article(art, all_cols, slugset, by_cluster):
 
 {answer_html}{toc_html}
 
+      {figure(art["slug"])}
       <article class="prose mt-10">
 {body}
       </article>
@@ -462,6 +464,7 @@ def build_article(art, all_cols, slugset, by_cluster):
 def build_hub(cl, arts, all_cols):
     meta = CLUSTERS[cl]
     cards = '\n'.join(f'''          <a class="card" href="/columns/{a['slug']}">
+            {thumbnail(a['slug'])}
             <span class="cat">{esc(meta['name'])}</span>
             <h3>{esc(a['title'])}</h3>
             <p>{esc(a['desc'])}</p>
@@ -562,7 +565,7 @@ def build_index(cols):
         'slug': a['slug'], 'title': a['title'], 'desc': a['desc'],
         'cluster': a['cluster'], 'cat': CLUSTERS[a['cluster']]['name'],
         'date': a['date'], 'readMin': a.get('readMin', 5),
-        'kw': a['kw'], 'tags': a.get('tags', []),
+        'kw': a['kw'], 'tags': a.get('tags', []), 'thumbnail': photo_url(a['slug'], 480),
     } for a in sorted(cols, key=lambda a: a['date'], reverse=True)]   # 새 글 먼저, 같은 날은 원래 순서
 
     chips = '\n'.join(
@@ -705,6 +708,15 @@ def build_index(cols):
           const card = document.createElement('a');
           card.className = 'card';
           card.href = '/columns/' + encodeURIComponent(c.slug);
+          const image = document.createElement('img');
+          image.className = 'column-photo-thumb';
+          image.src = c.thumbnail;
+          image.width = 480;
+          image.height = 270;
+          image.alt = '';
+          image.loading = 'lazy';
+          image.decoding = 'async';
+          card.append(image);
           const meta = c.date.replace(/-/g, '.') + ' · 약 ' + c.readMin + '분';
           for (const [tag, cls, value] of [
             ['span', 'cat', c.cat], ['h3', '', c.title], ['p', '', c.desc], ['p', 'meta', meta],
