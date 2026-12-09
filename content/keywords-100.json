@@ -921,6 +921,18 @@
       "kw": "카카오맵 등록",
       "slug": "kakao-map-register",
       "cluster": "seo"
+    },
+    {
+      "n": 152,
+      "kw": "당근 비즈프로필",
+      "slug": "daangn-bizprofile",
+      "cluster": "marketing"
+    },
+    {
+      "n": 153,
+      "kw": "카카오톡 채널",
+      "slug": "kakao-channel-regulars",
+      "cluster": "marketing"
     }
   ]
 }

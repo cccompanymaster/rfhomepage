@@ -6,7 +6,23 @@
     <atom:link href="https://noahhomepage.co.kr/columns/feed.xml" rel="self" type="application/rss+xml" />
     <description>홈페이지 제작 비용·업종별 제작·SEO·운영까지 정리한 칼럼</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>당근 비즈프로필로 동네 손님 만나기 — 무료로 할 것과 광고는 언제</title>
+      <link>https://noahhomepage.co.kr/columns/daangn-bizprofile</link>
+      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/daangn-bizprofile</guid>
+      <description>당근 비즈프로필로 동네 손님을 만나는 법을 정리했습니다. 무료로 쓰는 소식·쿠폰·단골·채팅, 만드는 순서, 소식에 쓸 거리, 당근 광고(간편·전문가 모드, 클릭당 과금)를 시작할 때, 하지 말아야 할 것까지.</description>
+      <category>온라인 마케팅</category>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>카카오톡 채널, 단골 관리에 쓰는 법 — 만들기부터 메시지 보낼 때 지킬 규칙까지</title>
+      <link>https://noahhomepage.co.kr/columns/kakao-channel-regulars</link>
+      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/kakao-channel-regulars</guid>
+      <description>카카오톡 채널을 단골 관리에 쓰는 법을 정리했습니다. 일반 채널과 비즈니스 채널의 차이, 친구 모으는 법, 1:1 채팅 운영, 정보성 알림톡과 광고성 메시지의 차이, 광고 메시지를 보낼 때 지킬 수신 동의·(광고) 표시·야간 발송 규칙까지.</description>
+      <category>온라인 마케팅</category>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>홈페이지 문의 폼 스팸, 막는 법 — 손님 문의는 살리고 봇만 거르는 순서</title>
       <link>https://noahhomepage.co.kr/columns/contact-form-spam</link>
@@ -310,22 +326,6 @@
       <description>네이버가 스마트플레이스 고객센터에서 밝힌 플레이스 검색 순위 기준(유사도·인기도·거리·정보 충실성)을 풀어 보고, 그중 사장님이 직접 고칠 수 있는 것과 없는 것을 나눠 정리했습니다.</description>
       <category>온라인 마케팅</category>
       <pubDate>Fri, 20 Nov 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>블로그 체험단 운영할 때 꼭 지켜야 할 광고 표시 — 2024년 12월부터 바뀐 위치까지</title>
-      <link>https://noahhomepage.co.kr/columns/blog-sponsored-disclosure</link>
-      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/blog-sponsored-disclosure</guid>
-      <description>블로그 체험단·협찬 후기를 받을 때 사장님이 챙겨야 할 &#x27;경제적 이해관계&#x27; 표시 의무를 정리했습니다. 제목이나 첫 부분에 표시하도록 바뀐 기준, 대가로 보는 범위, 실제 제재 사례까지 다룹니다.</description>
-      <category>온라인 마케팅</category>
-      <pubDate>Thu, 19 Nov 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>플레이스 리워드·트래픽 작업, 순위 올려 준다는 제안을 받았을 때 알아야 할 것</title>
-      <link>https://noahhomepage.co.kr/columns/place-reward-traffic-risk</link>
-      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/place-reward-traffic-risk</guid>
-      <description>보상을 주고 저장·방문 수를 늘리는 플레이스 리워드·트래픽 작업과 대가를 숨긴 영수증 리뷰가 왜 위험한지 법과 실제 제재 사례로 정리했습니다. 대신 할 수 있는 정직한 방법도 담았습니다.</description>
-      <category>온라인 마케팅</category>
-      <pubDate>Thu, 19 Nov 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
