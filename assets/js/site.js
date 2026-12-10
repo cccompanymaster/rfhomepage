@@ -114,31 +114,21 @@ brochureForm?.addEventListener('submit', async (e) => {
   // 1) PDF 즉시 다운로드 (Apps Script 응답을 기다리지 않음)
   triggerBrochureDownload('brochure_modal');
 
-  // GA4: 소개서 모달 제출 이벤트
-  if (typeof gtag === 'function') {
-    gtag('event', 'brochure_submit', {
-      event_category: 'lead',
-      event_label: 'brochure_modal',
-    });
-  }
-
-  // 2) 백그라운드로 Apps Script에 신청 기록 (실패해도 다운로드는 이미 시작됨)
   try {
-    await fetch(GAS_URL, {
-      method: 'POST',
-      mode: 'no-cors',
-      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-      body: JSON.stringify(payload),
-    });
+    const receipt = await window.noahReceipt(GAS_URL, payload);
     brochureStatus.style.color = '#34d399';
-    brochureStatus.textContent = '소개서 다운로드를 시작했어요. 이메일 발송 여부는 받은편지함에서 확인해 주세요.';
+    brochureStatus.textContent = '소개서 다운로드를 시작했고 이메일 요청을 접수했어요.';
     brochureForm.reset();
+    if (!receipt.duplicate && typeof gtag === 'function') {
+      gtag('event', 'brochure_submit', {
+        event_category: 'lead',
+        event_label: 'brochure_modal',
+      });
+    }
     setTimeout(closeBrochure, 2600);
-  } catch (err) {
+  } catch {
     brochureStatus.style.color = '#fbbf24';
-    brochureStatus.textContent = '소개서 다운로드를 시작했어요. 이메일 요청은 확인하지 못했습니다.';
-    brochureForm.reset();
-    setTimeout(closeBrochure, 2600);
+    brochureStatus.textContent = '소개서 다운로드를 시작했어요. 이메일 요청의 접수를 확인하지 못했어요. 같은 정보로 다시 시도해 주세요.';
   } finally {
     brochureSubmit.disabled = false;
     brochureSubmit.textContent = '소개서 받기 →';
