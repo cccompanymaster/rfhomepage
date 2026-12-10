@@ -1,4 +1,6 @@
-# 관리자 화면(/admin) — 칼럼 대기 주제·원고 확인
+# 관리자 화면(/admin) — 유입·전환 및 칼럼 확인
+
+로그인하면 **유입·전환** 탭에서 최근 90일 중 기간을 선택해 조회수와 신청·구매 완료 건수를 유입 채널, 공개 페이지, 한국 날짜별로 확인합니다. 선택 측정을 허용한 브라우저에서만 집계합니다. 데이터는 워커의 SQLite Durable Object에 누적되고 로그인 세션을 확인한 뒤에만 조회할 수 있습니다. 칼럼 대기 주제와 원고는 옆 탭에서 확인합니다.
 
 주소: **https://noahhomepage.co.kr/admin/**
 
@@ -50,4 +52,5 @@
 | `worker/login.html` | 로그인 화면 |
 | `worker/admin-data.json` | 대기열·원고 묶음 (자동 생성 — 직접 고치지 않음) |
 | `tools/build_admin.py` | 위 데이터를 만드는 도구 |
-| `wrangler.toml` | `main`·`run_worker_first` 로 `/admin` 만 워커에 연결 |
+| `worker/metrics.js` | 승인된 집계 항목과 날짜 검증, SQLite 일별 합계 |
+| `wrangler.toml` | 관리자·측정 경로와 Durable Object 연결 |

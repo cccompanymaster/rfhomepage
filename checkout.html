@@ -10,7 +10,7 @@
       gtag('config', 'G-5CRNX231R3', { anonymize_ip: true });
     </script>
     <!-- End Google Analytics -->
-    <script src="/assets/js/tags.js?v=7e54b78d" defer></script>
+    <script src="/assets/js/tags.js?v=463f8e8a" defer></script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex, nofollow" />
@@ -545,7 +545,7 @@
             customer: { name: o.name, phone: o.phone, email: o.email, memo: o.itemText } })), signal: AbortSignal.timeout(30000) });
         const result = response.ok ? await response.json() : null;
         if (!result || result.ok !== true || result.status !== 'PAID') throw new Error('unconfirmed payment');
-        if (result.transactionId === paymentId && Number.isSafeInteger(result.amount) && result.amount > 0 && typeof gtag === 'function') {
+        if (!result.duplicate && result.transactionId === paymentId && Number.isSafeInteger(result.amount) && result.amount > 0 && typeof gtag === 'function') {
           gtag('event', 'purchase', {value: result.amount, currency: 'KRW', transaction_id: result.transactionId});
         }
         try { sessionStorage.removeItem(STORE_KEY); sessionStorage.removeItem(STORE_KEY + '_pending'); } catch (_) {}

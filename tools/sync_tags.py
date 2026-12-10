@@ -21,7 +21,7 @@ PRIVACY = os.path.join(ROOT, 'privacy.html')
 
 TOOLS = {
     'naver': {'script-src': ['https://wcs.naver.net'], 'connect-src': ['https://wcs.naver.com'],
-              'row': ('네이버 주식회사 (검색광고 프리미엄 로그분석·네이버 애널리틱스)', '네이버 검색·광고 유입 통계, 광고 전환 측정'), 'ad': True},
+              'row': ('네이버 주식회사 (검색광고 전환 추적)', '광고 유입, 상담·주문 신청 완료, 승인된 구매와 결제 금액 측정'), 'ad': True},
     'meta': {'script-src': ['https://connect.facebook.net'], 'connect-src': ['https://www.facebook.com', 'https://connect.facebook.net'],
              'row': ('Meta Platforms, Inc. (Meta 픽셀)', '페이스북·인스타그램 광고 전환 측정과 맞춤형 광고'), 'ad': True},
     'kakao': {'script-src': ['https://t1.daumcdn.net', 'https://t1.kakaocdn.net'], 'connect-src': ['https://*.ds.kakao.com'],
@@ -66,14 +66,14 @@ def privacy_block(on):
         return f'{START}{END}'
     rows = '\n'.join(f'            <tr><td>{TOOLS[k]["row"][0]}</td><td>{TOOLS[k]["row"][1]}</td></tr>' for k in ads)
     return f'''{START}
-        <p>광고를 보고 들어온 방문자가 상담·주문을 했는지 확인하고 관심 있을 만한 광고를 보여 주기 위해(맞춤형 광고) 아래 광고 도구가 쿠키 등으로 방문 페이지·기기 정보 같은 이용 기록(행태정보)을 수집합니다. 신청서·주문서에 입력한 이름·연락처·내용은 보내지 않습니다.</p>
+        <p>선택 측정을 허용하면 아래 광고 도구가 쿠키 등을 이용해 방문 페이지와 기기 정보 등 이용 기록을 수집합니다. 신청서·주문서에 입력한 이름·연락처·내용은 보내지 않습니다.</p>
         <table>
           <thead><tr><th>사업자 (도구)</th><th>목적</th></tr></thead>
           <tbody>
 {rows}
           </tbody>
         </table>
-        <p>행태정보는 각 광고 사업자가 정한 기간(대개 2년 이내) 동안 보관하며, 브라우저에서 쿠키를 거부하거나 휴대폰 설정에서 광고 식별자를 재설정·제한하면 맞춤형 광고를 거부할 수 있습니다.</p>
+        <p>이 항목의 ‘거절’ 버튼으로 선택을 철회할 수 있습니다. 브라우저 설정에서 저장된 쿠키를 삭제할 수 있습니다.</p>
         {END}'''
 
 

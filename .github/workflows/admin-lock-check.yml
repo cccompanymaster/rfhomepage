@@ -8,7 +8,7 @@ name: 관리자 잠금 점검
 on:
   push:
     branches: [claude/homepage-reference-designs-SXEMC]
-    paths: ['worker/index.js', 'worker/admin.html', 'worker/login.html', 'wrangler.toml', '.assetsignore', '.github/workflows/admin-lock-check.yml']
+    paths: ['worker/index.js', 'worker/metrics.js', 'worker/admin.html', 'worker/login.html', 'wrangler.toml', '.assetsignore', '.github/workflows/admin-lock-check.yml']
   schedule:
     - cron: '17 1 * * 1'          # 매주 월 10:17 (한국 시간)
   workflow_dispatch:
@@ -48,7 +48,7 @@ jobs:
           UA='Mozilla/5.0 (admin-lock-check)'
           # 원고 데이터에만 있는 문자열 / 관리자 화면에만 있는 문자열
           DATA_MARK='"columns":['
-          PAGE_MARK='칼럼 관리 · NOAH 관리자'
+          PAGE_MARK='유입·전환과 칼럼 관리 · NOAH 관리자'
           probe() {   # 이름, 추가 curl 인자..., 마지막 인자 = 경로
             name="$1"; shift
             path="${@: -1}"; set -- "${@:1:$(($#-1))}"
@@ -65,6 +65,7 @@ jobs:
           probe '로그인 없이'                   /admin/
           probe '로그인 없이'                   /admin
           probe '로그인 없이'                   /admin/data.json
+          probe '로그인 없이 통계'              /admin/metrics.json
           probe '로그인 없이'                   /admin/index.html
           probe '대문자 주소'                   /ADMIN/data.json
           probe '인코딩 우회'                   -L /%61dmin/data.json

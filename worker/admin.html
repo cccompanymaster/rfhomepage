@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>칼럼 관리 · NOAH 관리자</title>
+<title>유입·전환과 칼럼 관리 · NOAH 관리자</title>
 <link rel="stylesheet" href="/assets/fonts/pretendard/pretendard.css">
 <style>
 :root {
@@ -111,6 +111,19 @@ table.list .s { color: var(--mute); font-size: 12px; }
 .empty { padding: 40px 20px; text-align: center; color: var(--mute); }
 .err { padding: 20px; color: #a11; }
 footer.foot { color: var(--mute); font-size: 12px; padding: 28px 0 40px; }
+.traffic { padding-bottom:32px }
+.traffic h1 { font-size:clamp(22px,4vw,32px); margin:18px 0 2px; letter-spacing:-.04em }
+.traffic h2 { font-size:18px; margin:22px 0 8px }
+.traffic .tools { margin-top:16px }
+.traffic input[type=date] { border:1px solid var(--line); border-radius:8px; padding:6px; max-width:100% }
+.traffic .stats { grid-template-columns:repeat(auto-fit,minmax(125px,1fr)); margin:12px 0 }
+.traffic .tablescroll { overflow:auto }
+.traffic table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; white-space:nowrap }
+.traffic th,.traffic td { padding:7px 12px; border-bottom:1px solid var(--line-soft); text-align:right }
+.traffic th { color:var(--sub); font-size:13px; background:#fbfaf8 }
+.traffic th:first-child,.traffic td:first-child { text-align:left }
+.traffic .note { margin:4px 0 }
+[hidden] { display:none !important }
 
 @media (max-width: 900px) {
   .stats { grid-template-columns: repeat(3, 1fr); }
@@ -135,7 +148,7 @@ footer.foot { color: var(--mute); font-size: 12px; padding: 28px 0 40px; }
 <body>
 <header class="top">
   <div class="wrap">
-    <span class="logo">NOAH <b>관리자</b> · 칼럼</span>
+    <span class="logo">NOAH <b>관리자</b></span>
     <span class="meta" id="gen">불러오는 중…</span>
     <a class="site" href="/columns/" target="_blank" rel="noopener">사이트 칼럼 목록 ↗</a>
     <form class="out" method="post" action="/admin/logout"><button type="submit">로그아웃</button></form>
@@ -145,11 +158,25 @@ footer.foot { color: var(--mute); font-size: 12px; padding: 28px 0 40px; }
 <main class="wrap">
   <section class="stats" id="stats" aria-label="요약"></section>
   <nav class="tabs" aria-label="보기 전환">
+    <a href="#/metrics" data-tab="metrics">유입·전환</a>
     <a href="#/queue" data-tab="queue">대기 주제<span class="n" id="n-queue"></span></a>
     <a href="#/columns" data-tab="columns">원고<span class="n" id="n-columns"></span></a>
     <a href="#/done" data-tab="done">발행 기록<span class="n" id="n-done"></span></a>
     <a href="#/hold" data-tab="hold">보류·메모<span class="n" id="n-hold"></span></a>
   </nav>
+  <section class="traffic" id="traffic" hidden>
+    <h1>유입·전환</h1>
+    <p class="note">측정을 허용한 브라우저에서 수집한 건수입니다. 유입 채널은 같은 탭에서 최근에 들어온 경로를 기준으로 합니다. 결제는 승인 확인 후 집계합니다.</p>
+    <form id="metric-filter" class="tools">
+      <label>시작일 <input id="metric-from" type="date" required></label>
+      <label>종료일 <input id="metric-to" type="date" required></label>
+      <button type="submit" class="btn primary">조회</button>
+      <button type="button" class="btn" data-days="7">최근 7일</button>
+      <button type="button" class="btn" data-days="30">최근 30일</button>
+    </form>
+    <p class="note" id="metric-status" role="status"></p>
+    <div id="metric-results"></div>
+  </section>
   <div id="view"><div class="panel empty">데이터를 불러오는 중입니다…</div></div>
   <footer class="foot" id="foot"></footer>
 </main>
@@ -160,6 +187,9 @@ footer.foot { color: var(--mute); font-size: 12px; padding: 28px 0 40px; }
   var D = null;
   var state = { q: '', cl: '', flagged: false, sort: 'new' };
   var $ = function (s, el) { return (el || document).querySelector(s); };
+  var metricVersion = 0;
+  var eventLabels = {view:'페이지 조회', consult:'상담 접수', brochure:'소개서 접수', order:'주문 접수', intake:'사전 정보 접수', purchase:'구매 완료'};
+  var channelLabels = {direct:'직접·출처 없음', internal:'사이트 내부', naver:'네이버', naver_ads:'네이버 광고', google:'구글', google_ads:'구글 광고', other_search:'기타 검색', social:'소셜·커뮤니티', ai:'AI 서비스', campaign:'기타 캠페인', referral:'기타 외부 사이트'};
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -181,6 +211,68 @@ footer.foot { color: var(--mute); font-size: 12px; padding: 28px 0 40px; }
     return (d.getUTCMonth() + 1) + '/' + d.getUTCDate() + '(' + WD[d.getUTCDay()] + ')';
   }
   function clName(k) { return (D.clusters && D.clusters[k]) || k || '—'; }
+
+  function metricRows(rows, key) {
+    var groups = new Map();
+    rows.forEach(function (row) {
+      if (!groups.has(row[key])) groups.set(row[key], {});
+      groups.get(row[key])[row.event] = row.n;
+    });
+    return Array.from(groups.entries()).sort(function (a,b) {
+      return key === 'day' ? b[0].localeCompare(a[0]) : (b[1].view || 0) - (a[1].view || 0) || a[0].localeCompare(b[0]);
+    });
+  }
+  function metricTable(title, first, rows, key, limit) {
+    var cells = Object.keys(eventLabels);
+    return '<h2>' + title + '</h2><div class="panel tablescroll" tabindex="0" aria-label="' + title + '"><table><thead><tr><th scope="col">' + first + '</th>' +
+      cells.map(function (k) { return '<th scope="col">' + eventLabels[k] + '</th>'; }).join('') + '</tr></thead><tbody>' +
+      metricRows(rows,key).slice(0,limit).map(function (entry) {
+        return '<tr><td>' + esc((key === 'source' && channelLabels[entry[0]]) || entry[0]) + '</td>' +
+          cells.map(function (k) { return '<td>' + (entry[1][k] || 0).toLocaleString('ko-KR') + '</td>'; }).join('') + '</tr>';
+      }).join('') + '</tbody></table></div>';
+  }
+  async function loadMetrics() {
+    var version = ++metricVersion, from = $('#metric-from').value, to = $('#metric-to').value;
+    var results = $('#metric-results'), status = $('#metric-status');
+    results.replaceChildren();
+    if (!from || !to || from > to) { status.textContent = '시작일이 종료일보다 늦지 않도록 선택해 주세요.'; return; }
+    status.textContent = '통계를 불러오는 중입니다…';
+    try {
+      var response = await fetch('/admin/metrics.json?' + new URLSearchParams({from:from,to:to}), {cache:'no-store',credentials:'same-origin'});
+      if (response.status === 401) { location.replace('/admin/'); return; }
+      if (!response.ok) throw new Error('HTTP ' + response.status);
+      var report = await response.json();
+      if (version !== metricVersion) return;
+      status.textContent = report.start + ' ~ ' + report.end + ' · 한국 시간 · ' + (report.days.length ? '조회한 시점의 누적 건수' : '이 기간에 수집된 기록이 없습니다.');
+      if (!report.days.length) return;
+      var totals = {};
+      report.days.forEach(function (r) { totals[r.event] = (totals[r.event] || 0) + r.n; });
+      results.innerHTML = '<div class="stats">' + Object.keys(eventLabels).map(function(k) {
+        return '<div class="stat"><div class="k">' + eventLabels[k] + '</div><div class="v">' + (totals[k] || 0).toLocaleString('ko-KR') + '</div></div>';
+      }).join('') + '</div>' + metricTable('유입 채널별 실적','유입 채널',report.sources,'source',20) +
+        metricTable('조회수 상위 20개 페이지','공개 경로',report.pages,'page',20) +
+        metricTable('날짜별 실적','기록일',report.days,'day',90);
+    } catch (err) {
+      if (version === metricVersion) status.textContent = '집계를 불러오지 못했습니다. 날짜를 확인한 뒤 다시 조회해 주세요. (' + err.message + ')';
+    }
+  }
+  function metricPeriod(days) {
+    var today = kstNow().ymd;
+    $('#metric-from').value = addDays(today,1-days);
+    $('#metric-to').value = today;
+  }
+  function openMetrics() {
+    setTab('metrics');
+    var today = kstNow().ymd;
+    ['#metric-from','#metric-to'].forEach(function (id) { $(id).min = addDays(today,-89); $(id).max = today; });
+    if (!$('#metric-from').value) metricPeriod(7);
+    loadMetrics();
+  }
+  $('#metric-filter').addEventListener('submit', function(e){ e.preventDefault(); loadMetrics(); });
+  $('#metric-filter').addEventListener('click', function(e) {
+    var days = e.target.dataset.days;
+    if (days) { metricPeriod(Number(days)); loadMetrics(); }
+  });
 
   // 대기 주제마다 예상 발행일 — 하루 2편, 매일 14:37 작업 기준
   function schedule() {
@@ -413,9 +505,13 @@ footer.foot { color: var(--mute); font-size: 12px; padding: 28px 0 40px; }
   }
 
   function route() {
-    if (!D) return;
     var h = location.hash.replace(/^#\/?/, '');
     var parts = h.split('/');
+    var traffic = !h || parts[0] === 'metrics';
+    $('#traffic').hidden = !traffic;
+    ['#stats','#view','#foot','#gen'].forEach(function(id) { $(id).hidden = traffic; });
+    if (traffic) return openMetrics();
+    if (!D) return;
     if (parts[0] === 'columns' && parts[1]) return viewDetail(decodeURIComponent(parts[1]));
     if (parts[0] === 'columns') return viewColumns();
     if (parts[0] === 'done') return viewDone();
@@ -428,6 +524,7 @@ footer.foot { color: var(--mute); font-size: 12px; padding: 28px 0 40px; }
     if (tr && !e.target.closest('a')) location.hash = '#/columns/' + tr.dataset.slug;
   });
   window.addEventListener('hashchange', route);
+  route();
 
   fetch('/admin/data.json', { credentials: 'same-origin', cache: 'no-store' })
     .then(function (r) {
@@ -440,7 +537,7 @@ footer.foot { color: var(--mute); font-size: 12px; padding: 28px 0 40px; }
       renderStats();
       $('#foot').textContent = '원고 ' + D.columns.length + '편 · 대기열 ' + D.queue.length + '줄 · 보완할 점은 발행 점검(check_columns.py)과 같은 기준의 요약이며, ' +
         D.strictSince + ' 이후 글은 분량·출처 링크까지 봅니다. 이 화면은 검색엔진에 노출되지 않습니다.';
-      route();
+      if ($('#traffic').hidden) route();
     })
     .catch(function (e) {
       $('#view').innerHTML = '<div class="panel err">데이터를 불러오지 못했습니다 (' + esc(e.message) + '). 새로고침해 보세요.</div>';

@@ -1,7 +1,7 @@
-// NOAH 관리자 화면(/admin) — 로그인한 사람에게만 칼럼 대기열·원고를 보여 줍니다.
+// NOAH 관리자 화면(/admin) — 로그인한 사람에게 유입 통계와 칼럼 대기열·원고를 보여 줍니다.
 //
 // - 사이트의 나머지 페이지는 예전처럼 정적 파일(assets)이 그대로 내보냅니다.
-//   wrangler.toml 의 run_worker_first 가 /admin 경로만 이 워커로 보냅니다.
+//   wrangler.toml 의 run_worker_first 가 관리자 경로와 통계 수집 요청을 이 워커로 보냅니다.
 // - 관리자 화면과 데이터는 정적 파일이 아니라 이 워커 안에 묶여 있어서,
 //   주소를 바꿔 부르는 식으로 정적 파일 쪽에서 우회해 볼 수 없습니다.
 // - 비밀번호는 저장소에 두지 않습니다. Cloudflare 대시보드에서 비밀 값 ADMIN_PASSWORD 로 넣습니다.
@@ -12,6 +12,8 @@
 import PAGE from './admin.html';
 import LOGIN from './login.html';
 import DATA from './admin-data.json';
+import { recordMetric, readMetrics } from './metrics.js';
+export { SiteMetrics } from './metrics.js';
 
 const COOKIE = '__Host-noah_admin';
 const SESSION_SECONDS = 8 * 60 * 60;
@@ -112,6 +114,7 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     const path = url.pathname;
+    if (path === '/api/metrics') return recordMetric(request, env);
     const isAdmin = path === '/admin' || path.startsWith('/admin/');
     if (!isAdmin) return env.ASSETS.fetch(request);
 
@@ -120,7 +123,7 @@ export default {
       const why = env.ADMIN_PASSWORD
         ? 'Cloudflare에 넣은 관리자 비밀번호가 12자보다 짧아 쓸 수 없습니다.'
         : '관리자 비밀번호가 아직 Cloudflare에 설정되지 않았습니다.';
-      if (path === '/admin/data.json') return respond('{"error":"locked"}', 503, 'application/json; charset=utf-8');
+      if (path === '/admin/data.json' || path === '/admin/metrics.json') return respond('{"error":"locked"}', 503, 'application/json; charset=utf-8');
       return locked(why);
     }
 
@@ -156,8 +159,12 @@ export default {
     if (path === '/admin') return redirect('/admin/');
 
     const ok = await validSession(request, env);
-    if (path === '/admin/data.json') {
+    if (path === '/admin/data.json' || path === '/admin/metrics.json') {
       if (!ok) return respond('{"error":"login"}', 401, 'application/json; charset=utf-8');
+      if (path === '/admin/metrics.json') {
+        const report = await readMetrics(url, env);
+        return respond(JSON.stringify(report || {error: 'date_range'}), report ? 200 : 400, 'application/json; charset=utf-8');
+      }
       return respond(JSON.stringify(DATA), 200, 'application/json; charset=utf-8');
     }
     if (path === '/admin/') return ok ? page(PAGE, 200) : loginPage('');
