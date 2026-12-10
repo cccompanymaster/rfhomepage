@@ -73,7 +73,7 @@
 - [홈페이지 예약 기능, 직접 만들까 네이버 예약을 붙일까](https://noahhomepage.co.kr/columns/booking-system): 방법별·업종별 비교
 - [제작 과정·자주 묻는 질문](https://noahhomepage.co.kr/process#faq): 포함 항목, 수정 범위, 호스팅·도메인
 
-## 홈페이지 제작 칼럼 (153편)
+## 홈페이지 제작 칼럼 (155편)
 
 - [칼럼 전체](https://noahhomepage.co.kr/columns/)
 - [비용·견적](https://noahhomepage.co.kr/columns/topic/cost): 제작비 구성, 견적 비교 기준
@@ -89,6 +89,8 @@
 
 ### 최근 칼럼
 
+- [구글 애즈 검색광고 처음 시작하기 — 스마트 모드, 키워드 검색 유형, 예산과 전환](https://noahhomepage.co.kr/columns/google-ads-search-start): 계정을 만들면 대부분 간단한 스마트 모드로 시작합니다.
+- [인스타그램 광고 처음 시작하기 — '홍보하기' 버튼과 광고 관리자, 무엇부터](https://noahhomepage.co.kr/columns/instagram-ads-start): 처음엔 괜찮습니다.
 - [카카오톡 채널, 단골 관리에 쓰는 법 — 만들기부터 메시지 보낼 때 지킬 규칙까지](https://noahhomepage.co.kr/columns/kakao-channel-regulars): 보낼 수 있지만 규칙이 있습니다.
 - [당근 비즈프로필로 동네 손님 만나기 — 무료로 할 것과 광고는 언제](https://noahhomepage.co.kr/columns/daangn-bizprofile): 해 볼 만합니다.
 - [카카오맵에 가게 등록하는 법 — 매장관리로 직접 올리고 정보 지키기](https://noahhomepage.co.kr/columns/kakao-map-register): 카카오비즈니스의 '매장관리'에서 사장님이 직접 등록합니다.
@@ -97,5 +99,3 @@
 - [이미지·폰트 저작권 경고장을 받았을 때 — 돈부터 보내지 말고 확인할 순서](https://noahhomepage.co.kr/columns/copyright-warning-letter): 바로 내지 마세요.
 - [홈페이지에 고객 후기 올릴 때 지킬 것 — 표시, 숨기지 않기, 동의, AI 가상 후기](https://noahhomepage.co.kr/columns/homepage-customer-reviews): 실제 고객의 후기를 동의를 받아 원문 그대로 올리면 됩니다.
 - [홈페이지 팝업 배너, 언제 쓰고 어떻게 만들까 — 모바일에서 손님을 쫓지 않는 법](https://noahhomepage.co.kr/columns/homepage-popup-banner): 휴무·이벤트·가격 변경처럼 지금 꼭 알릴 것에 짧게 쓰면 괜찮습니다.
-- [AI 상위노출(AEO·GEO) 대행, 무엇을 사는 건가 — 'AI 답변에 우리 가게가 나오게' 상품 고르는 법](https://noahhomepage.co.kr/columns/ai-seo-agency-check): AI가 읽고 인용하기 쉬운 구조와 콘텐츠를 다듬는 작업을 사는 것이지, 인용 자체를 사는 것은 아닙니다.
-- [구글 상위노출 대행, 무엇을 해 주고 무엇은 약속할 수 없나 — 구글이 밝힌 기준으로 고르기](https://noahhomepage.co.kr/columns/google-seo-agency-check): 대행사는 키워드 분석, 페이지 구조·속도·메타 개선, 콘텐츠 보강을 해 줄 수 있지만 순위는 약속할 수 없습니다.

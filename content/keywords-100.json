@@ -933,6 +933,18 @@
       "kw": "카카오톡 채널",
       "slug": "kakao-channel-regulars",
       "cluster": "marketing"
+    },
+    {
+      "n": 154,
+      "kw": "인스타그램 광고",
+      "slug": "instagram-ads-start",
+      "cluster": "marketing"
+    },
+    {
+      "n": 155,
+      "kw": "구글 애즈",
+      "slug": "google-ads-search-start",
+      "cluster": "marketing"
     }
   ]
 }
