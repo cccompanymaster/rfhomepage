@@ -1,3 +1,4 @@
+/assets/images/og/naver-place-ranking.png /assets/column-photos/local-search-1200.webp 301
 # Cloudflare Pages — 리다이렉트 규칙
 # 형식: <원본>  <목적지>  <상태코드>
 # 위에서 아래로 순서대로 매칭. 첫 매치만 적용됨.
