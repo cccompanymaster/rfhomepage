@@ -945,6 +945,18 @@
       "kw": "구글 애즈",
       "slug": "google-ads-search-start",
       "cluster": "marketing"
+    },
+    {
+      "n": 156,
+      "kw": "구글 리뷰",
+      "slug": "google-reviews-honest",
+      "cluster": "marketing"
+    },
+    {
+      "n": 157,
+      "kw": "미용실 마케팅",
+      "slug": "hair-salon-marketing",
+      "cluster": "marketing"
     }
   ]
 }
