@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-IndexNow — 새로 올리거나 고친 페이지를 검색엔진에 바로 알립니다.
+IndexNow — 새로 올리거나 고치거나 내린 페이지를 검색엔진에 바로 알립니다.
 네이버 서치어드바이저와 Bing(+ Yandex 등 IndexNow 참여 엔진)에 동시에 전달됩니다.
 
   python3 tools/indexnow.py                         # 사이트맵의 모든 URL
@@ -30,8 +30,14 @@ KEY = 'd1ebd682684f953fad9c2a85b7c238bf'
 ENDPOINTS = ['https://api.indexnow.org/indexnow', 'https://searchadvisor.naver.com/indexnow']
 
 
-def sitemap_urls(since=None):
-    sm = open(os.path.join(ROOT, 'sitemap.xml'), encoding='utf-8').read()
+def sitemap_urls(since=None, ref=None):
+    if ref is None:
+        with open(os.path.join(ROOT, 'sitemap.xml'), encoding='utf-8') as source:
+            sm = source.read()
+    else:
+        if not subprocess.check_output(['git', 'ls-tree', '--name-only', ref, '--', 'sitemap.xml'], cwd=ROOT):
+            return []
+        sm = subprocess.check_output(['git', 'show', f'{ref}:sitemap.xml'], cwd=ROOT, encoding='utf-8')
     out = []
     for loc, rest in re.findall(r'<loc>([^<]+)</loc>(.*?)</url>', sm, re.S):
         m = re.search(r'<lastmod>([^<]+)</lastmod>', rest)
@@ -53,10 +59,12 @@ def file_to_url(path):
 
 
 def changed_urls(base, head):
-    """두 커밋 사이에 바뀐(추가·수정) HTML 중 사이트맵에 있는 주소만.
-       noindex 페이지(결제·약관·사전정보)는 사이트맵에 없으므로 자연히 빠집니다."""
+    """사이트맵에 새로 들어오거나 빠진 주소와 본문이 바뀐 공개 페이지를 알립니다."""
     if not base or set(base) == {'0'}:            # 브랜치 첫 푸시 등
-        base = f'{head}~1'
+        parents = subprocess.check_output(['git', 'rev-list', '--parents', '-n', '1', head], cwd=ROOT, text=True).split()
+        if len(parents) == 1:
+            return sitemap_urls(ref=head)
+        base = parents[1]
     try:
         names = subprocess.run(['git', 'diff', '--name-only', '--diff-filter=AM', base, head],
                                cwd=ROOT, check=True, capture_output=True, text=True).stdout.split()
@@ -68,8 +76,9 @@ def changed_urls(base, head):
         return re.sub(rb'<div class="rel grid [^"]+">.*?</div>', b'', raw, flags=re.S)
     existing = set(subprocess.check_output(['git','ls-tree','-r','--name-only',base,'columns'],
                                            cwd=ROOT, text=True).splitlines())
-    listed = set(sitemap_urls())
-    urls = []
+    previous = set(sitemap_urls(ref=base))
+    listed = set(sitemap_urls(ref=head))
+    urls = sorted(previous.symmetric_difference(listed))
     for n in names:
         u = file_to_url(n)
         if u and u in listed and u not in urls:
