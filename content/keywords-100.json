@@ -957,6 +957,18 @@
       "kw": "미용실 마케팅",
       "slug": "hair-salon-marketing",
       "cluster": "marketing"
+    },
+    {
+      "n": 158,
+      "kw": "인테리어 마케팅",
+      "slug": "interior-marketing",
+      "cluster": "marketing"
+    },
+    {
+      "n": 159,
+      "kw": "필라테스 마케팅",
+      "slug": "fitness-marketing",
+      "cluster": "marketing"
     }
   ]
 }
