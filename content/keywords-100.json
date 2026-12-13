@@ -969,6 +969,18 @@
       "kw": "필라테스 마케팅",
       "slug": "fitness-marketing",
       "cluster": "marketing"
+    },
+    {
+      "n": 160,
+      "kw": "홈페이지 문의",
+      "slug": "no-inquiries-checklist",
+      "cluster": "ops"
+    },
+    {
+      "n": 161,
+      "kw": "홈페이지 결제",
+      "slug": "homepage-card-payment",
+      "cluster": "guide"
     }
   ]
 }

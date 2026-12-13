@@ -63,8 +63,8 @@
 | 발행 2026-12-11 /columns/hair-salon-marketing | 미용실 마케팅, 무엇부터 할까 | 미용실마케팅 | 헤어샵마케팅 | /columns/hair-salon 과 겹치지 않게 '마케팅 채널' 관점 |
 | 발행 2026-12-12 /columns/interior-marketing | 인테리어·시공 업체 마케팅, 무엇부터 할까 | 인테리어마케팅 | 시공업체마케팅 | /columns/interior-homepage 와 겹치지 않게. 시공 사진 과장·남의 사진 사용 금지 |
 | 발행 2026-12-12 /columns/fitness-marketing | 필라테스·헬스장 마케팅, 무엇부터 할까 | 필라테스마케팅 | 헬스장마케팅, PT마케팅 | /columns/pilates-homepage·gym-homepage 와 겹치지 않게 '마케팅 채널' 관점 |
-| 대기 | 홈페이지 문의가 안 들어올 때 — 점검 순서 | 홈페이지문의 | 문의없음, 홈페이지효과 | /columns/conversion-rate·ranking-problems 와 겹치지 않게 '진단 순서'(유입 → 도착 → 행동 → 폼 오류) 관점 |
-| 대기 | 홈페이지에 카드 결제 붙이는 법 — PG 계약과 심사 | 홈페이지결제 | PG가입, 카드결제연동 | 수수료율 숫자는 두 곳 이상 확인될 때만. /columns/mail-order-registration 과 연결 |
+| 발행 2026-12-13 /columns/no-inquiries-checklist | 홈페이지 문의가 안 들어올 때 — 점검 순서 | 홈페이지문의 | 문의없음, 홈페이지효과 | /columns/conversion-rate·ranking-problems 와 겹치지 않게 '진단 순서'(유입 → 도착 → 행동 → 폼 오류) 관점 |
+| 발행 2026-12-13 /columns/homepage-card-payment | 홈페이지에 카드 결제 붙이는 법 — PG 계약과 심사 | 홈페이지결제 | PG가입, 카드결제연동 | 수수료율 숫자는 두 곳 이상 확인될 때만. /columns/mail-order-registration 과 연결 |
 | 대기 | 홈페이지가 해킹됐을 때 첫 대응 | 홈페이지해킹 | 악성코드, 해킹신고 | /columns/security-check(예방)·backup-guide 와 겹치지 않게 '사고 뒤 대응'. 신고 창구는 공식 안내로 확인 |
 | 대기 | 가게 도메인으로 이메일 만들기 | 도메인이메일 | 회사메일, 비즈니스메일 | 서비스별 요금은 두 곳 이상 확인된 것만 |
 | 대기 | 외국인 손님을 위한 영어 페이지 | 영문홈페이지 | 다국어홈페이지, 외국인손님 | /columns/manufacturing-homepage(B2B 영문)와 겹치지 않게 관광·매장 손님 관점. 자동 번역 품질 |
