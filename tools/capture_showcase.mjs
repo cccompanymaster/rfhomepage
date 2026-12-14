@@ -15,13 +15,14 @@
 //
 // Playwright 필요: npm i -D playwright  (Chromium 경로는 PW_CHROMIUM 으로 지정 가능)
 import { chromium } from 'playwright';
-import { readFileSync } from 'node:fs';
+import { mkdirSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = process.env.BASE_URL || 'http://localhost:8799';
 const OUT = path.join(ROOT, 'content/showcase/screens');
+mkdirSync(OUT, { recursive: true });
 const only = process.argv.slice(2);
 const { designs } = JSON.parse(readFileSync(path.join(ROOT, 'content/showcase/designs.json'), 'utf8'));
 
@@ -44,6 +45,20 @@ async function prepare(page) {
       if (!isTopBar) el.style.setProperty('display', 'none', 'important');
     }
   });
+  // 캡처 범위 안의 사진이나 서체가 로드되지 않은 채로 미리보기를 배포하지 않는다.
+  await page.evaluate(async () => {
+    const images = Array.from(document.images).filter(img => {
+      const box = img.getBoundingClientRect();
+      return box.width && box.height && box.top < 3 * innerHeight && box.bottom > 0;
+    });
+    await Promise.all(images.map(async img => {
+      img.loading = 'eager';
+      try { await img.decode(); }
+      catch { throw new Error('Image unavailable: ' + img.getAttribute('src')); }
+    }));
+    await document.fonts.ready;
+    if (Array.from(document.fonts).some(font => font.status === 'error')) throw new Error('Font unavailable');
+  });
   await page.waitForTimeout(1500);
 }
 
@@ -55,10 +70,14 @@ for (const d of designs) {
   ]) {
     // reducedMotion: 스크롤 연동 장면이 있는 템플릿은 최종 상태로 캡처 (예: keyboard 분해도)
     const ctx = await browser.newContext({ viewport: { width: v.vw, height: v.vh }, deviceScaleFactor: v.dpr, isMobile: v.mobile, hasTouch: v.mobile, reducedMotion: d.reducedMotion ? 'reduce' : 'no-preference' });
-    await ctx.route(/googletagmanager|google-analytics|ipify/, (r) => r.fulfill({ body: '{}' }));
+    await ctx.addInitScript(() => localStorage.setItem('cc_ad_measure_v1', 'no'));
+    await ctx.route('**/*', (route) => new URL(route.request().url()).origin === new URL(BASE).origin
+      ? route.continue() : route.abort());
     const page = await ctx.newPage();
     // query: 방문 시각에 따라 화면이 바뀌는 템플릿은 캡처 상태를 고정 (예: accounting ?tod=dawn)
-    await page.goto(`${BASE}/templates/${d.slug}.html${d.query || ''}`, { waitUntil: 'networkidle', timeout: 45000 }).catch(() => {});
+    const response = await page.goto(`${BASE}/templates/${d.slug}.html${d.query || ''}`, { waitUntil: 'networkidle', timeout: 45000 });
+    if (!response?.ok()) throw new Error(`Capture failed: ${d.slug} (${response?.status()})`);
+    await page.evaluate(() => document.fonts.ready);
     await prepare(page);
     await page.screenshot({ path: path.join(OUT, `${d.slug}-${v.name}.png`) });
     const h = await page.evaluate(() => document.documentElement.scrollHeight);

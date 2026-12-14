@@ -6,7 +6,7 @@
         → [다른 디자인 보기] / [홈페이지로 보기] / [이게 좋겠어요!] → 히어로
    첫 방문(세션당 1회) 자동 표시, 홈 레퍼런스 구간 버튼으로 다시 열 수 있음.
    ============================================================ */
-import { DESIGNS } from './showcase-data.js?v=fd0c3710';
+import { DESIGNS } from './showcase-data.js?v=4d3f9a5c';
 
 window.__scReady = true;   // <head> 안전장치: 이 스크립트가 안 뜨면 쇼케이스를 걷어냄
 
@@ -103,8 +103,9 @@ function measure() {
 function pairT(x, k, rot) {
   const { mw, H } = geo;
   const monBottom = H / 2 + (mw * 0.725 * k) / 2;
-  const mx = x - mw * k * 0.08;
-  const px = mx + mw * k * 0.42;
+  const mx = x - mw * k * 0.14;
+  // 휴대폰이 모니터의 오른쪽 메뉴와 작품명을 덮지 않게 기기 사이를 띄운다.
+  const px = mx + mw * k * 0.65;
   const r = rot ? ` rotateY(${rot}deg)` : '';
   return [
     `translateX(-50%) translate(${mx}px, ${monBottom - H}px)${r} scale(${k})`,
@@ -133,9 +134,7 @@ function place() {
         // 왼쪽 옆 쌍의 휴대폰 오른쪽 끝 ≤ 가운데 모니터 왼쪽 끝, 오른쪽 옆 쌍의 모니터 왼쪽 끝 ≥ 가운데 휴대폰 오른쪽 끝)
         const s = a === 1 ? 0.72 : 0.6;
         const gap = 32;
-        const dx = sgn < 0
-          ? Math.max(W * 0.52, mw * (0.58 + 0.47 * s) + gap)
-          : Math.max(W * 0.52, mw * (0.47 + 0.58 * s) + gap);
+        const dx = Math.max(W * 0.52, mw * 0.64 * (1 + s) + gap);
         op = a === 0 ? 1 : a === 1 ? 0.55 : 0;
         [mT, pT] = a === 0 ? pairT(0, 1, 0) : pairT(sgn * (a === 1 ? dx : dx + W * 0.4), s, -sgn * 14);
       }

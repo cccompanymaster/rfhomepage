@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko">
+<html lang="ko" data-type="place">
   <head>
 
     <!-- Google Analytics (GA4) -->
@@ -14,352 +14,157 @@
     <script src="/assets/js/tags.js?v=463f8e8a" defer></script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>화월 — 계절을 담아낸 일곱 코스</title>
+    <title>화월 — 계절을 담아낸 일곱 코스 · NOAH 디자인 시안</title>
     <link rel="canonical" href="https://noahhomepage.co.kr/templates/restaurant" />
-    <meta property="og:image" content="https://noahhomepage.co.kr/assets/images/previews/restaurant-desktop.webp?v=0dcb0b76" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://noahhomepage.co.kr/assets/images/previews/restaurant-desktop.webp?v=0dcb0b76" />
-    <meta name="description" content="화월(花月)은 한 달의 계절을 한 끼에 담는 모던 한식 다이닝입니다. 일곱 가지 코스, 한정된 자리." />
+    <meta property="og:image" content="https://noahhomepage.co.kr/assets/images/previews/restaurant-desktop.webp?v=88a689c1" />
+    <meta name="twitter:image" content="https://noahhomepage.co.kr/assets/images/previews/restaurant-desktop.webp?v=88a689c1" />
+    <meta name="description" content="서울 도산대로의 가상 한식 다이닝 화월. 담양 햇죽순으로 시작하는 오월의 일곱 접시와 음료 페어링을 소개합니다." />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="화월 — 계절을 담아낸 일곱 코스" />
-    <meta property="og:description" content="한식 모던 다이닝 화월의 셰프와 코스를 안내합니다." />
+    <meta property="og:title" content="화월 — 계절을 담아낸 일곱 코스 · NOAH 디자인 시안" />
+    <meta property="og:description" content="서울 도산대로의 가상 한식 다이닝 화월. 담양 햇죽순으로 시작하는 오월의 일곱 접시와 음료 페어링을 소개합니다." />
     <meta property="og:locale" content="ko_KR" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a0a0a'/%3E%3C/svg%3E" />
+    <meta name="page-type" content="place" />
+    <meta name="page-kind" content="place" />
+    <meta name="site-kind" content="other" />
+    <meta name="theme-color" content="#f05a36" />
+    <meta property="og:url" content="https://noahhomepage.co.kr/templates/restaurant" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23f05a36'/%3E%3C/svg%3E" />
     <link rel="stylesheet" href="/assets/fonts/pretendard/pretendard.css?v=35af2173" />
-    <link rel="stylesheet" href="/assets/fonts/noto-serif-kr/noto-serif-kr.css?v=40c0665d" />
+    <link rel="stylesheet" href="/assets/fonts/hahmlet/hahmlet.css?v=f4fadc77" />
     <link rel="stylesheet" href="/assets/fonts/cormorant-garamond/cormorant-garamond.css?v=6359ce6c" />
-    <link rel="stylesheet" href="/assets/fonts/nanum-myeongjo/nanum-myeongjo.css?v=72a7e1c3" />
-    <link rel="stylesheet" href="/assets/css/tw.css?v=d92e7755" />
-    <link rel="stylesheet" href="../assets/css/common.css?v=540a13bb" />
+    <script defer src="/assets/js/reference-dock.js?v=ce9b9588"></script>
     <style>
-      /* ===== 화월 — 계절 미식 매거진 (에디토리얼) ===== */
-      :root {
-        --paper: #f3eee4;
-        --paper-2: #ebe4d5;
-        --paper-hi: #faf7f0;
-        --ink: #16130f;
-        --ink-2: #4a443b;
-        --ink-3: #6b6356;
-        --rule: rgba(22, 19, 15, .16);
-        --rule-2: rgba(22, 19, 15, .5);
-        --gold: #d4af37;          /* 검정 위 가는 선·숫자 */
-        --gold-ink: #7d6019;      /* 종이 위 숫자 (대비 5.1:1) */
-        --night: #100e0b;
-        --night-2: #1a1713;
-        --night-ink: #efe7d6;
-        --night-soft: #a39a8a;
-        --night-rule: rgba(239, 231, 214, .14);
-        --f-display: 'Nanum Myeongjo', serif;
-        --f-latin: 'Cormorant Garamond', 'Nanum Myeongjo', serif;
-        --f-han: 'Noto Serif KR', serif;
-        --f-sans: 'Pretendard Variable', Pretendard, system-ui, sans-serif;
-        --wrap: 1240px;
-        --gut: 20px;
-        --side: max(var(--gut), calc((100% - var(--wrap)) / 2));
-        --ease: cubic-bezier(.2, .7, .2, 1);
-        --sec: clamp(88px, 11vw, 160px);
-      }
-      @media (min-width: 768px) { :root { --gut: 40px; } }
-      @media (min-width: 1280px) { :root { --gut: 56px; } }
-
-      html { font-synthesis: none; }
-      [tabindex="-1"]:focus { outline: none; }
-      body {
-        background: var(--paper); color: var(--ink);
-        font-family: var(--f-sans); font-size: 16px; line-height: 1.7; font-weight: 400;
-        -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
-        word-break: keep-all; overflow-wrap: break-word;
-      }
-      [id] { scroll-margin-top: 84px; }
-      ::selection { background: var(--ink); color: var(--paper); }
-      .wrap { max-width: calc(var(--wrap) + 2 * var(--gut)); margin: 0 auto; padding: 0 var(--gut); }
-      .display, .h2, .h3, .han, .latin, .quote, .prose { font-synthesis: none; }
-      .display { font-family: var(--f-display); font-weight: 400; letter-spacing: -0.035em; }
-      .han { font-family: var(--f-han); }
-      .latin { font-family: var(--f-latin); }
-      .it { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; letter-spacing: .01em; }
-
-      /* reveal (스크린샷 도구 규약) */
-      .reveal { opacity: 0; transform: translateY(18px); transition: opacity .9s var(--ease), transform .9s var(--ease); }
-      .reveal.in { opacity: 1; transform: none; }
-
-      /* 공통 텍스트 장치 */
-      .kicker { display: flex; align-items: center; gap: 12px; font-size: 13px; letter-spacing: .08em; color: var(--ink-3); font-weight: 600; }
-      .kicker .num { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; font-size: 17px; letter-spacing: 0; color: var(--gold-ink); }
-      .kicker::after { content: ''; flex: 0 0 40px; height: 1px; background: var(--rule-2); }
-      .h2 { font-family: var(--f-display); font-weight: 400; font-size: clamp(34px, 4.6vw, 62px); line-height: 1.16; letter-spacing: -0.035em; }
-      .lnum { font-variant-numeric: lining-nums; }
-      .lede { font-size: clamp(16px, 1.3vw, 18px); line-height: 1.8; color: var(--ink-2); }
-      .small { font-size: 13.5px; line-height: 1.7; color: var(--ink-3); }
-
-      /* 버튼 */
-      .btn { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 50px; padding: 0 26px; border: 1px solid var(--ink); font-family: var(--f-sans); font-size: 15px; font-weight: 600; letter-spacing: .01em; line-height: 1; transition: background .25s var(--ease), color .25s var(--ease), border-color .25s var(--ease); cursor: pointer; }
-      .btn .arr { display: inline-block; transition: transform .3s var(--ease); }
-      .btn:hover .arr { transform: translateX(4px); }
-      .btn-ink { background: var(--ink); color: var(--paper); }
-      .btn-ink:hover { background: #2e2820; border-color: #2e2820; }
-      .btn-line { background: transparent; color: var(--ink); }
-      .btn-line:hover { background: var(--ink); color: var(--paper); }
-      .btn-paper { background: var(--night-ink); color: var(--night); border-color: var(--night-ink); }
-      .btn-paper:hover { background: #fff; border-color: #fff; }
-      .btn-sm { min-height: 40px; padding: 0 18px; font-size: 14px; }
-      .link-u { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600; color: var(--ink); background: linear-gradient(currentColor, currentColor) 0 100% / 100% 1px no-repeat; padding: 6px 0 4px; transition: background-size .35s var(--ease); }
-      .link-u:hover { background-size: 0 1px; background-position: 100% 100%; }
-      a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
-      .night a:focus-visible, .night button:focus-visible { outline-color: var(--gold); }
-
-      /* ===== 마스트헤드 ===== */
-      .mast { position: sticky; top: 0; z-index: 50; background: rgba(243, 238, 228, .92); -webkit-backdrop-filter: blur(12px) saturate(1.1); backdrop-filter: blur(12px) saturate(1.1); border-bottom: 1px solid var(--rule); }
-      .mast-in { height: 60px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; }
-      .mast-nav { display: none; }
-      .mast-nav a, .side-link a { position: relative; font-size: 14px; color: var(--ink-2); padding: 6px 0; transition: color .2s; }
-      .mast-nav a::after, .side-link a::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--ink); transform: scaleX(0); transform-origin: left; transition: transform .3s var(--ease); }
-      .mast-nav a:hover, .side-link a:hover { color: var(--ink); }
-      .mast-nav a:hover::after, .side-link a:hover::after { transform: scaleX(1); }
-      .mast-logo { grid-column: 2; display: inline-flex; align-items: baseline; gap: 10px; color: var(--ink); }
-      .mast-logo .han { font-size: 25px; font-weight: 500; letter-spacing: .04em; line-height: 1; }
-      .mast-logo .en { font-family: 'Cormorant Garamond', serif; font-size: 12px; font-weight: 600; letter-spacing: .32em; text-transform: uppercase; color: var(--ink-3); }
-      .mast-right { grid-column: 3; display: flex; align-items: center; justify-content: flex-end; gap: 10px; }
-      .mast-right .side-link { display: none; }
-      .menu-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 12px; font-size: 14px; font-weight: 600; color: var(--ink); border: 1px solid var(--rule); background: transparent; cursor: pointer; }
-      .menu-btn .bars { width: 14px; height: 8px; border-top: 1px solid currentColor; border-bottom: 1px solid currentColor; transition: transform .3s var(--ease); }
-      .menu-btn[aria-expanded="true"] .bars { transform: scaleY(.3); }
-      .mnav { position: absolute; left: 0; right: 0; top: 100%; background: var(--paper); border-bottom: 1px solid var(--rule); box-shadow: 0 24px 40px -24px rgba(22, 19, 15, .35); }
-      .mnav[hidden] { display: none; }
-      .mnav ol { padding: 8px var(--gut) 20px; }
-      .mnav a { display: flex; align-items: baseline; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--rule); font-family: var(--f-display); font-size: 20px; letter-spacing: -0.02em; color: var(--ink); }
-      .mnav a .it { font-size: 16px; color: var(--gold-ink); min-width: 22px; }
-      @media (max-width: 420px) { .mast-logo .en { display: none; } .menu-btn .lbl { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } }
-      @media (min-width: 1024px) {
-        .mast-in { height: 72px; }
-        .mast-nav { display: flex; gap: 28px; justify-content: flex-end; padding-right: 20px; }
-        .mast-right { justify-content: space-between; }
-        .mast-right .side-link { display: flex; gap: 28px; padding-left: 20px; }
-        .menu-btn { display: none; }
-        .mnav { display: none !important; }
-      }
-
-      /* ===== 히어로: 매거진 오프너 ===== */
-      .folio { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--rule); font-size: 12.5px; letter-spacing: .06em; color: var(--ink-3); }
-      .folio .it { font-size: 15px; color: var(--ink-2); }
-      .folio .f-r { display: none; }
-      @media (min-width: 768px) { .folio .f-r { display: block; } }
-      .hero { padding-bottom: clamp(64px, 8vw, 120px); }
-      .hero-grid { display: grid; grid-template-columns: [full-start] var(--side) [c-start] minmax(0, 1fr) [c-end] var(--side) [full-end]; row-gap: 40px; padding-top: 36px; }
-      .hero-text { grid-column: c-start / c-end; }
-      .hero-fig { grid-column: full-start / full-end; margin: 0; }
-      .hero-kicker { font-size: 13.5px; letter-spacing: .06em; color: var(--ink-3); font-weight: 600; }
-      .hero h1 { margin-top: 22px; font-size: clamp(44px, 9.4vw, 76px); line-height: 1.1; }
-      .hero h1 .line { display: block; white-space: nowrap; }
-      .standfirst { margin-top: 26px; max-width: 30em; font-family: var(--f-display); font-size: clamp(17px, 1.45vw, 20px); line-height: 1.85; color: var(--ink-2); letter-spacing: -0.01em; }
-      .hero-cta { margin-top: 34px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; }
-      .hero-facts { margin-top: 44px; display: grid; grid-template-columns: repeat(3, auto); justify-content: start; border-top: 1px solid var(--rule-2); }
-      .hero-facts div { padding: 14px 14px 0 0; margin-right: 14px; border-right: 1px solid var(--rule); }
-      @media (min-width: 480px) { .hero-facts div { padding-right: 22px; margin-right: 22px; } }
-      .hero-facts div:last-child { border-right: 0; margin-right: 0; }
-      .hero-facts dt { font-size: 12.5px; letter-spacing: .06em; color: var(--ink-3); }
-      .hero-facts dd { margin-top: 4px; font-variant-numeric: lining-nums; font-family: var(--f-latin); font-size: clamp(19px, 4.8vw, 22px); font-weight: 500; line-height: 1.2; letter-spacing: .01em; white-space: nowrap; }
-      .hero-facts dd .ko { font-family: var(--f-display); font-size: 18px; }
-      .fig-img { position: relative; overflow: hidden; background: #0d0b09; }
-      .fig-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
-      .hero-fig .fig-img { aspect-ratio: 4 / 3; }
-      .hero-fig .fig-img img { object-position: 45% 60%; }
-      .figcap { display: flex; gap: 14px; align-items: baseline; margin-top: 12px; font-size: 13px; line-height: 1.6; color: var(--ink-3); }
-      .figcap .it { flex: none; font-size: 15px; color: var(--ink-2); }
-      .hero-fig .figcap { padding: 0 var(--side); }
-      @media (min-width: 900px) {
-        .hero-grid { grid-template-columns: [full-start] var(--side) [c-start] minmax(0, 5.6fr) [gap] clamp(32px, 4vw, 72px) [fig] minmax(0, 6.4fr) [c-end] var(--side) [full-end]; align-items: stretch; padding-top: clamp(40px, 5vw, 64px); }
-        .hero-text { grid-column: c-start / gap; padding-bottom: 2px; }
-        .hero h1 { font-size: clamp(50px, 6.3vw, 96px); }
-        .hero-fig { grid-column: fig / full-end; display: flex; flex-direction: column; }
-        .hero-fig .fig-img { aspect-ratio: auto; flex: 1 1 auto; min-height: 440px; }
-        .hero-fig .figcap { padding: 0 var(--side) 0 0; }
-      }
-
-      /* ===== 목차 스트립 ===== */
-      .toc { border-top: 1px solid var(--ink); border-bottom: 1px solid var(--rule); }
-      .toc ol { display: grid; grid-template-columns: 1fr; }
-      .toc a { display: grid; grid-template-columns: 34px 1fr; gap: 4px 10px; align-items: baseline; padding: 16px 0; border-bottom: 1px solid var(--rule); transition: background .25s; }
-      .toc li:last-child a { border-bottom: 0; }
-      .toc .it { font-size: 18px; color: var(--gold-ink); }
-      .toc .t { font-family: var(--f-display); font-size: 19px; letter-spacing: -0.02em; }
-      .toc .d { grid-column: 2; font-size: 13px; color: var(--ink-3); }
-      .toc a:hover .t { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; }
-      @media (min-width: 768px) {
-        .toc ol { grid-template-columns: repeat(4, 1fr); }
-        .toc a { border-bottom: 0; border-right: 1px solid var(--rule); padding: 22px 20px 24px; }
-        .toc li:first-child a { padding-left: 0; }
-        .toc li:last-child a { border-right: 0; }
-      }
-
-      /* ===== 01 셰프의 노트 (아티클) ===== */
-      .sec { padding: var(--sec) 0; }
-      .sec-head { display: grid; gap: 22px; margin-bottom: clamp(44px, 6vw, 80px); }
-      .byline { font-size: 13.5px; color: var(--ink-3); letter-spacing: .02em; }
-      .byline .it { font-size: 16px; color: var(--ink-2); }
-      .art { display: grid; gap: 48px; }
-      .art-fig .fig-img { aspect-ratio: 4 / 5; }
-      .art-fig .fig-img img { object-position: 80% 50%; }
-      .bio { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--rule-2); }
-      .bio h3 { font-size: 13px; letter-spacing: .06em; color: var(--ink-3); font-weight: 600; }
-      .bio p { margin-top: 10px; font-family: var(--f-display); font-size: 17px; line-height: 1.75; }
-      .bio ul { margin-top: 12px; }
-      .bio li { padding: 9px 0; border-top: 1px solid var(--rule); font-size: 14px; color: var(--ink-2); }
-      .prose { font-family: var(--f-display); font-size: clamp(17px, 1.25vw, 18.5px); line-height: 1.95; color: var(--ink); letter-spacing: -0.005em; }
-      .prose p + p { margin-top: 1.1em; }
-      .prose .drop::first-letter { float: left; font-size: 4.1em; line-height: .9; padding: .06em .12em 0 0; color: var(--ink); }
-      .quote { margin: 44px 0; padding: 28px 0 30px; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--rule); }
-      .quote .mark { display: block; font-family: 'Cormorant Garamond', serif; font-size: 64px; line-height: .5; height: 26px; color: var(--gold-ink); }
-      .quote p { font-family: var(--f-display); font-size: clamp(26px, 2.7vw, 38px); line-height: 1.4; letter-spacing: -0.03em; }
-      .quote footer { margin-top: 14px; font-size: 13px; color: var(--ink-3); }
-      .notes { margin-top: 52px; }
-      .notes-h { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--ink); }
-      .notes-h h3 { font-family: var(--f-display); font-size: 22px; letter-spacing: -0.02em; }
-      .notes-h p { font-size: 13px; color: var(--ink-3); }
-      .notes ul { display: grid; grid-template-columns: 1fr; column-gap: 32px; }
-      .notes li { padding: 16px 0; border-bottom: 1px solid var(--rule); }
-      .notes li h4 { font-size: 15.5px; font-weight: 600; }
-      .notes li p { margin-top: 4px; font-size: 14.5px; color: var(--ink-2); line-height: 1.7; }
-      @media (min-width: 640px) { .notes ul { grid-template-columns: 1fr 1fr; } }
-      @media (min-width: 900px) {
-        .sec-head.split { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: end; column-gap: 48px; }
-        .art { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: clamp(40px, 6vw, 96px); align-items: start; }
-      }
-      .promise { margin-top: clamp(64px, 8vw, 112px); border-top: 1px solid var(--ink); }
-      .promise-h { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding: 16px 0 6px; }
-      .promise-h h3 { font-family: var(--f-display); font-size: 22px; letter-spacing: -0.02em; }
-      .promise-h p { font-size: 13px; color: var(--ink-3); }
-      .promise ol { display: grid; grid-template-columns: 1fr; }
-      .promise li { padding: 20px 0 22px; border-top: 1px solid var(--rule); }
-      .promise .n { font-variant-numeric: lining-nums; font-family: 'Cormorant Garamond', serif; font-size: 30px; line-height: 1; font-weight: 500; color: var(--gold-ink); }
-      .promise h4 { margin-top: 12px; font-size: 16px; font-weight: 600; }
-      .promise li p { margin-top: 6px; font-size: 14px; line-height: 1.7; color: var(--ink-2); }
-      @media (min-width: 640px) { .promise ol { grid-template-columns: 1fr 1fr; column-gap: 32px; } }
-      @media (min-width: 1024px) {
-        .promise ol { grid-template-columns: repeat(4, 1fr); column-gap: 0; }
-        .promise li { padding: 22px 24px 4px; border-top: 0; border-left: 1px solid var(--rule); }
-        .promise li:first-child { border-left: 0; padding-left: 0; }
-      }
-
-      /* ===== 02 코스 — 검정 반전 ===== */
-      .night { background: var(--night); color: var(--night-ink); }
-      .night .kicker { color: var(--night-soft); }
-      .night .kicker .num { color: var(--gold); }
-      .night .kicker::after { background: var(--gold); opacity: .6; }
-      .course { position: relative; }
-      .course-grid { display: grid; gap: 56px; }
-      .course-intro .h2 { margin-top: 22px; }
-      .course-intro .lede { margin-top: 22px; color: var(--night-soft); max-width: 26em; }
-      .price { margin-top: 36px; padding: 18px 0; border-top: 1px solid var(--gold); border-bottom: 1px solid var(--night-rule); display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }
-      .price .lbl { font-size: 13px; letter-spacing: .1em; color: var(--night-soft); }
-      .price .v { font-variant-numeric: lining-nums; font-family: 'Cormorant Garamond', serif; font-size: clamp(34px, 3.2vw, 44px); font-weight: 500; line-height: 1; letter-spacing: .01em; }
-      .price-note { margin-top: 10px; font-size: 13px; color: var(--night-soft); }
-      .course-intro .btn { margin-top: 28px; }
-      .course-fig { margin-top: 44px; }
-      .course-fig .fig-img { aspect-ratio: 5 / 4; background: var(--night); }
-      .course-fig .fig-img img { object-position: 60% 50%; transform: scale(1.35); transform-origin: 62% 55%; }
-      .course-fig .figcap { color: var(--night-soft); }
-      .course-fig .figcap .it { color: var(--night-ink); }
-      .menu-card { border-top: 1px solid var(--night-ink); }
-      .menu-card-h { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid var(--night-rule); font-size: 13px; letter-spacing: .06em; color: var(--night-soft); }
-      .menu-card-h .it { font-size: 16px; letter-spacing: .02em; color: var(--night-ink); }
-      .menu li { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 0 14px; padding: 22px 0 24px; border-bottom: 1px solid var(--night-rule); }
-      .menu .no { font-family: var(--f-han); font-weight: 300; font-size: 30px; line-height: 1.1; color: var(--gold); text-align: center; }
-      .m-line { display: flex; align-items: baseline; gap: 12px; }
-      .m-line h3 { font-family: var(--f-display); font-weight: 400; font-size: clamp(20px, 2vw, 25px); line-height: 1.35; letter-spacing: -0.025em; min-width: 0; }
-      .m-dots { flex: 1 1 auto; min-width: 20px; height: 1px; transform: translateY(-5px); background-image: radial-gradient(circle, rgba(239, 231, 214, .45) 1px, transparent 1.3px); background-size: 7px 3px; background-repeat: repeat-x; background-position: 0 50%; height: 3px; }
-      .m-cat { flex: none; font-size: 13px; letter-spacing: .04em; color: var(--night-soft); }
-      .m-desc { margin-top: 6px; font-size: 14.5px; line-height: 1.7; color: var(--night-soft); }
-      .menu-tea { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 0 14px; padding: 22px 0 6px; }
-      .menu-tea .no { font-family: var(--f-han); font-weight: 300; font-size: 26px; line-height: 1.2; color: var(--night-soft); text-align: center; }
-      .menu-tea .m-line h3 { font-size: clamp(18px, 1.6vw, 21px); }
-      .course-print { margin-top: clamp(56px, 7vw, 96px); display: grid; gap: 24px; border-top: 1px solid var(--night-rule); padding-top: 28px; }
-      .course-print h3 { font-size: 13px; letter-spacing: .06em; color: var(--night-ink); font-weight: 600; }
-      .course-print p { margin-top: 8px; font-size: 14px; line-height: 1.75; color: var(--night-soft); }
-      @media (min-width: 900px) {
-        .course-grid { grid-template-columns: minmax(0, 4.4fr) minmax(0, 7.6fr); column-gap: clamp(48px, 6vw, 104px); align-items: start; }
-        .menu li, .menu-tea { grid-template-columns: 64px minmax(0, 1fr); gap: 0 20px; }
-        .menu .no { font-size: 34px; }
-        .course-print { grid-template-columns: repeat(3, 1fr); column-gap: 40px; }
-      }
-
-      /* ===== 03 잔과 자리 ===== */
-      .trio { display: grid; gap: 0; border-top: 1px solid var(--ink); }
-      .trio > div { padding: 28px 0 36px; border-bottom: 1px solid var(--rule); }
-      .trio > div:last-child { border-bottom: 0; }
-      .trio h3 { display: flex; align-items: baseline; gap: 10px; font-size: 13px; letter-spacing: .06em; color: var(--ink-3); font-weight: 600; }
-      .trio h3 .it { font-size: 17px; letter-spacing: 0; color: var(--gold-ink); }
-      .trio .sub { margin-top: 14px; font-family: var(--f-display); font-size: clamp(22px, 2vw, 27px); line-height: 1.35; letter-spacing: -0.03em; }
-      .seats { display: flex; align-items: flex-end; gap: 12px; margin-top: 18px; }
-      .seats .big { font-variant-numeric: lining-nums; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(120px, 13vw, 184px); line-height: .78; letter-spacing: -0.04em; color: var(--ink); }
-      .seats .unit { font-family: var(--f-display); font-size: 26px; padding-bottom: 6px; }
-      .trio .body { margin-top: 18px; font-size: 15px; line-height: 1.75; color: var(--ink-2); }
-      .ledger { margin-top: 18px; }
-      .ledger li { padding: 14px 0; border-top: 1px solid var(--rule); }
-      .ledger li:first-child { border-top: 0; }
-      .l-row { display: flex; align-items: baseline; gap: 10px; }
-      .l-row h4 { font-size: 16px; font-weight: 600; min-width: 0; }
-      .l-dots { flex: 1 1 auto; min-width: 16px; height: 3px; transform: translateY(-3px); background-image: radial-gradient(circle, rgba(22, 19, 15, .4) 1px, transparent 1.3px); background-size: 7px 3px; background-repeat: repeat-x; }
-      .l-row .p { flex: none; font-variant-numeric: lining-nums; font-family: 'Cormorant Garamond', serif; font-size: 21px; font-weight: 600; letter-spacing: .01em; }
-      .l-row .p.t { font-family: var(--f-sans); font-size: 14px; font-weight: 600; color: var(--ink-2); letter-spacing: 0; }
-      .ledger li > p { margin-top: 4px; font-size: 14px; line-height: 1.7; color: var(--ink-2); }
-      @media (min-width: 1024px) {
-        .trio { grid-template-columns: 1fr 1fr 1fr; }
-        .trio > div { padding: 30px 36px 8px; border-bottom: 0; border-left: 1px solid var(--rule); }
-        .trio > div:first-child { padding-left: 0; border-left: 0; }
-        .trio > div:last-child { padding-right: 0; }
-      }
-
-      /* ===== 04 예약 ===== */
-      .reserve { background: var(--paper-2); }
-      .res-grid { display: grid; gap: 48px; }
-      .res-info .h2 { margin-top: 22px; }
-      .res-info .lede { margin-top: 24px; }
-      .terms { margin-top: 34px; border-top: 1px solid var(--ink); }
-      .terms div { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 12px; padding: 13px 0; border-bottom: 1px solid var(--rule); font-size: 14.5px; line-height: 1.65; }
-      .terms dt { color: var(--ink-3); font-size: 13px; letter-spacing: .04em; padding-top: 1px; }
-      .terms dd { color: var(--ink); }
-      .tel { margin-top: 26px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; }
-      .tel .lbl { font-size: 13px; color: var(--ink-3); letter-spacing: .06em; }
-      .tel a { font-variant-numeric: lining-nums; font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 500; letter-spacing: .02em; border-bottom: 1px solid var(--rule-2); line-height: 1.1; }
-      .form-card { background: var(--paper-hi); border: 1px solid var(--rule); padding: 28px 20px 30px; box-shadow: 0 1px 0 rgba(255,255,255,.6) inset, 0 30px 60px -40px rgba(22, 19, 15, .35); }
-      .form-card-h { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-bottom: 16px; margin-bottom: 22px; border-bottom: 1px solid var(--ink); }
-      .form-card-h h3 { font-family: var(--f-display); font-size: 24px; letter-spacing: -0.02em; }
-      .form-card-h p { font-size: 12.5px; color: var(--ink-3); }
-      .fields { display: grid; grid-template-columns: 1fr; gap: 18px; }
-      .f label { display: block; margin-bottom: 7px; font-size: 13px; font-weight: 600; color: var(--ink-2); letter-spacing: .02em; }
-      .f label .opt { font-weight: 400; color: var(--ink-3); }
-      .field { width: 100%; min-height: 50px; padding: 12px 14px; background: #fff; border: 1px solid rgba(22, 19, 15, .28); border-radius: 0; color: var(--ink); font: 400 16px/1.4 var(--f-sans); transition: border-color .2s, box-shadow .2s; appearance: none; -webkit-appearance: none; }
-      select.field { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%2316130f' stroke-width='1.3'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; padding-right: 36px; }
-      textarea.field { min-height: 104px; resize: vertical; }
-      .field:hover { border-color: rgba(22, 19, 15, .5); }
-      .field:focus { outline: none; border-color: var(--ink); box-shadow: 0 0 0 3px rgba(125, 96, 25, .22); }
-      .consent { display: flex; align-items: flex-start; gap: 10px; margin-top: 20px; font-size: 13.5px; line-height: 1.6; color: var(--ink-2); cursor: pointer; }
-      .consent input { margin-top: 3px; width: 17px; height: 17px; flex: none; accent-color: var(--ink); }
-      .consent a { text-decoration: underline; text-underline-offset: 3px; }
-      .form-foot { margin-top: 22px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; }
-      .form-foot .btn { width: 100%; }
-      .toast { min-height: 1.6em; font-size: 14px; font-weight: 600; color: var(--ink); }
-      .toast:not(:empty) { display: flex; align-items: center; gap: 10px; padding: 12px 14px; background: var(--ink); color: var(--paper); width: 100%; }
-      .toast:not(:empty)::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); flex: none; }
-      @media (min-width: 640px) { .fields { grid-template-columns: 1fr 1fr; } .f.full { grid-column: 1 / -1; } .form-card { padding: 34px 34px 36px; } .form-foot .btn { width: auto; } }
-      @media (min-width: 1024px) { .res-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: clamp(48px, 6vw, 96px); align-items: start; } }
-
-      /* ===== 푸터 ===== */
-      .foot { background: var(--night); color: var(--night-soft); padding: 72px 0 120px; font-size: 14px; }
-      .foot-top { display: grid; gap: 32px; padding-bottom: 32px; border-bottom: 1px solid var(--night-rule); }
-      .foot-logo { display: flex; align-items: baseline; gap: 14px; color: var(--night-ink); }
-      .foot-logo .han { font-size: 40px; font-weight: 300; letter-spacing: .06em; line-height: 1; }
-      .foot-logo .k { font-family: var(--f-display); font-size: 18px; }
-      .foot p { line-height: 1.8; }
-      .foot a { color: var(--night-ink); }
-      .foot a:hover { text-decoration: underline; text-underline-offset: 4px; }
-      .foot-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; padding-top: 22px; }
-      .demo-note { margin-top: 18px; font-size: 12px; color: #8f8778; }
-      @media (min-width: 900px) { .foot-top { grid-template-columns: 1.2fr 1fr 1fr; } }
+    :root{--ease:cubic-bezier(.22,1,.36,1);--g:clamp(24px,5vw,96px)}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+    body,h1,h2,h3,p,ul,dl,dd,figure,ol{margin:0}
+    body{background:var(--paper);color:var(--ink);font:400 16px/1.65 "Pretendard Variable",sans-serif;word-break:keep-all;overflow-wrap:break-word;letter-spacing:-.025em}
+    a{color:inherit;text-decoration:none}
+    svg,img{display:block}img{width:100%;height:100%;object-fit:cover}
+    button,select{font:inherit;color:inherit;letter-spacing:inherit;cursor:pointer;border:0;background:none;padding:0}
+    button,select,a{touch-action:manipulation}
+    a,button{transition:transform .45s var(--ease),opacity .3s var(--ease),color .3s var(--ease),background-color .3s var(--ease)}
+    :is(button,a,select):focus-visible{outline:2px solid currentColor;outline-offset:4px}
+    :is(button,a):active{transform:scale(.985)}
+    h1,h2,h3{text-wrap:balance;font-weight:500}p{text-wrap:pretty}
+    .skip{position:fixed;top:-200px;left:20px;z-index:500;background:#fff;color:#111;padding:12px 24px}.skip:focus{top:20px}
+    .bar, .bar nav, .brand{display:flex;align-items:center}
+    .bar{justify-content:space-between;padding-inline:var(--g);min-height:88px;gap:24px}
+    .bar nav{gap:clamp(24px,3vw,64px);font-size:15px;font-weight:500}
+    .bar nav a,.brand,.open,.close{display:flex;align-items:center;min-height:44px}
+    .bar nav a,.end a{position:relative}
+    .bar nav a::after,.end a::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
+    .open, .close{display:none;justify-content:center;width:44px;height:44px}
+    .end{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:32px var(--g) 80px;font-size:14px}
+    .end a{display:inline-flex;align-items:center;min-height:44px;margin-right:18px}
+    .end a:last-child{margin:0}
+    .zoom{display:block;overflow:hidden}
+    .zoom img{transition:transform .9s var(--ease)}
+    .arrow{display:inline-block;flex:none;width:26px;transition:transform .5s var(--ease)}
+    .wrap{width:min(100% - var(--g)*2,1280px);margin-inline:auto}
+    .read span{display:inline-block}
+    @keyframes arrive{from{opacity:0;transform:translateY(15px)}}
+    @keyframes ink{from{opacity:.3}}
+    @media(prefers-reduced-motion:no-preference){
+      [data-enter]{animation:arrive .8s var(--ease)}
+      .read.play span{animation:ink .65s var(--ease) both;animation-delay:calc(var(--i)*90ms)}
+    }
+    @media(hover:hover){
+      .bar nav a:hover::after,.end a:hover::after{transform:scaleX(1)}
+      .zoom:hover img{transform:scale(1.03)}
+      :is(button,a):hover .arrow{transform:translateX(5px)}
+      .brand:hover,.open:hover,.close:hover{opacity:.72}
+    }
+    @media(max-width:860px){
+      .bar{min-height:72px;gap:12px}
+      .open,.close{display:flex;margin-right:-8px}
+      .bar nav{display:none}
+      .bar nav.show{display:flex;position:fixed;inset:0;z-index:1000;flex-direction:column;justify-content:center;background:var(--paper);color:var(--ink);font-size:24px;padding:72px var(--g) 40px;overflow:auto;gap:16px}
+      .bar nav.show a{flex-shrink:0}
+      @media(max-height:400px){.bar nav.show{justify-content:flex-start}}
+      .bar .close{position:absolute;top:14px;right:var(--g)}
+      body:has(.bar nav.show){overflow:hidden}
+      .bar nav.show a{animation:arrive .5s var(--ease) both;animation-delay:calc(var(--i)*50ms)}
+      .end{display:grid;gap:12px;font-size:13px}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::after,*::before{transition:none!important;animation:none!important}}
+    /* 화월 | 오월의 식탁 */
+    :root{--paper:#0d100e;--ink:#f7edde;--accent:#f05a36;--serif:Hahmlet,serif;--roman:"Cormorant Garamond",serif;--hair:#f7edde47}
+    .cover{display:grid;min-height:100svh;grid-template-rows:auto 1fr auto}
+    .bar{border-bottom:1px solid var(--hair);min-height:92px}
+    .brand{gap:12px;font:600 32px/1 var(--roman);letter-spacing:-.03em}
+    .moon{position:relative;width:34px;aspect-ratio:1;border-radius:50%;overflow:hidden;background:var(--accent)}
+    .moon::after{content:"";background:var(--paper);position:absolute;inset:-7px -7px 7px 7px;border-radius:50%}
+    .cta{display:inline-flex;gap:24px;justify-content:space-between;align-items:center;padding:14px 22px;min-height:48px;font-weight:600;background:var(--accent);color:#100e0b}
+    .bar .cta{padding:11px 20px;font-size:14px}
+    .cta:hover{background:var(--ink)}
+    .plate{display:grid;align-items:center;overflow:hidden;position:relative;isolation:isolate;min-height:550px;background:#030505}
+    .plate img{position:absolute;width:83%;height:100%;z-index:-1;inset:0 0 0 auto;object-position:55% 60%;mask-image:linear-gradient(to right,transparent,#000 22%)}
+    .marque{padding:40px var(--g)}
+    .label{font-size:13px;letter-spacing:.18em;text-transform:uppercase}
+    .marque .label{display:flex;align-items:center;gap:14px;color:var(--accent)}
+    .marque .label::before{content:"";display:block;width:40px;height:1px;background:currentColor}
+    h1{font:500 clamp(130px,min(14vw,24vh),250px)/1.13 var(--serif);letter-spacing:-.035em;margin:26px 0 38px -.065em}
+    .marque h1 span{display:inline-block;width:.155em;height:.155em;border-radius:50%;background:var(--accent);margin-left:.09em}
+    .marque h1 span::before{content:"";display:block;width:100%;height:100%;border-radius:50%;border:1px solid var(--accent);transform:translateY(-55%)}
+    .marque p:nth-child(3){font:400 clamp(24px,2vw,36px)/1.45 var(--serif);letter-spacing:-.05em}
+    .link{display:inline-flex;gap:32px;min-height:48px;align-items:center;font-weight:550;border-bottom:1px solid;margin-top:28px}
+    .link:hover{color:var(--accent)}
+    .ed{display:flex;align-items:center;justify-content:space-between;padding:24px var(--g);gap:24px;border-top:1px solid var(--hair)}
+    .ed p{display:flex;align-items:center;gap:16px;font-variant-numeric:tabular-nums}.ed span{font:500 23px var(--roman);color:var(--accent)}
+    .menu,.note,.visit{padding-block:clamp(80px,10vw,176px)}
+    .menu{background:var(--ink);color:var(--paper)}
+    .menu .wrap,.note,.visit{display:grid;grid-template-columns:.85fr 1.15fr;gap:8vw;align-items:start}
+    .menu h2,.note h2,.visit h2{font:420 clamp(36px,4vw,60px)/1.4 var(--serif);margin:20px 0 30px;letter-spacing:-.06em}
+    .menu p:not(.label),.note p:not(.label),.visit p:not(.label){max-width:440px;line-height:1.92}
+    .menu .cta{margin-top:32px}.menu .cta:hover{background:var(--paper);color:var(--ink)}
+    .menu .label{color:#9f3116}
+    details{border-top:1px solid #0d100e4d}
+    details:last-child{border-bottom:1px solid #0d100e4d}
+    summary{display:flex;align-items:center;gap:22px;list-style:none;cursor:pointer;font:450 22px var(--serif);padding:20px 0;transition:color .3s var(--ease)}
+    summary::-webkit-details-marker{display:none}
+    summary:hover, details[open] summary{color:#9f3116}summary span{font:500 22px var(--roman);width:32px}
+    summary::after{content:"+";margin-left:auto;font:300 25px "Pretendard Variable",sans-serif}details[open] summary::after{content:"−"}
+    details p{padding:0 0 24px 54px}.sources{display:block;line-height:1.9;margin-top:28px;color:#62574d}
+    .note{grid-template-columns:1.08fr .92fr;align-items:center}
+    .note .zoom{height:clamp(440px,48vw,680px)}.note img{object-position:80% center}.note .label,.visit .label{color:var(--accent)}
+    .drinks{background:var(--accent);color:var(--paper);padding:72px 0 96px}
+    .drinks h2{font:500 clamp(64px,10vw,144px)/1 var(--roman);letter-spacing:-.055em;margin-bottom:48px}
+    .drinks a{display:grid;grid-template-columns:1fr 1.8fr auto auto;gap:32px;align-items:center;min-height:92px;border-top:1px solid #0d100e88}
+    .drinks a:last-child{border-bottom:1px solid #0d100e88}.drinks a:hover{background:#ffffff24}
+    .drinks strong{font:450 24px var(--serif)}
+    .options{border-block:1px solid var(--hair);padding:16px 0}
+    .options label{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-block:8px}
+    .options select{background:var(--paper);min-height:50px;padding-inline:8px;text-align:right}
+    .options output{display:block;font:400 clamp(28px,3vw,42px) var(--serif);color:var(--accent);padding-block:24px;text-align:right}
+    .options small,.visit small{display:block;color:#d4c6b3;line-height:1.8;margin-top:14px}
+    .end{border-top:1px solid var(--hair)}
+    @media(max-width:860px){
+      .bar{min-height:72px}.open{order:3}.bar .cta{margin-left:auto;gap:12px}
+      .plate img{width:82%;object-position:50% center;mask-image:linear-gradient(to right,transparent,#000 48%)}
+      .marque p:nth-child(3){font-size:20px}
+      .ed{font-size:14px}.ed span{display:none}.ed p{gap:8px}
+      .drinks a{gap:12px}.drinks strong{font-size:20px}
+    }
+    @media(max-width:700px){
+      .brand{font-size:25px;gap:7px}.moon{width:26px}.bar .cta{padding:8px 14px;min-height:44px}.bar .arrow{display:none}
+      .cover{min-height:100svh}
+      .plate{grid-template-rows:auto minmax(270px,1fr);min-height:0}
+      .plate img{position:relative;grid-row:2;align-self:stretch;width:100%;height:100%;min-height:0;mask-image:linear-gradient(transparent,#000 22%);object-position:56% center}
+      .marque{padding:40px var(--g) 0}.label{font-size:11px}
+      h1{font-size:clamp(100px,28vw,138px);margin:10px 0 22px -.065em}
+      .marque p:nth-child(3){font-size:21px}.marque .link{margin-top:8px}
+      .ed{padding-block:18px;gap:12px;justify-content:space-between}.ed p:first-child{display:none}.ed p{font-size:13px;white-space:nowrap}
+      .menu .wrap,.note,.visit{grid-template-columns:1fr;gap:42px}
+      .menu h2,.note h2,.visit h2{font-size:34px}
+      .note .zoom{order:2;height:320px}
+      summary{font-size:19px;gap:12px}details p{padding-left:44px}
+      .drinks a{grid-template-columns:1fr auto auto;gap:10px;padding-block:20px}.drinks a p{grid-area:2/1/3/4;font-size:15px}
+      .drinks .arrow{width:20px}
+    }
+    @media(max-width:360px){:root{--g:17px}.brand{font-size:22px}.bar .cta{padding:8px 11px}.ed{gap:8px}.ed p{font-size:12px}.marque{padding-top:24px}}
     </style>
-    <meta name="theme-color" content="#0a0a0a" />
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -378,391 +183,155 @@
     }
     </script>
   </head>
-  <body>
-    <a href="/" class="fab-back" aria-label="쇼룸으로 돌아가기"><span class="arrow">←</span> 쇼룸</a>
-
-    <header class="mast">
-      <div class="wrap mast-in">
-        <nav class="mast-nav" aria-label="주요 메뉴">
-          <a href="#chef">셰프의 노트</a>
-          <a href="#course">코스</a>
-          <a href="#pairing">페어링</a>
-        </nav>
-        <a href="#top" class="mast-logo" aria-label="화월 — 맨 위로"><span class="han" aria-hidden="true">花月</span><span class="en" aria-hidden="true">Hwawol</span></a>
-        <div class="mast-right">
-          <nav class="side-link" aria-label="보조 메뉴">
-            <a href="#space">공간·대관</a>
-            <a href="#reserve">예약 안내</a>
-          </nav>
-          <button type="button" class="menu-btn" aria-expanded="false" aria-controls="mnav"><span class="bars" aria-hidden="true"></span><span class="lbl">목차</span><span class="sr-only"> 열기</span></button>
-          <a href="#reserve" class="btn btn-ink btn-sm">예약하기</a>
-        </div>
-      </div>
-      <nav id="mnav" class="mnav" aria-label="모바일 목차" hidden>
-        <ol>
-          <li><a href="#chef"><span class="it">01</span>셰프의 노트</a></li>
-          <li><a href="#course"><span class="it">02</span>5월의 코스</a></li>
-          <li><a href="#pairing"><span class="it">03</span>페어링 · 공간 · 대관</a></li>
-          <li><a href="#reserve"><span class="it">04</span>예약</a></li>
-        </ol>
+  <body id="top">
+    <a class="skip" href="#content">본문으로 건너뛰기</a>
+    <main id="content">
+      <section class="cover" aria-labelledby="hero-title">
+        <header class="bar">
+          <a class="brand" href="#top" aria-label="화월"><span class="moon" aria-hidden="true"></span>Hwawol</a>
+          <button type="button" class="open" aria-expanded="false" aria-controls="mnav" aria-label="메뉴 열기">
+        <svg viewBox="0 0 28 22" width="28" aria-hidden="true"><path d="M1 6H27M1 16H27" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      </button>
+      <nav aria-label="주요 메뉴" id="mnav">
+        <button type="button" class="close" aria-label="메뉴 닫기"><svg viewBox="0 0 24 24" width="24" aria-hidden="true"><path d="M3 3L21 21M21 3L3 21" stroke="currentColor" stroke-width="1.6"/></svg></button>
+        <a href="#course" style="--i:0">오월의 코스</a>
+        <a href="#chef" style="--i:1">주방 노트</a>
+        <a href="#pairing" style="--i:2">페어링</a>
+        <a href="#space" style="--i:3">공간과 대관</a>
       </nav>
-    </header>
-
-    <main id="top">
-      <!-- ============ HERO — 매거진 오프너 ============ -->
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="wrap">
-          <div class="folio">
-            <span><span class="it">2026</span> · 5월의 코스</span>
-            <span>이달의 식재 — 죽순</span>
-            <span class="f-r">서울 강남구 도산대로</span>
+          <a class="cta" href="#reserve">예약 안내 <svg class="arrow" viewBox="0 0 26 16" aria-hidden="true"><path d="M1 8H24M17 1L24 8L17 15" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></a>
+        </header>
+        <div class="plate">
+          <img src="/assets/images/restaurant/02-dish.webp" alt="검은 돌 접시 위의 참돔구이와 햇죽순, 두유 거품" fetchpriority="high">
+          <div class="marque" data-enter>
+            <p class="label">Modern Korean Dining</p>
+            <h1 id="hero-title">화월<span aria-hidden="true"></span></h1>
+            <p>죽순으로 시작하는 일곱 접시</p>
+            <a class="link" href="#course">오월의 코스 보기 <svg class="arrow" viewBox="0 0 26 16" aria-hidden="true"><path d="M1 8H24M17 1L24 8L17 15" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></a>
           </div>
         </div>
-        <div class="hero-grid">
-          <div class="hero-text">
-            <p class="hero-kicker">모던 한식 다이닝 · 하루 두 번의 저녁</p>
-            <h1 id="hero-title" class="display"><span class="line">계절을 담아낸</span> <span class="line">일곱 코스.</span></h1>
-            <p class="standfirst">한 달은 한 가지 식재로 시작합니다. 산과 바다에서 가장 정성껏 기른 식재를 골라, 일곱 번의 정찬으로 옮겨 드립니다.</p>
-            <div class="hero-cta">
-              <a href="#reserve" class="btn btn-ink">자리 예약하기 <span class="arr" aria-hidden="true">→</span></a>
-              <a href="#course" class="link-u">5월 코스 보기</a>
-            </div>
-            <dl class="hero-facts">
-              <div><dt>저녁</dt><dd>18:00 · 20:30</dd></div>
-              <div><dt>좌석</dt><dd>14<span class="ko">석</span></dd></div>
-              <div><dt>코스 1인</dt><dd>₩220,000</dd></div>
-            </dl>
-          </div>
-          <figure class="hero-fig">
-            <div class="fig-img">
-              <img src="../assets/images/restaurant/02-dish.webp" width="1376" height="768" alt="검은 석판 위에 담은 참돔 구이와 햇죽순, 하얀 두유 거품" fetchpriority="high" />
-            </div>
-            <figcaption class="figcap"><span class="it">Fig. 1</span><span>5월 코스의 한 접시. 제철 참돔과 햇죽순, 두유 거품.</span></figcaption>
-          </figure>
+        <div class="ed">
+          <p><span>Seoul</span> 서울 강남구 도산대로</p>
+          <p><span>Dinner</span> 저녁 18:00 &nbsp; / &nbsp; 20:30</p>
+          <p><span>Course</span> 1인 242,000원</p>
         </div>
       </section>
-
-      <!-- ============ 목차 ============ -->
-      <nav class="wrap" aria-label="이 페이지의 구성">
-        <div class="toc">
-          <ol>
-            <li><a href="#chef"><span class="it">01</span><span class="t">셰프의 노트</span><span class="d">한 사람의 손, 한 계절의 자리</span></a></li>
-            <li><a href="#course"><span class="it">02</span><span class="t">5월의 코스</span><span class="d">일곱 접시와 마지막 차 한 잔</span></a></li>
-            <li><a href="#pairing"><span class="it">03</span><span class="t">잔과 자리</span><span class="d">페어링 · 14석 · 프라이빗 다이닝</span></a></li>
-            <li><a href="#reserve"><span class="it">04</span><span class="t">예약</span><span class="d">18:00 · 20:30, 매월 첫째 주 오픈</span></a></li>
-          </ol>
-        </div>
-      </nav>
-
-      <!-- ============ 01 CHEF'S NOTE — 아티클 ============ -->
-      <section id="chef" class="sec" aria-labelledby="chef-title">
+      <section class="menu" id="course">
         <div class="wrap">
-          <header class="sec-head split reveal">
-            <div>
-              <p class="kicker"><span class="num">01</span>셰프의 노트</p>
-              <h2 id="chef-title" class="h2" style="margin-top:22px">한 사람의 손,<br />한 계절의 자리.</h2>
-            </div>
-            <p class="byline"><span class="it">Words</span> — 셰프 김유한<br />5월, 봄이 한창 무르익는 식재료의 기록.</p>
-          </header>
-
-          <div class="art">
-            <aside class="art-side reveal" aria-label="사진과 셰프 소개">
-              <figure class="art-fig">
-                <div class="fig-img">
-                  <img src="../assets/images/restaurant/03-service.webp" width="1376" height="768" alt="카운터 너머로 손님에게 접시를 내는 화월의 서버" loading="lazy" />
-                </div>
-                <figcaption class="figcap"><span class="it">Fig. 2</span><span>카운터 너머로 내는 한 접시. 한 번에 14석만 받습니다.</span></figcaption>
-              </figure>
-              <div class="bio">
-                <h3>셰프 김유한</h3>
-                <p>일식과 한식 주방을 두루 거쳐, 화월의 모든 코스를 직접 짓습니다.</p>
-                <ul>
-                  <li>도쿄 일식 주방 부주방</li>
-                  <li>청담 한식 다이닝 헤드 셰프</li>
-                </ul>
-              </div>
-            </aside>
-
-            <div class="art-body">
-              <div class="prose reveal">
-                <p class="drop">화월의 모든 코스는 셰프 김유한이 직접 다듬은 식재로 구성됩니다. 한 번에 14개의 자리만 운영하는 이유는, 한 분의 손님께 단 한 번뿐인 코스를 내드리기 위해서입니다.</p>
-                <p>그 주에 가장 좋은 재료만 코스에 올립니다. 전통의 정신은 지키되 접시는 오늘의 미감으로 담고, 기념일과 함께 오신 분에 맞춘 세심한 응대까지 코스의 일부로 여깁니다.</p>
-              </div>
-
-              <blockquote class="quote reveal">
-                <span class="mark" aria-hidden="true">“</span>
-                <p>오래 마음에 남을 한 끼,<br />그 무게를 압니다.</p>
-                <footer>— 셰프 김유한</footer>
-              </blockquote>
-
-              <div class="prose reveal">
-                <p>어렵게 마련한 자리가 평범한 외식으로 끝나지 않도록. 함께한 분의 표정이, 그 식사를 오래 기억하게 만듭니다.</p>
-              </div>
-
-              <div class="notes reveal">
-                <div class="notes-h">
-                  <h3>이번 달, 화월의 식탁</h3>
-                  <p>5월의 식재 넷</p>
-                </div>
-                <ul>
-                  <li><h4>산청 죽순</h4><p>갓 올라온 어린 죽순을 들기름과 다시마 육수에 살짝 데칩니다.</p></li>
-                  <li><h4>남해 도다리</h4><p>쑥과 함께 맑게 끓여 봄의 끝자락을 한 그릇에 담았습니다.</p></li>
-                  <li><h4>햇완두콩</h4><p>껍질째 볶아 단맛을 끌어올린 뒤, 게살과 곁들였습니다.</p></li>
-                  <li><h4>강원 곰취</h4><p>장아찌로 한 달 숙성, 오겹수육의 마지막 한 입을 위해.</p></li>
-                </ul>
-              </div>
-            </div>
+          <div>
+            <p class="label">May &nbsp; / &nbsp; Tasting Menu</p>
+            <h2 id="course-title">오월의 코스</h2>
+            <p>첫 접시에는 햇죽순의 연한 끝을 씁니다. 단단한 밑동은 얇게 썰어 국물을 우리고, 가운데는 마지막 솥밥에 남겨 둡니다.</p>
+            <p>일곱 접시와 차 한 잔까지 약 두 시간 반입니다.</p>
+            <a href="#reserve" class="cta">식사 비용 계산하기 <svg class="arrow" viewBox="0 0 26 16" aria-hidden="true"><path d="M1 8H24M17 1L24 8L17 15" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></a>
+            <small class="sources">1인 242,000원은 부가세를 포함한 코스 220,000원과 봉사료 22,000원을 합한 금액입니다.<br>쌀·한우·김치(배추와 고춧가루)는 국내산, 참돔과 새조개는 남해산, 죽순은 담양산입니다. 알레르기가 있는 분은 예약 전 재료를 확인해 주세요.</small>
           </div>
-
-          <div class="promise reveal">
-            <div class="promise-h">
-              <h3>주방의 약속</h3>
-              <p>보이지 않는 곳까지 매일 기록합니다.</p>
-            </div>
-            <ol>
-              <li><p class="n" aria-hidden="true">01</p><h4>위생복·위생모 착용</h4><p>전 조리 인력은 매일 세탁된 위생복과 위생모, 마스크를 착용합니다.</p></li>
-              <li><p class="n" aria-hidden="true">02</p><h4>HACCP 자율 관리</h4><p>식재 입고 온도, 보관, 조리 단계까지 매일 기록·점검합니다.</p></li>
-              <li><p class="n" aria-hidden="true">03</p><h4>월 1회 외부 위생 점검</h4><p>독립 위생 컨설턴트가 매달 주방을 점검하고 보고서를 비치합니다.</p></li>
-              <li><p class="n" aria-hidden="true">04</p><h4>콜드체인 식자재</h4><p>생선·육류는 산지 직송 콜드체인으로 당일 입고된 것만 사용합니다.</p></li>
-            </ol>
+          <div>
+            <details name="plate" open><summary><span>01</span>햇죽순과 두유 거품</summary><p>가늘게 썬 죽순에 두유 거품을 얹고 차조기 기름을 한 방울 떨어뜨립니다.</p></details>
+            <details name="plate"><summary><span>02</span>새조개와 미나리</summary><p>새조개를 살짝 데친 뒤 찬 미나리 기름을 곁들여 냅니다.</p></details>
+            <details name="plate"><summary><span>03</span>맑은 죽순탕</summary><p>다시마를 밤새 우린 물에 죽순과 표고를 넣어 맑게 끓입니다.</p></details>
+            <details name="plate"><summary><span>04</span>참돔 솔잎 구이</summary><p>껍질부터 바삭하게 구워 살은 촉촉하게 남깁니다. 마지막에 솔잎 향을 입힙니다.</p></details>
+            <details name="plate"><summary><span>05</span>한우 안심과 봄나물</summary><p>불에 구운 한우에 데친 두릅과 쌉싸래한 취나물을 곁들입니다.</p></details>
+            <details name="plate"><summary><span>06</span>죽순 솥밥</summary><p>갓 지은 밥에 들기름을 조금 두릅니다. 곁들인 김치와 한입에 드셔 보세요.</p></details>
+            <details name="plate"><summary><span>07</span>청매실 빙수</summary><p>직접 끓인 매실청을 가볍게 얼려 올립니다. 마지막에는 하동에서 온 첫물차를 냅니다.</p></details>
           </div>
         </div>
       </section>
-
-      <!-- ============ 02 COURSE — 검정 메뉴 페이지 ============ -->
-      <section id="course" class="sec night course" aria-labelledby="course-title">
-        <div class="wrap">
-          <div class="course-grid">
-            <div class="course-intro reveal">
-              <p class="kicker"><span class="num">02</span>이달의 코스</p>
-              <h2 id="course-title" class="h2">5월의<br />일곱 자리.</h2>
-              <p class="lede">매월 첫째 주에 새 코스를 공개합니다. 5월의 주제는 ‘죽순’. 코스는 약 2시간 30분 동안 이어집니다.</p>
-              <div class="price">
-                <span class="lbl">코스 1인</span>
-                <span class="v">₩220,000</span>
-              </div>
-              <p class="price-note">부가세 포함, 봉사료 10% 별도</p>
-              <a href="#reserve" class="btn btn-paper">이 코스로 예약하기 <span class="arr" aria-hidden="true">→</span></a>
-              <figure class="course-fig">
-                <div class="fig-img">
-                  <img src="../assets/images/restaurant/02-dish.webp" width="1376" height="768" alt="그을린 죽순과 차조기 잎, 두유 거품을 가까이에서 본 모습" loading="lazy" />
-                </div>
-                <figcaption class="figcap"><span class="it">Fig. 3</span><span>담양 햇죽순, 두유 거품과 차조기.</span></figcaption>
-              </figure>
-            </div>
-
-            <div class="menu-card reveal">
-              <div class="menu-card-h"><span class="it">Menu · May 2026</span><span>일곱 코스 · 차 한 잔</span></div>
-              <ol class="menu">
-                <li><span class="no" aria-hidden="true">一</span><div><div class="m-line"><h3>햇 죽순과 두유 거품</h3><span class="m-dots" aria-hidden="true"></span><span class="m-cat">아뮤즈</span></div><p class="m-desc">담양 죽순의 첫 자리. 두유 거품과 차조기 오일.</p></div></li>
-                <li><span class="no" aria-hidden="true">二</span><div><div class="m-line"><h3>새조개와 미나리</h3><span class="m-dots" aria-hidden="true"></span><span class="m-cat">전채</span></div><p class="m-desc">남해 새조개를 살짝 데쳐, 미나리유와 함께.</p></div></li>
-                <li><span class="no" aria-hidden="true">三</span><div><div class="m-line"><h3>맑은 죽순탕</h3><span class="m-dots" aria-hidden="true"></span><span class="m-cat">탕</span></div><p class="m-desc">12시간 다시마 우린 국물에, 죽순과 표고.</p></div></li>
-                <li><span class="no" aria-hidden="true">四</span><div><div class="m-line"><h3>참돔 솔잎 구이</h3><span class="m-dots" aria-hidden="true"></span><span class="m-cat">생선</span></div><p class="m-desc">제철 참돔, 솔잎 향을 입혀 차분하게.</p></div></li>
-                <li><span class="no" aria-hidden="true">五</span><div><div class="m-line"><h3>한우 안심과 봄나물</h3><span class="m-dots" aria-hidden="true"></span><span class="m-cat">육류</span></div><p class="m-desc">35일 드라이에이징 한우, 두릅·취나물 사이드.</p></div></li>
-                <li><span class="no" aria-hidden="true">六</span><div><div class="m-line"><h3>죽순 솥밥</h3><span class="m-dots" aria-hidden="true"></span><span class="m-cat">식사</span></div><p class="m-desc">갓 지은 솥밥, 죽순과 들기름. 김치 한 가지.</p></div></li>
-                <li><span class="no" aria-hidden="true">七</span><div><div class="m-line"><h3>청매실 빙수</h3><span class="m-dots" aria-hidden="true"></span><span class="m-cat">디저트</span></div><p class="m-desc">초여름의 청매실, 직접 끓인 시럽과 함께.</p></div></li>
-              </ol>
-              <div class="menu-tea">
-                <span class="no" aria-hidden="true">茶</span>
-                <div><div class="m-line"><h3>하동 우전 차</h3><span class="m-dots" aria-hidden="true"></span><span class="m-cat">마지막 한 잔</span></div><p class="m-desc">하루의 끝을 마무리하는 첫물 차.</p></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="course-print reveal">
-            <div>
-              <h3>알레르기 안내</h3>
-              <p>우유·계란·메밀·새우·게·콩·들깨가 코스에 포함될 수 있습니다. 사전 안내 시 일부 조정 가능합니다.</p>
-            </div>
-            <div>
-              <h3>원산지 표기</h3>
-              <p>한우(국내산) · 참돔(국내 남해) · 새조개(국내 남해) · 죽순(전남 담양) · 김치(국내산) · 쌀(국내산)</p>
-            </div>
-            <div>
-              <h3>코스 안내</h3>
-              <p>코스 1인 ₩220,000 (부가세 포함, 봉사료 10% 별도). 다음 달 코스는 매월 첫째 주에 공개합니다.</p>
-            </div>
-          </div>
+      <section class="wrap note" id="chef">
+        <a href="#space" class="zoom" aria-label="자리와 대관 안내"><img loading="lazy" src="/assets/images/restaurant/03-service.webp" alt="손님 앞에 저녁 요리를 내는 직원"></a>
+        <div>
+          <p class="label">Kitchen Notes</p>
+          <h2 id="chef-title" class="read"><span style="--i:0">열네</span> <span style="--i:1">자리,</span><br><span style="--i:0">두</span> <span style="--i:1">번의</span> <span style="--i:2">저녁.</span></h2>
+          <p>여섯 시와 여덟 시 반, 화월의 저녁은 두 번 시작됩니다. 열네 분의 식사 속도를 살펴 가며 참돔을 불에 올리고 솥밥의 뜸을 들입니다.</p>
+          <a class="link" href="#pairing">요리와 어울리는 잔 <svg class="arrow" viewBox="0 0 26 16" aria-hidden="true"><path d="M1 8H24M17 1L24 8L17 15" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></a>
         </div>
       </section>
-
-      <!-- ============ 03 PAIRING · SPACE · PRIVATE ============ -->
-      <section id="pairing" class="sec" aria-labelledby="pairing-title">
+      <section id="pairing" class="drinks">
         <div class="wrap">
-          <header class="sec-head split reveal">
-            <div>
-              <p class="kicker"><span class="num">03</span>잔과 자리</p>
-              <h2 id="pairing-title" class="h2" style="margin-top:22px">코스에 따라 흐르는<br />다섯 잔, 조용한 자리.</h2>
-            </div>
-            <p class="lede">코스마다 한 잔씩 곁들이는 페어링, 그리고 상견례·기념일·임원 만찬을 위한 단독 공간을 마련합니다.</p>
-          </header>
-
-          <div class="trio reveal">
-            <div id="space">
-              <h3><span class="it">a.</span>공간</h3>
-              <div class="seats" aria-label="14석"><span class="big" aria-hidden="true">14</span><span class="unit" aria-hidden="true">석의 정찬.</span></div>
-              <p class="body">카운터를 중심으로 한 번에 14석만 엽니다. 하루 두 타임, 18:00와 20:30에 시작해 약 2시간 30분 동안 코스가 이어집니다.</p>
-            </div>
-            <div>
-              <h3><span class="it">b.</span>페어링 · 다섯 잔</h3>
-              <p class="sub">코스에 맞춰<br />한 잔씩.</p>
-              <ul class="ledger">
-                <li><div class="l-row"><h4>와인 페어링</h4><span class="l-dots" aria-hidden="true"></span><span class="p">+₩90,000</span></div><p>자연주의 와인 중심, 코스마다 한 잔씩 5잔</p></li>
-                <li><div class="l-row"><h4>전통주 페어링</h4><span class="l-dots" aria-hidden="true"></span><span class="p">+₩70,000</span></div><p>국내 양조장의 청주·약주 5종</p></li>
-                <li><div class="l-row"><h4>논알콜 페어링</h4><span class="l-dots" aria-hidden="true"></span><span class="p">+₩45,000</span></div><p>계절 차·발효 음료 5종</p></li>
-              </ul>
-            </div>
-            <div id="private">
-              <h3><span class="it">c.</span>프라이빗 다이닝</h3>
-              <p class="sub">조용한 자리,<br />전체 대관.</p>
-              <ul class="ledger">
-                <li><div class="l-row"><h4>프라이빗 룸</h4><span class="l-dots" aria-hidden="true"></span><span class="p t">4–8인</span></div><p>별도 입구와 화장실, 전담 서버가 동행합니다.</p></li>
-                <li><div class="l-row"><h4>전체 대관</h4><span class="l-dots" aria-hidden="true"></span><span class="p t">최대 24인</span></div><p>평일 점심·저녁 가능, 코스 1인 18만원부터. 대관료는 ₩3,200,000부터 사전 협의합니다.</p></li>
-                <li><div class="l-row"><h4>와인 코르키지</h4><span class="l-dots" aria-hidden="true"></span><span class="p">₩50,000</span></div><p>750ml 한 병당, 최대 2병까지 가능합니다.</p></li>
-                <li><div class="l-row"><h4>케이크·꽃 반입</h4><span class="l-dots" aria-hidden="true"></span><span class="p t">사전 안내</span></div><p>미리 알려주시면 보관과 세팅을 도와드립니다.</p></li>
-              </ul>
-            </div>
-          </div>
+          <h2 id="pairing-title" lang="en">Pairings</h2>
+          <a href="#reserve" data-drink="90000"><strong>와인</strong><p>참돔부터 한우까지, 내추럴 와인 다섯 잔</p><b>90,000원</b><svg class="arrow" viewBox="0 0 26 16" aria-hidden="true"><path d="M1 8H24M17 1L24 8L17 15" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></a>
+          <a href="#reserve" data-drink="70000"><strong>전통주</strong><p>국내 양조장에서 빚은 청주와 약주 다섯 잔</p><b>70,000원</b><svg class="arrow" viewBox="0 0 26 16" aria-hidden="true"><path d="M1 8H24M17 1L24 8L17 15" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></a>
+          <a href="#reserve" data-drink="45000"><strong>무알코올</strong><p>제철 과일로 만든 음료와 잎차 다섯 잔</p><b>45,000원</b><svg class="arrow" viewBox="0 0 26 16" aria-hidden="true"><path d="M1 8H24M17 1L24 8L17 15" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></a>
         </div>
       </section>
-
-      <!-- ============ 04 RESERVE ============ -->
-      <section id="reserve" class="sec reserve" aria-labelledby="reserve-title">
-        <div class="wrap res-grid">
-          <div class="res-info reveal">
-            <p class="kicker"><span class="num">04</span>예약</p>
-            <h2 id="reserve-title" class="h2">한 분의 시간,<br />한 번의 정찬.</h2>
-            <p class="lede">하루 두 타임, 18:00 / 20:30 — 코스는 약 2시간 30분 진행됩니다. 매월 첫째 주 월요일 자정, 다음 달 예약이 열립니다.</p>
-            <dl class="terms">
-              <div><dt>예약금</dt><dd>1인 ₩50,000 — 잔금은 매장에서 결제</dd></div>
-              <div><dt>취소 정책</dt><dd>방문 2일 전까지 100% 환불, 1일 전 50%, 당일·노쇼 환불 불가</dd></div>
-              <div><dt>드레스코드</dt><dd>스마트 캐주얼 (반바지·슬리퍼 입장 제한)</dd></div>
-              <div><dt>외부 주류</dt><dd>와인 1병당 코키지 ₩50,000</dd></div>
-              <div><dt>전체 대관</dt><dd>₩3,200,000부터, 사전 협의 (위 프라이빗 다이닝 참고)</dd></div>
-            </dl>
-            <p class="tel"><span class="lbl">전화 예약</span><a href="tel:025550507">02-555-0507</a></p>
-          </div>
-
-          <form class="form-card reveal" id="reserve-form" novalidate>
-            <div class="form-card-h">
-              <h3>예약 요청</h3>
-              <p>확인 후 연락드립니다</p>
-            </div>
-            <div class="fields">
-              <div class="f"><label for="r-name">성함</label><input id="r-name" name="name" class="field" required autocomplete="name" /></div>
-              <div class="f"><label for="r-tel">연락처</label><input id="r-tel" name="tel" class="field" required type="tel" autocomplete="tel" inputmode="tel" placeholder="010-0000-0000" /></div>
-              <div class="f"><label for="r-date">희망 날짜</label><input id="r-date" name="date" class="field" required type="date" /></div>
-              <div class="f"><label for="r-time">시간</label><select id="r-time" name="time" class="field" required><option value="">선택</option><option>18:00</option><option>20:30</option></select></div>
-              <div class="f"><label for="r-party">인원</label><select id="r-party" name="party" class="field" required><option>1명</option><option selected>2명</option><option>3명</option><option>4명</option></select></div>
-              <div class="f"><label for="r-pair">페어링 <span class="opt">(선택)</span></label><select id="r-pair" name="pairing" class="field"><option>없음</option><option>와인</option><option>전통주</option><option>논알콜</option></select></div>
-              <div class="f full"><label for="r-note">알레르기 / 요청 사항 <span class="opt">(선택)</span></label><textarea id="r-note" name="note" class="field" rows="3"></textarea></div>
-            </div>
-            <label class="consent">
-              <input type="checkbox" required />
-              <span><strong>(필수)</strong> 개인정보 수집·이용에 동의합니다. 자세한 사항은 <a href="#">개인정보처리방침</a>에서 확인하실 수 있습니다.</span>
-            </label>
-            <div class="form-foot">
-              <button type="submit" class="btn btn-ink">예약 요청 보내기 <span class="arr" aria-hidden="true">→</span></button>
-              <p class="toast" role="status" aria-live="polite"></p>
-            </div>
-          </form>
+      <section id="reserve" class="wrap visit">
+        <div id="space">
+          <p class="label">Private Dining</p>
+          <h2 id="reserve-title">예약 안내</h2>
+          <p>서울 강남구 도산대로에서 매일 저녁 두 차례 상을 차립니다. 예약은 매월 첫째 월요일에 다음 달 일정부터 열립니다.</p>
+          <p id="private">별실은 네 분부터 여덟 분까지 이용할 수 있습니다. 전체 대관은 최대 24명까지, 대관료는 3,200,000원부터입니다.</p>
+          <small>와인 반입은 750ml 두 병까지입니다. 병당 50,000원의 비용이 추가됩니다.</small>
+        </div>
+        <div class="options" id="reserve-form">
+          <label for="r-party">인원<select id="r-party"><option value="1">1명</option><option value="2" selected>2명</option><option value="3">3명</option><option value="4">4명</option><option value="5">5명</option><option value="6">6명</option><option value="7">7명</option><option value="8">8명</option></select></label>
+          <label for="r-pair">페어링<select id="r-pair"><option value="0">식사만</option><option value="90000">와인</option><option value="70000">전통주</option><option value="45000">무알코올</option></select></label>
+          <output for="r-party r-pair" aria-live="polite">예상 금액 484,000원</output>
+          <small id="bill"></small>
+          <small>금액을 미리 보는 가상 매장입니다. 좌석 예약이나 결제는 진행되지 않습니다.</small>
         </div>
       </section>
     </main>
-
-    <footer class="foot">
-      <div class="wrap">
-        <div class="foot-top">
-          <div>
-            <p class="foot-logo"><span class="han" aria-hidden="true">花月</span><span class="k">화월</span></p>
-            <p style="margin-top:14px">계절을 담아낸 일곱 코스.</p>
-          </div>
-          <div>
-            <p>서울특별시 강남구 도산대로 OO길 22, 2층</p>
-            <p>예약 <a href="tel:025550507">02-555-0507</a> · reserve@hwawol.kr</p>
-          </div>
-          <div>
-            <p>사업자등록번호 000-00-00000</p>
-            <p>저녁 18:00 · 20:30</p>
-          </div>
-        </div>
-        <div class="foot-bottom">
-          <p>© 2026 HWAWOL</p>
-          <a href="/">← 쇼룸으로 돌아가기</a>
-        </div>
-        <p class="demo-note">본 페이지는 NOAH 레퍼런스 디자인 시안입니다. 업체명·연락처·수치는 가상의 예시입니다.</p>
-      </div>
+    <footer class="end">
+      <p>노아홈페이지의 가상 브랜드 시안입니다. 실제 예약이나 주문은 접수되지 않습니다.</p>
+      <div><a href="/privacy">개인정보처리방침</a><a href="/terms">이용약관</a><a href="#top">맨 위로 ↑</a></div>
     </footer>
-
     <script>
-      (function () {
-        // 스크롤 리빌
-        var io = new IntersectionObserver(function (es) {
-          es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-        }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
-        document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
-
-        // 첫 화면이 그려진 뒤, 아래쪽 사진을 미리 받아 둠(빠른 스크롤·캡처에도 빈 칸이 없도록)
-        window.addEventListener('load', function () {
-          setTimeout(function () {
-            document.querySelectorAll('img[loading="lazy"]').forEach(function (img) { img.loading = 'eager'; });
-          }, 1200);
-        });
-
-        // 같은 페이지 앵커 — 부드러운 스크롤(모션 감소 시 즉시 이동)
-        var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        document.addEventListener('click', function (e) {
-          var a = e.target.closest('a[href^="#"]');
-          if (!a || e.defaultPrevented) return;
-          var id = a.getAttribute('href');
-          var t = id.length > 1 && document.querySelector(id);
-          if (!t) return;
-          e.preventDefault();
-          t.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
-          if (!t.hasAttribute('tabindex')) t.setAttribute('tabindex', '-1');
-          t.focus({ preventScroll: true });
-          if (history.pushState) history.pushState(null, '', id);
-        });
-
-        // 모바일 목차
-        var btn = document.querySelector('.menu-btn');
-        var panel = document.getElementById('mnav');
-        function setMenu(open) {
-          btn.setAttribute('aria-expanded', String(open));
-          panel.hidden = !open;
-          btn.querySelector('.sr-only').textContent = open ? ' 닫기' : ' 열기';
+    (() => {
+    const menu = document.querySelector('.bar nav');
+    const toggle = document.querySelector('.open');
+    const closeMenu = () => {
+      menu.classList.remove('show');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.focus({preventScroll:true});
+    };
+    toggle.addEventListener('click', () => {
+      menu.classList.add('show');
+      toggle.setAttribute('aria-expanded', 'true');
+      menu.querySelector('.close').focus();
+    });
+    menu.addEventListener('click', event => {
+      if (menu.classList.contains('show') && event.target.closest('a, button')) closeMenu();
+    });
+    menu.addEventListener('keydown', event => {
+      if (!menu.classList.contains('show')) return;
+      if (event.key === 'Escape') closeMenu();
+      if (event.key !== 'Tab') return;
+      const first = menu.querySelector('.close');
+      const last = menu.lastElementChild;
+      if (event.shiftKey && event.target === first) { event.preventDefault(); last.focus(); }
+      if (!event.shiftKey && event.target === last) { event.preventDefault(); first.focus(); }
+    });
+    matchMedia('(min-width:861px)').addEventListener('change', () => {
+      if (menu.classList.contains('show')) closeMenu();
+    });
+    if ('IntersectionObserver' in window) {
+      const reveal = new IntersectionObserver(entries => {
+        for (const item of entries) {
+          if (!item.isIntersecting) continue;
+          item.target.classList.add('play');
+          reveal.unobserve(item.target);
         }
-        btn.addEventListener('click', function () { setMenu(panel.hidden); if (!panel.hidden) panel.querySelector('a').focus(); });
-        panel.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
-        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) { setMenu(false); btn.focus(); } });
-        document.addEventListener('click', function (e) { if (!panel.hidden && !e.target.closest('.mast')) setMenu(false); });
+      }, {threshold: .6});
+      document.querySelectorAll('.read').forEach(node => reveal.observe(node));
+    }
 
-        // 예약 폼 — 시안 데모
-        var form = document.getElementById('reserve-form');
-        var toast = form.querySelector('.toast');
-        form.addEventListener('submit', function (e) {
-          e.preventDefault();
-          toast.textContent = '';
-          setTimeout(function () { toast.textContent = '시안 데모 — 실제로 전송되지 않습니다.'; }, 30);
-        });
-      })();
+    const guests = document.querySelector('#r-party');
+    const drink = document.querySelector('#r-pair');
+    const won = value => value.toLocaleString('ko-KR') + '원';
+    function total() {
+      const meal = 220000 * guests.value;
+      const fee = meal / 10;
+      const drinks = drink.value * guests.value;
+      document.querySelector('.options output').textContent = '예상 금액 ' + won(meal + fee + drinks);
+      document.querySelector('#bill').textContent = '코스 ' + won(meal) + ' + 봉사료 ' + won(fee) + ' + 음료 ' + won(drinks);
+    }
+    document.querySelectorAll('[data-drink]').forEach(link => link.addEventListener('click', () => {
+      drink.value = link.dataset.drink;
+      total();
+    }));
+    document.querySelector('.options').addEventListener('change', total);
+    total();
+    })();
     </script>
-    <script src="../assets/js/showroom.js?v=c8ceb05b" defer></script>
-
-    <!-- 가로 하단 배너 -->
-    <div class="banner-bottom" data-banner-id="restaurant" role="region" aria-label="알림 배너">
-      <span class="pulse" aria-hidden="true"></span>
-      <span class="label"><span class="strong">5월 코스 예약 오픈</span></span>
-      <a class="cta" href="#reserve">자리 예약</a>
-      <button class="close" aria-label="배너 닫기">×</button>
-    </div>
-
-    <!-- 우측 세로 배너 -->
-    <div class="banner-side" role="region" aria-label="채널·연락 바로가기">
-      <a class="phone" href="tel:025550507" target="_blank" rel="noopener" aria-label="02-555-0507"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span class="tip">02-555-0507</span></a>
-      <a class="insta" href="https://instagram.com/" target="_blank" rel="noopener" aria-label="@hwawol.kr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span class="tip">@hwawol.kr</span></a>
-      <a class="kakao" href="https://pf.kakao.com/" target="_blank" rel="noopener" aria-label="카카오 채널"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 4C6.477 4 2 7.582 2 12c0 2.85 1.86 5.34 4.65 6.78l-.95 3.46c-.08.3.24.55.5.39L10.55 20.4c.48.06.96.1 1.45.1 5.523 0 10-3.582 10-8s-4.477-8-10-8z"/></svg><span class="tip">카카오 채널</span></a>
-    </div>
-
   </body>
 </html>

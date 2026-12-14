@@ -1,8 +1,9 @@
 <!doctype html>
-<html lang="ko">
-  <head>
-
-    <!-- Google Analytics (GA4) -->
+<html lang="ko" data-type="place">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google Analytics (GA4) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-5CRNX231R3"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -12,1403 +13,284 @@
     </script>
     <!-- End Google Analytics -->
     <script src="/assets/js/tags.js?v=463f8e8a" defer></script>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>루티드 필라테스 — 뿌리부터 단단해지는 코어</title>
-    <link rel="canonical" href="https://noahhomepage.co.kr/templates/pilates" />
-    <meta property="og:image" content="https://noahhomepage.co.kr/assets/images/previews/pilates-desktop.webp?v=9eadfaf7" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://noahhomepage.co.kr/assets/images/previews/pilates-desktop.webp?v=9eadfaf7" />
-    <meta name="description" content="루티드는 자세 교정 중심의 1:1 · 그룹 필라테스 스튜디오입니다. 일주일에 두 번, 흔들리지 않는 중심을 만듭니다." />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="루티드 필라테스 — 뿌리부터 단단해지는 코어" />
-    <meta property="og:description" content="루티드 필라테스의 자세 분석과 프로그램을 안내합니다." />
-    <meta property="og:locale" content="ko_KR" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232d4a3a'/%3E%3C/svg%3E" />
-    <link rel="stylesheet" href="/assets/fonts/pretendard/pretendard.css?v=35af2173" />
-    <link rel="stylesheet" href="/assets/css/tw.css?v=d92e7755" />
-    <link rel="stylesheet" href="../assets/css/common.css?v=540a13bb" />
-    <style>
-      /* ============================================================
-         루티드 필라테스 — 그레이니 그라데이션 (세이지 · 샌드 · 살구)
-         크고 유기적인 블롭이 10초 주기로 숨 쉬듯 움직이고, 필름 입자는 또렷하게.
-         ============================================================ */
-      :root {
-        --bg: #f5f0e7;
-        --surface: #fffdf9;
-        --sand: #ece2d0;
-        --sand-2: #f1e9dc;
-        --sage: #b7c9ad;
-        --sage-2: #dde7d5;
-        --sage-deep: #4f6b56;
-        --apricot: #f3c2a0;
-        --apricot-2: #fbe5d4;
-        --forest: #2d4a3a;
-        --forest-ink: #1f3529;
-        --ink: #1d2a22;
-        --ink-2: #434f48;
-        --ink-3: #56615a;
-        --line: #e2d8c7;
-        --line-2: #d3c8b5;
-
-        --sans: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui,
-          'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
-
-        --maxw: 1200px;
-        --pad-x: 40px;
-        --fab-r: 112px;
-        --sec-y: 136px;
-        --hd-h: 72px;
-        --r-xl: 44px;
-        --r-lg: 32px;
-        --r-md: 22px;
-        --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
-        --breath: 10s;
-        --noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n' x='0' y='0'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.68' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='1.9 0 0 0 -.45 1.9 0 0 0 -.45 1.9 0 0 0 -.45 0 0 0 0 1'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-      }
-      @media (max-width: 767px) {
-        :root { --pad-x: 20px; --sec-y: 96px; --hd-h: 64px; }
-      }
-      @media (max-width: 640px) {
-        :root { --fab-r: 94px; }
-      }
-
-      html { scroll-behavior: smooth; scroll-padding-top: calc(var(--hd-h) + 16px); }
-      body {
-        font-family: var(--sans);
-        background: var(--bg);
-        color: var(--ink);
-        font-size: 16px;
-        line-height: 1.65;
-        letter-spacing: -0.012em;
-        word-break: keep-all;
-        overflow-wrap: break-word;
-        -webkit-font-smoothing: antialiased;
-        overflow-x: clip;
-      }
-      ::selection { background: var(--apricot); color: var(--ink); }
-      :focus-visible:not(.fab-back) { outline: 2.5px solid var(--forest); outline-offset: 3px; }
-
-      .wrap { width: 100%; max-width: calc(var(--maxw) + var(--pad-x) * 2); margin: 0 auto; padding: 0 var(--pad-x); }
-      .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
-      .nw { white-space: nowrap; }
-
-      /* 스크롤 등장 */
-      .reveal {
-        opacity: 0;
-        transform: translateY(26px);
-        transition: opacity 1s var(--ease), transform 1s var(--ease);
-        transition-delay: var(--d, 0ms);
-      }
-      .reveal.in { opacity: 1; transform: none; }
-
-      /* ---------- 그레인 · 블롭 ---------- */
-      .grain {
-        position: absolute;
-        inset: 0;
-        background-image: var(--noise);
-        background-size: 220px 220px;
-        mix-blend-mode: soft-light;
-        opacity: 0.9;
-        pointer-events: none;
-      }
-      .blob {
-        position: absolute;
-        will-change: transform;
-        animation: breathe-a var(--breath) ease-in-out infinite;
-        animation-play-state: paused;
-      }
-      .is-live .blob,
-      .is-live .orb,
-      .is-live .orb-label { animation-play-state: running; }
-      @keyframes breathe-a {
-        0%, 100% { transform: translate3d(0, 0, 0) scale(1) rotate(0deg); }
-        45% { transform: translate3d(3%, -4%, 0) scale(1.14) rotate(7deg); }
-      }
-      @keyframes breathe-b {
-        0%, 100% { transform: translate3d(0, 0, 0) scale(1.08) rotate(0deg); }
-        50% { transform: translate3d(-5%, 3%, 0) scale(0.94) rotate(-9deg); }
-      }
-      @keyframes breathe-c {
-        0%, 100% { transform: translate3d(0, 0, 0) scale(0.96); }
-        40% { transform: translate3d(4%, 5%, 0) scale(1.12); }
-      }
-
-      /* ---------- 버튼 · 칩 ---------- */
-      .btn {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        gap: 10px;
-        height: 58px;
-        padding: 0 30px;
-        border-radius: 999px;
-        font-size: 16.5px;
-        font-weight: 700;
-        letter-spacing: -0.015em;
-        white-space: nowrap;
-        transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
-      }
-      .btn .arr { transition: transform 0.25s ease; }
-      .btn:hover .arr { transform: translateX(3px); }
-      .btn-primary {
-        background: var(--forest);
-        color: #fff;
-        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), 0 14px 30px -16px rgba(31, 53, 41, 0.75);
-      }
-      .btn-primary:hover { background: var(--forest-ink); transform: translateY(-1px); }
-      .btn-ghost {
-        background: rgba(255, 253, 249, 0.6);
-        color: var(--forest);
-        border: 1.5px solid rgba(45, 74, 58, 0.35);
-        -webkit-backdrop-filter: blur(8px);
-        backdrop-filter: blur(8px);
-      }
-      .btn-ghost:hover { background: var(--surface); border-color: var(--forest); }
-      .btn-sm { height: 44px; padding: 0 20px; font-size: 15px; }
-      .chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 6px;
-        height: 26px;
-        padding: 0 11px;
-        border-radius: 999px;
-        font-size: 12.5px;
-        font-weight: 700;
-        letter-spacing: 0;
-        color: var(--forest);
-        background: rgba(255, 253, 249, 0.75);
-        border: 1px solid rgba(45, 74, 58, 0.2);
-        white-space: nowrap;
-      }
-      .chip.warm { background: var(--apricot-2); border-color: rgba(138, 90, 60, 0.22); color: #6e4a30; }
-
-      /* ---------- 헤더 ---------- */
-      .hd {
-        position: sticky;
-        top: 0;
-        z-index: 50;
-        height: var(--hd-h);
-        background: rgba(245, 240, 231, 0.55);
-        -webkit-backdrop-filter: saturate(150%) blur(18px);
-        backdrop-filter: saturate(150%) blur(18px);
-        border-bottom: 1px solid transparent;
-        transition: background 0.3s ease, border-color 0.3s ease;
-      }
-      .hd.is-scrolled { background: rgba(245, 240, 231, 0.9); border-bottom-color: var(--line); }
-      .hd:has(.mnav:not([hidden])) { z-index: 96; background: var(--bg); }
-      .hd-in { display: flex; align-items: center; justify-content: space-between; gap: 20px; height: var(--hd-h); }
-      .logo {
-        display: inline-flex;
-        align-items: center;
-        gap: 10px;
-        color: var(--forest);
-        white-space: nowrap;
-        margin-left: max(0px, calc(var(--fab-r) - max(var(--pad-x), 50vw - var(--maxw) / 2)));
-      }
-      .logo-mark {
-        position: relative;
-        overflow: hidden;
-        width: 30px;
-        height: 30px;
-        border-radius: 58% 42% 55% 45% / 48% 60% 40% 52%;
-        background:
-          radial-gradient(circle at 30% 30%, #f6cfb0 0%, rgba(246, 207, 176, 0) 60%),
-          radial-gradient(circle at 75% 80%, #8fae8a 0%, rgba(143, 174, 138, 0) 70%),
-          #c9d6bd;
-      }
-      .logo-mark .grain { opacity: 1; background-size: 110px 110px; }
-      .logo-word { font-size: 17px; font-weight: 800; letter-spacing: 0.1em; }
-      .logo-ko { font-size: 14.5px; font-weight: 600; color: var(--ink-2); letter-spacing: -0.01em; }
-      .gnb { display: none; }
-      .gnb a {
-        padding: 8px 13px;
-        border-radius: 999px;
-        font-size: 15px;
-        font-weight: 500;
-        color: var(--ink-2);
-        transition: background 0.2s ease, color 0.2s ease;
-      }
-      .gnb a:hover { background: rgba(45, 74, 58, 0.08); color: var(--forest); }
-      .hd-act { display: flex; align-items: center; gap: 10px; }
-      .hd-cta { display: none; }
-      .menu-btn {
-        display: inline-grid;
-        place-items: center;
-        width: 44px;
-        height: 44px;
-        border-radius: 999px;
-        background: rgba(255, 253, 249, 0.75);
-        border: 1px solid var(--line-2);
-        color: var(--ink);
-      }
-      .menu-btn svg { width: 20px; height: 20px; }
-      .menu-btn .i-close { display: none; }
-      .menu-btn[aria-expanded='true'] .i-open { display: none; }
-      .menu-btn[aria-expanded='true'] .i-close { display: block; }
-      .mnav {
-        position: absolute;
-        top: 100%;
-        left: 0;
-        right: 0;
-        background: var(--bg);
-        border-bottom: 1px solid var(--line);
-        box-shadow: 0 30px 40px -30px rgba(31, 53, 41, 0.35);
-        padding: 4px var(--pad-x) 22px;
-      }
-      .mnav[hidden] { display: none; }
-      .mnav a:not(.btn) {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        padding: 15px 2px;
-        font-size: 18px;
-        font-weight: 700;
-        border-bottom: 1px solid var(--line);
-      }
-      .mnav a:not(.btn)::after { content: '→'; color: var(--ink-3); font-weight: 400; }
-      .mnav .btn { width: 100%; margin-top: 18px; }
-      @media (min-width: 480px) { .hd-cta { display: inline-flex; } }
-      @media (min-width: 1024px) {
-        .gnb { display: flex; gap: 2px; }
-        .menu-btn, .mnav { display: none !important; }
-      }
-
-      /* ---------- 히어로 ---------- */
-      .hero {
-        position: relative;
-        isolation: isolate;
-        overflow: hidden;
-        margin-top: calc(var(--hd-h) * -1);
-        padding: calc(var(--hd-h) + 56px) 0 0;
-        text-align: center;
-      }
-      .hero-bg { position: absolute; inset: 0 0 22% 0; z-index: -1; overflow: hidden; background: var(--bg); }
-      .hero-bg::after {
-        content: '';
-        position: absolute;
-        left: 0;
-        right: 0;
-        bottom: 0;
-        height: 200px;
-        background: linear-gradient(to bottom, rgba(245, 240, 231, 0), var(--bg));
-      }
-      .hero .bl-sage {
-        width: min(96vw, 1280px);
-        aspect-ratio: 1.15;
-        left: -26%;
-        top: -30%;
-        border-radius: 46% 54% 58% 42% / 52% 44% 56% 48%;
-        background: radial-gradient(closest-side, rgba(165, 192, 154, 0.95) 0%, rgba(178, 201, 166, 0.7) 40%, rgba(183, 201, 173, 0) 100%);
-      }
-      .hero .bl-apricot {
-        width: min(80vw, 1060px);
-        aspect-ratio: 1.05;
-        right: -20%;
-        top: -12%;
-        animation-name: breathe-b;
-        animation-duration: 11s;
-        border-radius: 58% 42% 48% 52% / 46% 58% 42% 54%;
-        background: radial-gradient(closest-side, rgba(244, 184, 146, 0.92) 0%, rgba(246, 196, 162, 0.62) 42%, rgba(246, 196, 162, 0) 100%);
-      }
-      .hero .bl-sand {
-        width: min(90vw, 1180px);
-        aspect-ratio: 1.6;
-        left: 14%;
-        top: 30%;
-        animation-name: breathe-c;
-        animation-duration: 12s;
-        border-radius: 50%;
-        background: radial-gradient(closest-side, rgba(238, 224, 198, 0.95) 0%, rgba(240, 228, 206, 0.6) 45%, rgba(240, 228, 206, 0) 100%);
-      }
-      .hero .bl-deep {
-        width: min(46vw, 620px);
-        aspect-ratio: 1;
-        left: 4%;
-        top: 34%;
-        animation-duration: 9s;
-        animation-delay: -3s;
-        border-radius: 50%;
-        background: radial-gradient(closest-side, rgba(141, 171, 132, 0.55) 0%, rgba(141, 171, 132, 0) 100%);
-      }
-      .eyebrow-pill {
-        display: inline-flex;
-        align-items: center;
-        gap: 10px;
-        height: 38px;
-        padding: 0 18px;
-        border-radius: 999px;
-        background: rgba(255, 253, 249, 0.6);
-        border: 1px solid rgba(255, 253, 249, 0.9);
-        font-size: 13.5px;
-        font-weight: 700;
-        letter-spacing: 0.14em;
-        color: var(--forest);
-      }
-      .eyebrow-pill b { font-weight: 700; letter-spacing: 0; }
-      .h-hero {
-        margin: 30px auto 0;
-        max-width: 12em;
-        font-size: clamp(46px, 7.6vw, 108px);
-        font-weight: 820;
-        line-height: 1.04;
-        letter-spacing: -0.055em;
-        color: var(--ink);
-      }
-      .h-hero .accent { color: #45614c; }
-      .lead {
-        margin: 30px auto 0;
-        max-width: 28em;
-        font-size: clamp(17px, 1.5vw, 20px);
-        line-height: 1.7;
-        color: var(--ink-2);
-        font-weight: 500;
-        text-wrap: balance;
-      }
-      .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 38px; }
-      .hero .cta-row { justify-content: center; }
-
-      .stage { position: relative; margin-top: clamp(84px, 8vw, 112px); }
-      .stage-photo {
-        position: relative;
-        overflow: hidden;
-        aspect-ratio: 4 / 3;
-        border-radius: 999px 999px var(--r-lg) var(--r-lg) / 46vw 46vw var(--r-lg) var(--r-lg);
-        background: var(--sand);
-        box-shadow: 0 50px 100px -60px rgba(31, 53, 41, 0.55);
-      }
-      .stage-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 12% 50%; }
-      .stage-photo::after {
-        content: '';
-        position: absolute;
-        inset: 0;
-        border-radius: inherit;
-        box-shadow: inset 0 0 0 1px rgba(255, 253, 249, 0.5);
-        pointer-events: none;
-      }
-
-      /* 호흡 오브 */
-      .breath {
-        position: absolute;
-        left: 50%;
-        top: 0;
-        width: 132px;
-        height: 132px;
-        transform: translate(-50%, -50%);
-        display: grid;
-        place-items: center;
-        z-index: 2;
-      }
-      .orb {
-        position: absolute;
-        inset: 0;
-        overflow: hidden;
-        border-radius: 50%;
-        background:
-          radial-gradient(circle at 30% 26%, #ffe6d2 0%, rgba(255, 230, 210, 0) 46%),
-          radial-gradient(circle at 72% 80%, #93b287 0%, rgba(147, 178, 135, 0) 62%),
-          radial-gradient(circle at 50% 50%, #f5bd96 0%, #efc7a4 60%, #e2cfb0 100%);
-        box-shadow: 0 0 0 10px rgba(255, 253, 249, 0.35), 0 24px 50px -24px rgba(31, 53, 41, 0.6), inset 0 0 0 1px rgba(255, 255, 255, 0.55);
-        animation: orb var(--breath) ease-in-out infinite;
-        animation-play-state: paused;
-      }
-      .orb .grain { opacity: 1; }
-      .orb-text { position: relative; display: grid; place-items: center; font-size: 14px; font-weight: 800; color: var(--forest-ink); letter-spacing: -0.01em; }
-      .orb-text span { grid-area: 1 / 1; }
-      .orb-label { animation: in-label var(--breath) ease-in-out infinite; animation-play-state: paused; }
-      .orb-label.out { animation-name: out-label; opacity: 0; }
-      .orb-static { display: none; }
-      @keyframes orb {
-        0%, 100% { transform: scale(0.8); }
-        40% { transform: scale(1); }
-      }
-      @keyframes in-label {
-        0%, 34% { opacity: 1; }
-        42%, 94% { opacity: 0; }
-        100% { opacity: 1; }
-      }
-      @keyframes out-label {
-        0%, 34% { opacity: 0; }
-        42%, 94% { opacity: 1; }
-        100% { opacity: 0; }
-      }
-
-      .stats-dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-      .stats {
-        position: relative;
-        z-index: 2;
-        margin: -40px 12px 0;
-        padding: 18px 18px 16px;
-        border-radius: var(--r-md);
-        background: rgba(255, 253, 249, 0.86);
-        -webkit-backdrop-filter: blur(16px) saturate(140%);
-        backdrop-filter: blur(16px) saturate(140%);
-        box-shadow: 0 24px 50px -30px rgba(31, 53, 41, 0.5);
-        text-align: left;
-      }
-      .stats dt { font-size: 12.5px; color: var(--ink-3); font-weight: 600; }
-      .stats dd { margin-top: 2px; font-size: clamp(24px, 2.6vw, 34px); font-weight: 820; letter-spacing: -0.04em; line-height: 1.15; font-variant-numeric: tabular-nums; color: var(--ink); }
-      .stats dd small { font-size: 0.5em; font-weight: 700; margin-left: 2px; color: var(--ink-2); letter-spacing: 0; }
-      .stats-cap { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 8px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--ink-3); }
-
-      @media (max-width: 767px) {
-        /* 세로로 긴 모바일 히어로: 블롭을 화면 너비 기준으로 */
-        .hero .bl-sage { width: 160vw; left: -70vw; top: 30vw; }
-        .hero .bl-apricot { width: 140vw; right: -70vw; top: -50vw; }
-        .hero .bl-sand { width: 150vw; left: -20vw; top: 110vw; }
-        .hero .bl-deep { width: 90vw; left: -30vw; top: 120vw; }
-        .lead { font-size: 16.5px; }
-        .breath { left: auto; right: 6px; width: 92px; height: 92px; transform: translateY(-58%); }
-        .orb-text { font-size: 12.5px; }
-      }
-      @media (min-width: 768px) {
-        .stage-photo { aspect-ratio: 16 / 8; border-radius: 999px 999px var(--r-xl) var(--r-xl) / 300px 300px var(--r-xl) var(--r-xl); }
-        .stage-photo img { object-position: 50% 42%; }
-        .breath { width: 140px; height: 140px; }
-        .stats {
-          position: absolute;
-          right: 32px;
-          bottom: 32px;
-          margin: 0;
-          width: min(470px, 52%);
-          padding: 20px 24px 16px;
-        }
-        .stats-dl { gap: 12px; }
-      }
-      @media (min-width: 1024px) {
-        .stage-photo { aspect-ratio: 16 / 7; }
-        .breath { width: 150px; height: 150px; }
-        .orb-text { font-size: 15.5px; }
-      }
-
-      /* ---------- 섹션 공통 ---------- */
-      .sec { padding: var(--sec-y) 0; }
-      .sec-head { display: grid; gap: 18px; margin-bottom: clamp(44px, 5.4vw, 72px); }
-      @media (min-width: 900px) {
-        .sec-head.split { grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); align-items: end; column-gap: 56px; }
-      }
-      .eyebrow { display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 700; color: var(--forest); }
-      .eyebrow::before {
-        content: '';
-        width: 12px;
-        height: 12px;
-        border-radius: 58% 42% 55% 45% / 48% 60% 40% 52%;
-        background: radial-gradient(circle at 30% 30%, #f6cfb0, #8fae8a 75%);
-      }
-      .h2 {
-        text-wrap: balance;
-        margin-top: 16px;
-        font-size: clamp(34px, 5vw, 64px);
-        font-weight: 820;
-        line-height: 1.12;
-        letter-spacing: -0.05em;
-      }
-      .sec-lead { font-size: clamp(16px, 1.35vw, 18px); line-height: 1.75; color: var(--ink-2); max-width: 30em; }
-
-      /* ---------- 루티드의 방식 ---------- */
-      .way-grid { display: grid; gap: 14px; }
-      @media (min-width: 640px) { .way-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; } }
-      @media (min-width: 1100px) { .way-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; } }
-      .way {
-        position: relative;
-        padding: 28px 26px 30px;
-        border-radius: var(--r-md);
-        background: var(--surface);
-        border: 1px solid var(--line);
-        transition: transform 0.4s var(--ease), box-shadow 0.4s ease;
-      }
-      .way:hover { transform: translateY(-4px); box-shadow: 0 30px 50px -36px rgba(31, 53, 41, 0.45); }
-      .pebble {
-        position: relative;
-        overflow: hidden;
-        display: grid;
-        place-items: center;
-        width: 64px;
-        height: 60px;
-        border-radius: 58% 42% 55% 45% / 48% 60% 40% 52%;
-        font-size: 18px;
-        font-weight: 800;
-        color: var(--forest-ink);
-        background: radial-gradient(circle at 30% 28%, #fde7d6 0%, rgba(253, 231, 214, 0) 60%), radial-gradient(circle at 76% 80%, #b3c8a8, rgba(179, 200, 168, 0) 70%), #ead9c2;
-      }
-      .way:nth-child(2) .pebble { border-radius: 44% 56% 48% 52% / 58% 42% 58% 42%; }
-      .way:nth-child(3) .pebble { border-radius: 52% 48% 40% 60% / 44% 52% 48% 56%; }
-      .way:nth-child(4) .pebble { border-radius: 60% 40% 52% 48% / 52% 46% 54% 48%; }
-      .pebble .grain { opacity: 1; background-size: 140px 140px; }
-      .pebble b { position: relative; }
-      .way h3 { margin-top: 24px; font-size: 21px; font-weight: 800; letter-spacing: -0.035em; line-height: 1.35; }
-      .way p { margin-top: 10px; font-size: 15.5px; line-height: 1.75; color: var(--ink-2); }
-      @media (max-width: 639px) {
-        .way { display: grid; grid-template-columns: 56px minmax(0, 1fr); column-gap: 16px; padding: 22px 20px; }
-        .pebble { grid-row: span 2; width: 52px; height: 50px; font-size: 16px; }
-        .way h3 { margin-top: 2px; font-size: 19px; }
-        .way p { margin-top: 6px; font-size: 15px; line-height: 1.7; }
-      }
-
-      /* ---------- 프로그램 ---------- */
-      .prog-grid { display: grid; gap: 16px; }
-      @media (min-width: 900px) { .prog-grid { grid-template-columns: 1.15fr 1fr 1fr; gap: 18px; align-items: stretch; } }
-      .prog {
-        position: relative;
-        overflow: hidden;
-        isolation: isolate;
-        display: flex;
-        flex-direction: column;
-        padding: 32px 30px 30px;
-        border-radius: var(--r-lg);
-        background: var(--surface);
-        border: 1px solid var(--line);
-      }
-      .prog.feature { border-color: transparent; background: #dfe6d3; clip-path: inset(0 round var(--r-lg)); }
-      .prog.feature .prog-bg { position: absolute; inset: 0; z-index: -1; overflow: hidden; background: #e3e8d6; }
-      .prog.feature .prog-bg::before,
-      .prog.feature .prog-bg::after { content: ''; position: absolute; border-radius: 50%; }
-      .prog.feature .prog-bg::before {
-        width: 120%;
-        aspect-ratio: 1;
-        left: -40%;
-        top: -50%;
-        background: radial-gradient(closest-side, rgba(176, 200, 163, 0.95), rgba(176, 200, 163, 0));
-      }
-      .prog.feature .prog-bg::after {
-        width: 110%;
-        aspect-ratio: 1;
-        right: -50%;
-        bottom: -55%;
-        background: radial-gradient(closest-side, rgba(246, 200, 166, 0.85), rgba(246, 200, 166, 0));
-      }
-      .prog-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-      .prog-cap { font-size: 13.5px; font-weight: 700; color: var(--ink-3); }
-      .prog h3 { margin-top: 18px; font-size: clamp(26px, 2.4vw, 32px); font-weight: 820; letter-spacing: -0.045em; line-height: 1.2; }
-      .prog .desc { margin-top: 10px; font-size: 15.5px; line-height: 1.7; color: var(--ink-2); }
-      .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
-      .price { margin-top: auto; padding-top: 26px; }
-      .price-row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 12px 0; border-top: 1px solid rgba(45, 74, 58, 0.14); }
-      .price-row span { font-size: 14.5px; color: var(--ink-2); font-weight: 600; }
-      .price-row strong { font-size: clamp(22px, 2vw, 26px); font-weight: 820; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
-      .price-row strong small { font-size: 13px; font-weight: 600; color: var(--ink-3); letter-spacing: 0; margin-left: 4px; }
-      .prog .btn { margin-top: 14px; width: 100%; }
-
-      .match { margin-top: clamp(56px, 7vw, 96px); display: grid; gap: 28px; }
-      @media (min-width: 1024px) { .match { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 56px; } }
-      .match h3 { font-size: clamp(26px, 2.8vw, 36px); font-weight: 820; letter-spacing: -0.045em; line-height: 1.2; }
-      .match .sub { margin-top: 12px; color: var(--ink-2); }
-      .match-list { display: grid; gap: 10px; }
-      @media (min-width: 640px) { .match-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } }
-      .match-item {
-        padding: 22px 24px 24px;
-        border-radius: var(--r-md);
-        background: var(--sand-2);
-        border: 1px solid var(--line);
-      }
-      .match-item .q { display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 800; letter-spacing: -0.03em; }
-      .match-item .q::before { content: ''; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--sage-deep); }
-      .match-item p { margin-top: 8px; font-size: 15px; line-height: 1.7; color: var(--ink-2); }
-
-      /* ---------- 강사진 ---------- */
-      .coach-grid { display: grid; gap: 28px; }
-      @media (min-width: 640px) { .coach-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; } }
-      @media (min-width: 1024px) { .coach-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; } }
-      .coach-photo {
-        position: relative;
-        overflow: hidden;
-        aspect-ratio: 4 / 5;
-        border-radius: 999px 999px var(--r-md) var(--r-md) / 220px 220px var(--r-md) var(--r-md);
-        background: var(--sand);
-      }
-      .coach-photo img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        object-position: var(--ox, 50%) 30%;
-        transform: scale(var(--s, 1));
-        transform-origin: var(--ox, 50%) 30%;
-        transition: transform 1.2s var(--ease);
-      }
-      .coach:hover .coach-photo img { transform: scale(calc(var(--s, 1) * 1.04)); }
-      .coach-body { padding: 22px 4px 0; }
-      .coach .role { font-size: 13.5px; font-weight: 700; color: var(--sage-deep); }
-      .coach h3 { margin-top: 4px; font-size: 28px; font-weight: 820; letter-spacing: -0.045em; }
-      .coach .cred { margin-top: 10px; font-size: 15px; line-height: 1.7; color: var(--ink-2); }
-      .coach .tags { margin-top: 14px; }
-      @media (max-width: 639px) {
-        .coach-grid { gap: 16px; }
-        .coach { display: grid; grid-template-columns: 124px minmax(0, 1fr); column-gap: 18px; align-items: center; }
-        .coach-photo { border-radius: 999px 999px 18px 18px / 90px 90px 18px 18px; }
-        .coach-body { padding: 0; }
-        .coach h3 { font-size: 24px; }
-        .coach .cred { margin-top: 6px; font-size: 14px; line-height: 1.6; }
-        .coach .tags { margin-top: 10px; }
-      }
-
-      /* ---------- 시설 ---------- */
-      .space-grid { display: grid; gap: 36px; }
-      @media (min-width: 1024px) { .space-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 64px; align-items: center; } }
-      .space-loc { display: flex; align-items: center; gap: 10px; margin-top: 22px; font-weight: 600; color: var(--ink-2); }
-      .board {
-        position: relative;
-        isolation: isolate;
-        overflow: hidden;
-        border-radius: var(--r-xl);
-        clip-path: inset(0 round var(--r-xl));
-        padding: clamp(20px, 3.4vw, 44px);
-      }
-      .board-bg { position: absolute; inset: 0; z-index: -1; overflow: hidden; background: #ebe3d3; }
-      .board .blob { animation: none; will-change: auto; }
-      .board .bl-1 {
-        width: 90%;
-        aspect-ratio: 1.1;
-        right: -30%;
-        top: -40%;
-        border-radius: 58% 42% 48% 52% / 46% 58% 42% 54%;
-        background: radial-gradient(closest-side, rgba(244, 186, 148, 0.85), rgba(244, 186, 148, 0));
-      }
-      .board .bl-2 {
-        width: 95%;
-        aspect-ratio: 1;
-        left: -30%;
-        bottom: -45%;
-        border-radius: 46% 54% 58% 42% / 52% 44% 56% 48%;
-        background: radial-gradient(closest-side, rgba(160, 190, 148, 0.9), rgba(160, 190, 148, 0));
-      }
-      .amen { display: grid; gap: 12px; }
-      @media (min-width: 560px) { .amen { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
-      .amen li {
-        display: flex;
-        flex-direction: column;
-        gap: 14px;
-        padding: 22px 22px 24px;
-        border-radius: var(--r-md);
-        background: rgba(255, 253, 249, 0.84);
-        box-shadow: 0 18px 36px -28px rgba(31, 53, 41, 0.45);
-        font-size: 17px;
-        font-weight: 800;
-        letter-spacing: -0.03em;
-      }
-      .amen .ic { flex: none; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 15px; background: var(--sage-2); color: var(--forest); }
-      .amen .ic svg { width: 23px; height: 23px; }
-      .amen small { display: block; margin-top: 4px; font-size: 14px; font-weight: 500; letter-spacing: -0.01em; color: var(--ink-3); }
-      @media (max-width: 559px) {
-        .amen li { flex-direction: row; align-items: center; padding: 16px 18px; }
-        .board .bl-1 { width: 170%; right: -80%; top: -30%; }
-        .board .bl-2 { width: 170%; left: -80%; bottom: -30%; }
-      }
-
-      /* ---------- 변화 기록 ---------- */
-      .changes { background: var(--surface); }
-      .chg-grid { display: grid; gap: 14px; }
-      @media (min-width: 640px) { .chg-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; } }
-      @media (min-width: 1100px) { .chg-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-      .chg { padding: 26px 24px 24px; border-radius: var(--r-md); background: var(--bg); border: 1px solid var(--line); display: flex; flex-direction: column; }
-      .chg .k { font-size: 14px; font-weight: 700; color: var(--sage-deep); }
-      .chg h3 { margin-top: 4px; font-size: 20px; font-weight: 800; letter-spacing: -0.035em; }
-      .chg .metric { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 10px; margin-top: 22px; font-weight: 820; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
-      .chg .from { font-size: 22px; color: var(--ink-3); }
-      .chg .to { font-size: 34px; color: var(--ink); }
-      .chg .arrow { font-size: 18px; color: var(--ink-3); font-weight: 500; }
-      .chg .what { margin-top: 4px; font-size: 14px; color: var(--ink-3); }
-      .chg .who { margin-top: auto; padding-top: 18px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13.5px; color: var(--ink-3); }
-      .chg .who .chip { background: var(--apricot-2); border-color: rgba(138, 90, 60, 0.2); color: #6e4a30; }
-      .chg-note { margin-top: 18px; font-size: 13.5px; color: var(--ink-3); }
-      @media (max-width: 639px) {
-        .chg { padding: 20px 20px 18px; }
-        .chg .metric { margin-top: 12px; }
-        .chg .to { font-size: 30px; }
-        .chg .who { padding-top: 12px; }
-      }
-
-      /* ---------- 숨 고르기 밴드 (그레인) ---------- */
-      .band {
-        position: relative;
-        isolation: isolate;
-        overflow: hidden;
-        border-radius: var(--r-xl);
-        clip-path: inset(0 round var(--r-xl));
-        padding: clamp(64px, 8vw, 112px) clamp(24px, 6vw, 88px);
-        background: #efe2cf;
-      }
-      .band-bg { position: absolute; inset: 0; z-index: -1; overflow: hidden; background: #efe2cf; }
-      /* 밴드 블롭은 정지 — 둥근 모서리 + 합성 레이어 블렌드 조합의 모서리 깨짐 방지 */
-      .band .band-bg .blob { animation: none; will-change: auto; }
-      .band .bl-1 {
-        width: 80%;
-        aspect-ratio: 1.1;
-        left: -24%;
-        top: -48%;
-        border-radius: 46% 54% 58% 42% / 52% 44% 56% 48%;
-        background: radial-gradient(closest-side, rgba(170, 196, 158, 0.95), rgba(170, 196, 158, 0));
-      }
-      .band .bl-2 {
-        width: 74%;
-        aspect-ratio: 1;
-        right: -22%;
-        bottom: -52%;
-        animation-name: breathe-b;
-        animation-duration: 11s;
-        border-radius: 58% 42% 48% 52% / 46% 58% 42% 54%;
-        background: radial-gradient(closest-side, rgba(245, 184, 146, 0.9), rgba(245, 184, 146, 0));
-      }
-      @media (max-width: 767px) {
-        .band .bl-1 { width: 170vw; left: -80vw; top: -60vw; }
-        .band .bl-2 { width: 160vw; right: -80vw; bottom: -70vw; }
-      }
-      .band-in { display: grid; gap: 40px; }
-      @media (min-width: 1024px) { .band-in { grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 64px; align-items: end; } }
-      .band h2 { font-size: clamp(32px, 4.4vw, 58px); font-weight: 820; line-height: 1.16; letter-spacing: -0.05em; margin-top: 16px; }
-      .weigh { display: grid; gap: 12px; }
-      .weigh div { padding: 22px 24px; border-radius: var(--r-md); background: rgba(255, 253, 249, 0.78); }
-      .weigh div.go { background: rgba(255, 253, 249, 0.92); }
-      .weigh .k { font-size: 13.5px; font-weight: 800; color: var(--ink-3); }
-      .weigh .go .k { color: var(--forest); }
-      .weigh p:last-child { margin-top: 6px; font-size: 17px; line-height: 1.6; font-weight: 600; color: var(--ink); }
-      .band .cta-row { margin-top: 28px; }
-
-      /* ---------- 체험 신청 ---------- */
-      .trial-grid { display: grid; gap: 48px; }
-      @media (min-width: 1024px) { .trial-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 72px; align-items: start; } }
-      .trial-copy p.body { margin-top: 22px; color: var(--ink-2); font-size: 17px; line-height: 1.75; max-width: 30em; }
-      .hours { margin-top: 32px; border-top: 1px solid var(--line-2); }
-      .hours div { display: flex; justify-content: space-between; gap: 16px; padding: 16px 4px; border-bottom: 1px solid var(--line-2); }
-      .hours dt { font-weight: 800; color: var(--forest); }
-      .hours dd { color: var(--ink-2); font-variant-numeric: tabular-nums; text-align: right; font-weight: 500; }
-      .policy { margin-top: 28px; display: grid; gap: 10px; padding: 22px 24px; border-radius: var(--r-md); background: var(--sand-2); border: 1px solid var(--line); font-size: 14.5px; line-height: 1.65; color: var(--ink-2); }
-      .policy strong { color: var(--ink); font-weight: 800; }
-
-      .form {
-        position: relative;
-        padding: clamp(26px, 4vw, 40px);
-        border-radius: var(--r-lg);
-        background: var(--surface);
-        border: 1px solid var(--line);
-        box-shadow: 0 40px 80px -50px rgba(31, 53, 41, 0.45);
-      }
-      .form h3 { margin-top: 12px; font-size: clamp(26px, 2.6vw, 32px); font-weight: 820; letter-spacing: -0.045em; line-height: 1.25; }
-      .form .sub { margin-top: 8px; font-size: 15px; color: var(--ink-2); }
-      .fields { display: grid; gap: 16px; margin-top: 26px; }
-      .row2 { display: grid; gap: 16px; }
-      @media (min-width: 560px) { .row2 { grid-template-columns: 1fr 1fr; } }
-      .lbl { display: block; margin-bottom: 7px; font-size: 14px; font-weight: 700; color: var(--ink-2); }
-      .field {
-        width: 100%;
-        height: 52px;
-        padding: 0 16px;
-        border: 1px solid var(--line-2);
-        border-radius: 14px;
-        background: #fff;
-        font: inherit;
-        font-size: 16px;
-        color: var(--ink);
-        transition: border-color 0.2s ease, box-shadow 0.2s ease;
-      }
-      select.field {
-        appearance: none;
-        padding-right: 44px;
-        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2356615a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
-        background-repeat: no-repeat;
-        background-position: right 16px center;
-        background-size: 18px;
-      }
-      .field::placeholder { color: #737b74; }
-      .field:hover { border-color: #bcae98; }
-      .field:focus { outline: none; border-color: var(--forest); box-shadow: 0 0 0 4px rgba(45, 74, 58, 0.14); }
-      .seg { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; border: 0; padding: 0; margin: 0; }
-      .seg legend { padding: 0; }
-      .seg label { position: relative; }
-      .seg input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
-      .seg span {
-        display: grid;
-        place-items: center;
-        height: 46px;
-        border-radius: 12px;
-        border: 1px solid var(--line-2);
-        font-size: 14.5px;
-        font-weight: 700;
-        color: var(--ink-2);
-        transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
-      }
-      .seg input:checked + span { background: var(--sage-2); border-color: var(--forest); color: var(--forest); }
-      .seg input:focus-visible + span { outline: 2.5px solid var(--forest); outline-offset: 2px; }
-      .agree { display: flex; align-items: flex-start; gap: 10px; font-size: 13.5px; line-height: 1.6; color: var(--ink-2); cursor: pointer; }
-      .agree input { flex: none; width: 18px; height: 18px; margin-top: 2px; accent-color: var(--forest); }
-      .agree a { text-decoration: underline; text-underline-offset: 3px; }
-      .form .btn { width: 100%; }
-      .fine { font-size: 13px; color: var(--ink-3); }
-      .toast {
-        display: flex;
-        align-items: center;
-        gap: 10px;
-        max-height: 0;
-        overflow: hidden;
-        opacity: 0;
-        padding: 0 16px;
-        border-radius: 14px;
-        background: var(--forest-ink);
-        color: #fff;
-        font-size: 14.5px;
-        font-weight: 700;
-        transition: max-height 0.35s var(--ease), opacity 0.35s ease, padding 0.35s var(--ease);
-      }
-      .toast.show { max-height: 80px; opacity: 1; padding: 14px 16px; }
-      .toast::before { content: ''; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--apricot); }
-
-      /* ---------- 푸터 ---------- */
-      .ft { padding: 56px 0 120px; border-top: 1px solid var(--line); font-size: 14px; color: var(--ink-3); }
-      .ft-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
-      .ft .logo { margin-left: 0; }
-      .ft-back { color: var(--forest); font-weight: 700; }
-      .ft-back:hover { text-decoration: underline; text-underline-offset: 3px; }
-      .ft-info { margin-top: 20px; }
-      .ft-demo { margin-top: 14px; font-size: 12px; color: #69706a; }
-
-      @media (prefers-reduced-motion: reduce) {
-        html { scroll-behavior: auto; }
-        .blob, .orb, .orb-label { animation: none !important; }
-        .orb { transform: none; }
-        .orb-label { display: none; }
-        .orb-static { display: block; }
-        .reveal { opacity: 1; transform: none; transition: none; }
-        .btn, .way, .coach-photo img, .toast { transition: none; }
-      }
-    </style>
-    <meta name="theme-color" content="#2d4a3a" />
-    <script type="application/ld+json">
+  <title>루티드 필라테스 — 내 호흡에 맞춰, 한 동작씩 · NOAH 디자인 시안</title>
+  <meta name="description" content="한남동 루티드 필라테스. 호흡 타이머를 체험하고 개인, 듀엣, 그룹 수업료와 첫 방문 안내를 확인해 보세요.">
+  <link rel="canonical" href="https://noahhomepage.co.kr/templates/pilates">
+  <meta property="og:url" content="https://noahhomepage.co.kr/templates/pilates">
+  <meta property="og:title" content="루티드 필라테스 — 내 호흡에 맞춰, 한 동작씩 · NOAH 디자인 시안">
+  <meta property="og:description" content="한남동 루티드 필라테스. 호흡 타이머를 체험하고 개인, 듀엣, 그룹 수업료와 첫 방문 안내를 확인해 보세요.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:image" content="https://noahhomepage.co.kr/assets/images/previews/pilates-desktop.webp?v=8d772632">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://noahhomepage.co.kr/assets/images/previews/pilates-desktop.webp?v=8d772632">
+  <meta name="theme-color" content="#D4F853">
+  <meta name="page-type" content="place">
+  <meta name="site-kind" content="other">
+  <meta name="page-kind" content="place">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%228%22%20fill%3D%22%23D4F853%22%2F%3E%3Ctext%20x%3D%2224%22%20y%3D%2236%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%20font-size%3D%2234%22%20font-family%3D%22sans-serif%22%20fill%3D%22%23171e21%22%3ER%3C%2Ftext%3E%3C%2Fsvg%3E">
+  <link rel="stylesheet" href="/assets/fonts/bricolage-grotesque/bricolage-grotesque.css?v=e46df364">
+  <link rel="stylesheet" href="/assets/fonts/jetbrains-mono/jetbrains-mono.css?v=e8155caf">
+  <link rel="stylesheet" href="/assets/fonts/pretendard/pretendard.css?v=35af2173">
+  <script defer src="/assets/js/reference-dock.js?v=ce9b9588"></script>
+  <style>
+    *{box-sizing:border-box}
+    :root{--ease:cubic-bezier(.22,1,.36,1);scroll-behavior:smooth}
+    body,h1,h2,h3,p,ul,ol,figure,dl,dd{margin:0}
+    body{word-break:keep-all;overflow-wrap:anywhere;font-family:'Pretendard Variable',sans-serif;line-height:1.6;letter-spacing:-.025em}
+    h1,h2,h3{text-wrap:balance}
+    a{color:inherit;text-decoration:none}
+    a,button,summary{cursor:pointer;touch-action:manipulation;transition:background-color .3s var(--ease),color .3s var(--ease),transform .35s var(--ease)}
+    button{font:inherit;color:inherit;border:0;padding:0;background:none;letter-spacing:inherit}
+    a:active,button:active{transform:translateY(1px) scale(.985)}
+    :focus-visible{outline:3px solid currentColor;outline-offset:4px}
+    img{display:block;object-fit:cover;width:100%;height:100%}
+    figure{overflow:hidden}
+    figure img{transition:transform .9s var(--ease)}
+    figure:hover img{transform:scale(1.025)}
+    .skip{position:absolute;left:1rem;top:-10rem;padding:12px;background:white;color:black;z-index:100}
+    .skip:focus{top:1rem}
+    [data-enter]{animation:enter .85s var(--ease) both}
+    @keyframes enter{from{opacity:0;transform:translateY(18px)}}
+    .read span{animation:ink .55s var(--ease) both;animation-delay:calc(var(--i) * 105ms)}
+    @keyframes ink{from{opacity:.32}}
+    :root{--lime:#d4f853;--dark:#18251e;--cream:#fbf9f0;--edge:clamp(24px,3.7vw,98px);--gro:'Bricolage Grotesque',sans-serif;--mono:'JetBrains Mono',monospace}
+    body{background:var(--cream);color:var(--dark)}
+    header,nav,.logo,.btn,.meta,.poster,.caption,.note,footer,.strip{display:flex;align-items:center}
+    header{position:absolute;inset:0 var(--edge) auto;z-index:1;justify-content:space-between;height:84px;border-bottom:1.5px solid}
+    .logo{font-size:21px;font-weight:740;letter-spacing:-.045em;gap:11px}
+    .logo svg{width:40px}
+    nav{gap:3vw;font-weight:580}
+    nav a:hover{text-decoration:underline;text-underline-offset:7px}
+    .btn{background:var(--dark);color:var(--lime);gap:32px;padding:11px 22px;border-radius:100px;font-weight:660;line-height:1.35;width:fit-content;min-height:46px}
+    .btn:hover{transform:translateY(-2px);background:#324f3e}
+    .btn svg{width:18px;transition:transform .4s var(--ease)}
+    .btn:hover svg{transform:translate(2px,-2px)}
+    .cover{padding-top:84px;background:var(--lime);min-height:max(750px,100svh);display:grid;grid-template-rows:auto 1fr}
+    .poster{margin:0 var(--edge);padding:clamp(28px,3vw,78px) 0;gap:4vw;justify-content:space-between}
+    .wordmark{font:760 17.3vw/.79 var(--gro);letter-spacing:-.035em;margin-left:-.04em;display:inline-block}
+    .poster h1{font-size:clamp(36px,3.29vw,72px);font-weight:670;line-height:1.12;letter-spacing:-.05em}
+    .poster p{font-size:clamp(15px,1.23vw,27px);margin-top:19px;font-weight:540;letter-spacing:-.03em}
+    .photo{position:relative;isolation:isolate;color:var(--lime);display:flex;align-items:center;justify-content:end;padding:40px var(--edge) 66px}
+    .photo>img{position:absolute;inset:0;object-position:50% 48%;z-index:-2}
+    .photo::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent 40%,#0d221e10 56%,#12221cb8 100%);z-index:-1}
+    .timer{display:grid;justify-items:center;gap:16px;margin-right:2vw}
+    .face{width:clamp(210px,19vw,380px);aspect-ratio:1;display:grid;place-content:center;text-align:center;position:relative;isolation:isolate;border:1px solid #d4f853d9;border-radius:50%}
+    .disc{position:absolute;inset:0;border-radius:inherit;background:var(--lime);z-index:-1;transform:scale(.74)}
+    .face::after{position:absolute;inset:6%;content:'';border:1px solid var(--lime);border-radius:inherit;opacity:.65}
+    .face b{display:block;font:600 clamp(40px,4.5vw,82px)/1 var(--gro);color:var(--dark);letter-spacing:-.055em;font-variant-numeric:tabular-nums}
+    .face span{margin-top:6px;color:var(--dark);font-size:clamp(15px,1.2vw,22px);font-weight:650}
+    .timer button{display:flex;align-items:center;justify-content:center;gap:12px;border-radius:80px;padding:11px 24px;min-height:48px;background:var(--dark);font-size:16px;font-weight:650}
+    .timer button:hover{background:var(--lime);color:var(--dark)}
+    .timer button::before{content:"";border:6px solid transparent;border-left:10px solid currentColor;border-right:0}
+    .timer button[aria-pressed=true]::before{border-block:0;border-inline:3px solid;width:4px;height:13px}
+    .caption{position:absolute;bottom:26px;left:var(--edge);right:var(--edge);justify-content:space-between;gap:24px;color:white}
+    .caption a,.meta,.caption span{font:500 13px var(--mono);letter-spacing:.025em}
+    .caption a{background:var(--dark);color:var(--lime);padding:13px 18px;border-radius:60px;font-family:'Pretendard Variable',sans-serif;font-size:15px;font-weight:610}
+    .caption a:hover{background:var(--lime);color:var(--dark)}
+    .panel{padding:clamp(70px,10vh,130px) calc(var(--edge) * 1.65);min-height:100svh;display:grid;align-content:center}
+    .meta{gap:12px;font-weight:600}
+    .meta:before{content:'';width:10px;height:10px;background:currentColor;border-radius:50%}
+    h2{font-size:clamp(43px,5.1vw,91px);line-height:1.12;letter-spacing:-.065em;font-weight:660;margin:28px 0 36px}
+    .classes{display:grid;grid-template-columns:44% 47%;gap:9%;align-items:center}
+    .classes [role=group]{display:grid;margin-top:28px}
+    .classes button{padding:20px 18px;display:flex;justify-content:space-between;align-items:center;font-size:clamp(21px,2.4vw,45px);font-weight:660;letter-spacing:-.04em;border-top:1px solid}
+    .classes button:last-child{border-bottom:1px solid}
+    .classes small{font:500 14px var(--mono)}
+    .classes button[aria-pressed=true],.classes button:hover{background:var(--lime)}
+    .receipt{display:flex;flex-direction:column;justify-content:space-between;align-items:start;gap:34px;background:var(--dark);color:var(--cream);padding:clamp(36px,4.25vw,90px);border-radius:32px 32px 100px}
+    .receipt h3{font:650 clamp(52px,6vw,138px)/.97 var(--gro);letter-spacing:-.06em;color:var(--lime)}
+    .receipt p{line-height:1.8;font-size:18px;max-width:32ch}
+    .receipt .btn{background:var(--lime);color:var(--dark)}
+    .receipt strong{font-size:clamp(25px,2.6vw,48px);font-weight:620;letter-spacing:-.04em}
+    .receipt .fee{border-top:1px solid #ffffff68;padding-top:26px;display:grid;gap:6px;width:100%}
+    .classes .note{font-size:15px;margin-top:22px}
+    .studio{background:var(--dark);color:var(--cream);grid-template-columns:53% 41%;gap:6%;align-items:center}
+    .studio figure{height:clamp(420px,69vh,840px);border-radius:240px 240px 8px 8px}
+    .studio img{object-position:44% 50%}
+    .studio .meta,.studio h2 span:nth-child(n+3){color:var(--lime)}
+    .studio h2,.trial h2{font-size:clamp(40px,4.1vw,84px)}
+    .studio p:not(.meta),.trial p:not(.meta){max-width:42ch;line-height:1.8;font-size:18px}
+    .studio p+p{margin-top:20px}
+    .trial{background:var(--lime);grid-template-columns:49% 44%;justify-content:space-between;align-items:center}
+    .trial figure{aspect-ratio:1;height:auto;border-radius:50%}
+    .trial img{object-position:70% 50%}
+    .trial dl{margin:36px 0 26px}
+    .trial dl div{display:grid;grid-template-columns:24% 76%;border-top:1px solid;padding:16px 0;font-size:17px}
+    dt{font-weight:700}
+    .trial .note{font-size:15px!important}
+    footer{gap:24px;padding:40px var(--edge) 82px;flex-wrap:wrap;font-size:14px}
+    footer strong{font:700 34px var(--gro);letter-spacing:-.06em}
+    footer a{margin-left:auto}
+    @media(max-width:1100px){.wordmark{font-size:16vw}.poster h1{font-size:3.5vw}.poster p{font-size:1.48vw}.studio h2,.trial h2{font-size:4.25vw}.panel{padding-inline:5vw}.caption span{display:none}}
+    @media(max-width:800px){
+      :root{--edge:5.5vw}header{height:66px}.logo{font-size:17px;gap:6px}.logo svg{width:30px}nav{display:none}.btn{padding:10px 14px;gap:16px;font-size:14px;min-height:44px}
+      .cover{padding-top:66px;min-height:max(690px,100svh)}
+      .poster{display:grid;justify-content:stretch;padding:24px 0 22px;gap:22px}
+      .wordmark{font-size:24.7vw;line-height:.79}
+      .poster div{display:flex;align-items:end;justify-content:space-between;gap:12px}
+      .poster h1{font-size:6.6vw;line-height:1.19}.poster p{font-size:clamp(14px,3.5vw,20px);max-width:9.4em;line-height:1.5;text-align:right;text-wrap:balance}
+      .photo{align-items:end;justify-content:center;padding:20px var(--edge) 30px}
+      .photo>img{object-position:48% 50%}
+      .photo::before{background:linear-gradient(transparent 45%,#0b160f40 72%,#0f2019d1 100%)}
+      .caption{display:none}
+      .timer{margin:0;display:flex;align-items:center;justify-content:space-between;width:100%;gap:10px}
+      .timer button{font-size:15px;padding-inline:20px}
+      .face{width:clamp(132px,38vw,196px)}.face b{font-size:35px}.face span{margin-top:3px;font-size:13px}.disc{transform:scale(.79)}
+      .panel{min-height:0;padding:76px var(--edge)}
+      .classes,.studio,.trial{grid-template-columns:1fr;gap:34px}
+      h2,.studio h2,.trial h2{font-size:clamp(36px,9.8vw,56px);margin:20px 0 28px}
+      .classes button{padding:16px 12px;font-size:21px}.classes small{font-size:12px}
+      .receipt{padding:32px 26px;gap:24px;border-radius:20px 20px 58px}.receipt p,.studio p:not(.meta),.trial p:not(.meta){font-size:16px}
+      .studio figure{height:83vw;order:2}
+      .trial dl div{font-size:16px;grid-template-columns:27% 73%}.trial figure{height:auto}
+      footer{display:grid;grid-template-columns:1fr auto;gap:16px}footer p{grid-column:1/-1;grid-row:2}
+    }
+    @media(max-width:370px){.logo{font-size:16px}.poster p{font-size:12px}.btn{gap:8px}.timer button{padding-inline:14px;font-size:14px}}
+    @media(prefers-reduced-motion:reduce){
+      :root{scroll-behavior:auto}
+      *,*::before,*::after{animation:none!important;transition:none!important}
+    }
+  </style>
+  <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "WebPage",
-      "@id": "https://noahhomepage.co.kr/templates/pilates#webpage",
+      "name": "루티드 필라테스 — 내 호흡에 맞춰, 한 동작씩",
       "url": "https://noahhomepage.co.kr/templates/pilates",
-      "name": "루티드 필라테스 — 뿌리부터 단단해지는 코어",
-      "description": "NOAH 노아홈페이지의 필라테스 홈페이지 디자인 시안입니다. 업체명·연락처·수치는 가상의 예시입니다.",
+      "description": "한남동 루티드 필라테스. 호흡 타이머를 체험하고 개인, 듀엣, 그룹 수업료와 첫 방문 안내를 확인해 보세요.",
       "inLanguage": "ko-KR",
-      "isPartOf": {
-        "@id": "https://noahhomepage.co.kr/#website"
-      },
-      "publisher": {
-        "@id": "https://noahhomepage.co.kr/#org"
-      }
+      "image": "https://noahhomepage.co.kr/assets/images/previews/pilates-desktop.webp?v=8d772632"
     }
     </script>
   </head>
-  <body>
-    <a href="/" class="fab-back" aria-label="쇼룸으로 돌아가기"><span class="arrow">←</span> 쇼룸</a>
-
-    <header class="hd" id="hd">
-      <div class="wrap hd-in">
-        <a href="#top" class="logo" aria-label="루티드 필라테스 처음으로">
-          <span class="logo-mark" aria-hidden="true"><span class="grain"></span></span>
-          <span class="logo-word">ROOTED</span>
-          <span class="logo-ko">루티드</span>
-        </a>
-        <nav class="gnb" aria-label="주요 메뉴">
-          <a href="#way">우리의 방식</a>
-          <a href="#programs">프로그램·수강료</a>
-          <a href="#trainers">강사진</a>
-          <a href="#space">시설</a>
-          <a href="#changes">변화 기록</a>
-        </nav>
-        <div class="hd-act">
-          <a href="#trial" class="btn btn-primary btn-sm hd-cta">무료 체험</a>
-          <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mnav" aria-label="메뉴 열기">
-            <svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
-            <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
-          </button>
-        </div>
-      </div>
-      <nav class="mnav" id="mnav" aria-label="모바일 메뉴" hidden>
-        <a href="#way">우리의 방식</a>
-        <a href="#programs">프로그램 · 수강료</a>
-        <a href="#trainers">강사진</a>
-        <a href="#space">시설</a>
-        <a href="#changes">변화 기록</a>
-        <a href="#trial" class="btn btn-primary">무료 체험 신청</a>
-      </nav>
-    </header>
-
-    <main id="top">
-      <!-- ====================== HERO ====================== -->
-      <section class="hero" data-ambient aria-labelledby="hero-title">
-        <div class="hero-bg" aria-hidden="true">
-          <span class="blob bl-sage"></span>
-          <span class="blob bl-apricot"></span>
-          <span class="blob bl-sand"></span>
-          <span class="blob bl-deep"></span>
-          <span class="grain"></span>
-        </div>
-
-        <div class="wrap">
-          <p class="eyebrow-pill">PILATES STUDIO <b aria-hidden="true">·</b> <b>한남</b></p>
-          <h1 id="hero-title" class="h-hero">뿌리부터 단단해지는<br /><span class="accent">나의 코어.</span></h1>
-          <p class="lead">
-            덤벨이 아닌 호흡으로 시작합니다.<br />
-            일주일에 두 번, 8주면 <span class="nw">흔들리지 않는 중심이 잡힙니다.</span>
-          </p>
-          <div class="cta-row">
-            <a href="#trial" class="btn btn-primary">무료 체험 신청 <span class="arr" aria-hidden="true">→</span></a>
-            <a href="#programs" class="btn btn-ghost">프로그램 보기</a>
-          </div>
-
-          <div class="stage">
-            <div class="breath" aria-hidden="true">
-              <span class="orb"><span class="grain"></span></span>
-              <span class="orb-text">
-                <span class="orb-label">들이쉬고</span>
-                <span class="orb-label out">내쉬고</span>
-                <span class="orb-static">호흡 먼저</span>
-              </span>
-            </div>
-            <div class="stage-photo">
-              <img
-                src="../assets/images/pilates/01-correction.webp"
-                width="1376"
-                height="768"
-                alt="강사가 리포머 위에서 플랭크 자세를 하는 회원의 골반 위치를 손으로 잡아 주는 모습"
-                fetchpriority="high"
-              />
-            </div>
-            <div class="stats">
-              <dl class="stats-dl">
-                <div><dt>개원</dt><dd><span data-count="2020" data-format="year">2020</span></dd></div>
-                <div><dt>국제 자격 강사</dt><dd><span data-count="7">7</span><small>명</small></dd></div>
-                <div><dt>평균 출석률</dt><dd><span data-count="88">88</span><small>%</small></dd></div>
-              </dl>
-              <p class="stats-cap"><span class="chip warm">예시 수치</span> 실제 데이터로 교체</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ====================== WAY ====================== -->
-      <section id="way" class="sec" aria-labelledby="way-title">
-        <div class="wrap">
-          <div class="sec-head split">
-            <div class="reveal">
-              <p class="eyebrow">루티드의 방식</p>
-              <h2 id="way-title" class="h2">운동이 아닌,<br />자세를 가르칩니다.</h2>
-            </div>
-            <p class="sec-lead reveal" style="--d: 80ms">
-              무게보다 호흡을, 횟수보다 자세를 먼저 봅니다.
-              루티드의 수업은 이 네 가지 순서로 흘러갑니다.
-            </p>
-          </div>
-
-          <ol class="way-grid">
-            <li class="way reveal">
-              <span class="pebble" aria-hidden="true"><span class="grain"></span><b>01</b></span>
-              <h3>자세 분석으로 시작</h3>
-              <p>첫 수업은 50분 자세 분석. 자세·근력·통증을 기록하고, 내 몸이 어디서 무너져 있는지 사진과 함께 알려드립니다.</p>
-            </li>
-            <li class="way reveal" style="--d: 70ms">
-              <span class="pebble" aria-hidden="true"><span class="grain"></span><b>02</b></span>
-              <h3>호흡 먼저, 동작은 나중</h3>
-              <p>동작이 아무리 정확해도 호흡이 막히면 코어는 깨어나지 않습니다. 들이쉬고 내쉬는 것부터.</p>
-            </li>
-            <li class="way reveal" style="--d: 140ms">
-              <span class="pebble" aria-hidden="true"><span class="grain"></span><b>03</b></span>
-              <h3>8주 단위로 점검</h3>
-              <p>8주마다 자세를 다시 기록해 처음과 비교해 드립니다. 변화를 확인하는 가장 정직한 방법입니다.</p>
-            </li>
-            <li class="way reveal" style="--d: 210ms">
-              <span class="pebble" aria-hidden="true"><span class="grain"></span><b>04</b></span>
-              <h3>흔들림 없는 동행</h3>
-              <p>그날 컨디션에 맞춰 강도를 조절하고, 쉬는 날에도 메시지로 챙겨드립니다.</p>
-            </li>
-          </ol>
-        </div>
-      </section>
-
-      <!-- ====================== PROGRAMS ====================== -->
-      <section id="programs" class="sec" style="padding-top: 0" aria-labelledby="programs-title">
-        <div class="wrap">
-          <div class="sec-head split">
-            <div class="reveal">
-              <p class="eyebrow">프로그램 · 수강료</p>
-              <h2 id="programs-title" class="h2">나의 자리를<br />찾아드립니다.</h2>
-            </div>
-            <p class="sec-lead reveal" style="--d: 80ms">
-              첫 자세 분석 결과를 보고 맞는 수업을 함께 정합니다.
-              그룹도 비슷한 단계의 회원끼리 묶어 진행합니다.
-            </p>
-          </div>
-
-          <div class="prog-grid">
-            <article class="prog feature reveal">
-              <div class="prog-bg" aria-hidden="true"><span class="grain"></span></div>
-              <div class="prog-top"><span class="prog-cap">강사 1명 · 회원 1명</span><span class="chip">PROGRAM 01</span></div>
-              <h3>1:1 프라이빗</h3>
-              <p class="desc">내 몸의 문제에만 집중하는 시간. 자세 분석에서 찾은 약한 고리부터 차근차근 다룹니다.</p>
-              <div class="tags"><span class="chip">자세 교정</span><span class="chip">통증 완화</span><span class="chip">출산 전후 회복</span></div>
-              <div class="price">
-                <div class="price-row"><span>8회</span><strong>₩880,000</strong></div>
-                <div class="price-row"><span>12회</span><strong>₩1,200,000</strong></div>
-                <a href="#trial" class="btn btn-primary">1:1 체험 예약 <span class="arr" aria-hidden="true">→</span></a>
-              </div>
-            </article>
-            <article class="prog reveal" style="--d: 70ms">
-              <div class="prog-top"><span class="prog-cap">2인 정원</span><span class="chip">PROGRAM 02</span></div>
-              <h3>듀엣</h3>
-              <p class="desc">친구·가족과 함께. 1:1의 디테일을 더 가벼운 비용으로.</p>
-              <div class="tags"><span class="chip">함께 운동</span><span class="chip">맞춤 진도</span></div>
-              <div class="price">
-                <div class="price-row"><span>8회</span><strong>₩550,000<small>1인 기준</small></strong></div>
-              </div>
-            </article>
-            <article class="prog reveal" style="--d: 140ms">
-              <div class="prog-top"><span class="prog-cap">4인 정원</span><span class="chip">PROGRAM 03</span></div>
-              <h3>그룹</h3>
-              <p class="desc">자세 분석 후 비슷한 단계의 4인 그룹으로 매칭합니다. 매트·소도구 위주로 진행합니다.</p>
-              <div class="tags"><span class="chip">단계별 매칭</span><span class="chip">매트·소도구</span></div>
-              <div class="price">
-                <div class="price-row"><span>월 8회</span><strong>₩330,000</strong></div>
-              </div>
-            </article>
-          </div>
-
-          <div class="match">
-            <div class="reveal">
-              <p class="eyebrow">목적별 추천</p>
-              <h3 style="margin-top: 14px">어떤 강사가<br />잘 맞을까요</h3>
-              <p class="sub">재활·산전산후처럼 세심한 관리가 필요하다면 1:1로 시작하길 권합니다.</p>
-            </div>
-            <ul class="match-list">
-              <li class="match-item reveal">
-                <p class="q">처음이라 어렵다면</p>
-                <p>기초 해부학 설명이 꼼꼼한 정수민 강사를 추천합니다.</p>
-              </li>
-              <li class="match-item reveal" style="--d: 60ms">
-                <p class="q">산전·산후 케어</p>
-                <p>재활 자격을 갖춘 김유나 강사가 도와드립니다.</p>
-              </li>
-              <li class="match-item reveal" style="--d: 120ms">
-                <p class="q">운동 강도를 높이고 싶다면</p>
-                <p>전직 무용수 출신 한도윤 강사의 클래스를 권합니다.</p>
-              </li>
-              <li class="match-item reveal" style="--d: 180ms">
-                <p class="q">통증 재활이 필요하다면</p>
-                <p>물리치료사 출신 이재훈 강사와 1:1로 시작하세요.</p>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <!-- ====================== TRAINERS ====================== -->
-      <section id="trainers" class="sec" style="padding-top: 0" aria-labelledby="trainers-title">
-        <div class="wrap">
-          <div class="sec-head split">
-            <div class="reveal">
-              <p class="eyebrow">강사진</p>
-              <h2 id="trainers-title" class="h2">한 자세를 가장<br />오래 들여다본 사람들.</h2>
-            </div>
-            <p class="sec-lead reveal" style="--d: 80ms">국제 지도자 자격을 갖춘 강사진 가운데 대표·시니어 강사를 소개합니다.</p>
-          </div>
-
-          <div class="coach-grid">
-            <article class="coach reveal">
-              <div class="coach-photo">
-                <img src="../assets/images/pilates/01-correction.webp" width="1376" height="768" alt="리포머 옆에 무릎을 꿇고 회원의 자세를 바로잡아 주는 강수아 대표강사" loading="lazy" style="--ox: 14%" />
-              </div>
-              <div class="coach-body">
-                <p class="role">대표강사</p>
-                <h3>강수아</h3>
-                <p class="cred">국제 공인 지도자 자격 · 종합 과정 수료 · 임상 7년</p>
-                <div class="tags"><span class="chip">출산 전후</span><span class="chip">요추 통증 전담</span></div>
-              </div>
-            </article>
-            <article class="coach reveal" style="--d: 70ms">
-              <div class="coach-photo">
-                <img src="../assets/images/pilates/04-greeting.webp" width="1376" height="768" alt="스튜디오 입구에서 클립보드를 들고 회원에게 손을 흔들며 인사하는 임지원 강사" loading="lazy" style="--ox: 74%" />
-              </div>
-              <div class="coach-body">
-                <p class="role">시니어 강사</p>
-                <h3>임지원</h3>
-                <p class="cred">종합 과정 수료 · 임상 5년</p>
-                <div class="tags"><span class="chip">거북목</span><span class="chip">라운드숄더 교정</span></div>
-              </div>
-            </article>
-            <article class="coach reveal" style="--d: 140ms">
-              <div class="coach-photo">
-                <img src="../assets/images/pilates/02-focus.webp" width="1376" height="768" alt="리포머 스트랩을 당기며 동작에 집중하는 박해린 강사" loading="lazy" style="--ox: 52%" />
-              </div>
-              <div class="coach-body">
-                <p class="role">시니어 강사</p>
-                <h3>박해린</h3>
-                <p class="cred">국제 지도자 과정 수료 · 무용 전공</p>
-                <div class="tags"><span class="chip">코어</span><span class="chip">골반 정렬</span></div>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- ====================== SPACE ====================== -->
-      <section id="space" class="sec" style="padding-top: 0" aria-labelledby="space-title">
-        <div class="wrap space-grid">
-          <div class="reveal">
-            <p class="eyebrow">시설</p>
-            <h2 id="space-title" class="h2">빈손으로 와도<br />괜찮습니다.</h2>
-            <p class="sec-lead" style="margin-top: 20px">개인 락커 · 샤워실 · 매트 무료 대여. 운동에 필요한 건 스튜디오에 준비해 두었습니다.</p>
-            <p class="space-loc"><span class="chip">위치</span> 한남동 OO길 12, 2층</p>
-          </div>
-          <div class="board reveal" style="--d: 80ms">
-            <div class="board-bg" aria-hidden="true"><span class="blob bl-1"></span><span class="blob bl-2"></span><span class="grain"></span></div>
-            <ul class="amen">
-              <li>
-                <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M12 3v18M9 11v2M15 11v2"/></svg></span>
-                <span>개인 락커<small>소지품을 두고 가볍게</small></span>
-              </li>
-              <li>
-                <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V8a4 4 0 0 1 8 0"/><path d="M10 8h6M11 12v1M14 12v1M17 12v1M11 16v1M14 16v1M17 16v1"/></svg></span>
-                <span>샤워실<small>출근 전·퇴근 후 수업도 편하게</small></span>
-              </li>
-              <li>
-                <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="9" width="18" height="6" rx="3"/><path d="M7 9v6M17 9v6"/></svg></span>
-                <span>매트 무료 대여<small>개인 매트 없이 오셔도 됩니다</small></span>
-              </li>
-              <li>
-                <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/><path d="M8.5 12h2l1-2 2 4 1-2h1"/></svg></span>
-                <span>AED(자동제세동기) 비치<small>강사진 CPR 자격 보유</small></span>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <!-- ====================== MEMBER CHANGES ====================== -->
-      <section id="changes" class="sec changes" aria-labelledby="changes-title">
-        <div class="wrap">
-          <div class="sec-head split">
-            <div class="reveal">
-              <p class="eyebrow">회원 변화 기록</p>
-              <h2 id="changes-title" class="h2">12주, 자세가<br />바뀌는 시간</h2>
-            </div>
-            <p class="sec-lead reveal" style="--d: 80ms">
-              회원 동의를 받은 기록만 공유합니다.<br />
-              <span class="chip warm" style="margin-top: 10px">예시 기록 · 실제 데이터로 교체</span>
-            </p>
-          </div>
-
-          <div class="chg-grid">
-            <article class="chg reveal">
-              <p class="k">주 2회 · 12주</p>
-              <h3>거북목</h3>
-              <p class="metric"><span class="from">18°</span><span class="arrow" aria-hidden="true">→</span><span class="sr-only">에서</span><span class="to">7°</span></p>
-              <p class="what">목 전방 각도</p>
-              <p class="who"><span class="chip">예시 기록</span>30대 회원</p>
-            </article>
-            <article class="chg reveal" style="--d: 60ms">
-              <p class="k">주 3회 · 8주</p>
-              <h3>골반 비대칭</h3>
-              <p class="metric"><span class="from">2cm</span><span class="arrow" aria-hidden="true">→</span><span class="sr-only">에서</span><span class="to">4mm</span></p>
-              <p class="what">좌우 골반 높이 차</p>
-              <p class="who"><span class="chip">예시 기록</span>20대 회원</p>
-            </article>
-            <article class="chg reveal" style="--d: 120ms">
-              <p class="k">주 2회 · 16주</p>
-              <h3>산후 코어</h3>
-              <p class="metric"><span class="from">2.5cm</span><span class="arrow" aria-hidden="true">→</span><span class="sr-only">에서</span><span class="to">정상 범위</span></p>
-              <p class="what">복직근 이개</p>
-              <p class="who"><span class="chip">예시 기록</span>30대 회원</p>
-            </article>
-            <article class="chg reveal" style="--d: 180ms">
-              <p class="k">주 2회 · 10주</p>
-              <h3>허리 통증</h3>
-              <p class="metric"><span class="from">7</span><span class="arrow" aria-hidden="true">→</span><span class="sr-only">에서</span><span class="to">2</span></p>
-              <p class="what">통증 척도(VAS)</p>
-              <p class="who"><span class="chip">예시 기록</span>40대 회원</p>
-            </article>
-          </div>
-          <p class="chg-note reveal">운동 효과는 개인의 몸 상태와 참여 빈도에 따라 다릅니다.</p>
-        </div>
-      </section>
-
-      <!-- ====================== BREATH BAND ====================== -->
-      <section class="sec" aria-labelledby="band-title">
-        <div class="wrap">
-          <div class="band reveal">
-            <div class="band-bg" aria-hidden="true">
-              <span class="blob bl-1"></span>
-              <span class="blob bl-2"></span>
-              <span class="grain"></span>
-            </div>
-            <div class="band-in">
-              <div>
-                <p class="eyebrow">내 몸과 다시 친해지고 싶다면</p>
-                <h2 id="band-title">거울 앞에 서기<br />망설여지는 마음,<br />알고 있어요.</h2>
-                <div class="cta-row">
-                  <a href="#trial" class="btn btn-primary">1:1 체험 예약 <span class="arr" aria-hidden="true">→</span></a>
-                </div>
-              </div>
-              <div class="weigh">
-                <div>
-                  <p class="k">미루시면</p>
-                  <p>한 번 무너진 자세를 두면, 통증은 매년 한 곳씩 늘어납니다.</p>
-                </div>
-                <div class="go">
-                  <p class="k">시작하시면</p>
-                  <p>8주 뒤, 계단을 오르며 가벼워진 어깨를 먼저 느끼게 됩니다.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ====================== TRIAL ====================== -->
-      <section id="trial" class="sec" style="padding-top: 0" aria-labelledby="trial-title">
-        <div class="wrap trial-grid">
-          <div class="trial-copy reveal">
-            <p class="eyebrow">무료 체험</p>
-            <h2 id="trial-title" class="h2">50분의 자세 분석,<br />무료로 받아보세요.</h2>
-            <p class="body">
-              첫 방문 시 자세 분석 + 호흡 가이드 + 1회 체험까지 포함됩니다.
-              체험 후 등록 여부는 천천히 결정하셔도 됩니다.
-            </p>
-            <dl class="hours">
-              <div><dt>평일</dt><dd>06:30 — 22:00</dd></div>
-              <div><dt>주말</dt><dd>09:00 — 18:00</dd></div>
-              <div><dt>위치</dt><dd>한남동 OO길 12, 2층</dd></div>
-            </dl>
-            <ul class="policy">
-              <li><strong>임산부</strong> 임신 16주 이후, 산부인과 운동 가능 소견 후 1:1 프로그램만 진행</li>
-              <li><strong>결석·이월</strong> 월 2회 이월 가능, 당일 취소는 차감</li>
-              <li><strong>환불 규정</strong> (체육시설법 시행규칙) 시작 전 100% · 1/3 경과 전 2/3 · 1/2 경과 전 1/2 환불</li>
-              <li><strong>안전</strong> AED(자동제세동기) 비치 · 강사진 CPR 자격 보유</li>
-              <li><strong>편의</strong> 개인 락커 · 샤워실 · 매트 무료 대여</li>
-            </ul>
-          </div>
-
-          <!-- 체험 신청 폼 (시안 데모) -->
-          <form id="trialForm" class="form reveal" style="--d: 80ms" novalidate>
-            <p class="eyebrow">체험 신청서</p>
-            <h3>편한 시간을 알려주세요.</h3>
-            <p class="sub">확인 후 담당 강사가 전화로 체험 일정을 잡아 드립니다.</p>
-            <div class="fields">
-              <div class="row2">
-                <div>
-                  <label class="lbl" for="tr-name">성함</label>
-                  <input class="field" id="tr-name" name="name" autocomplete="name" required placeholder="홍길동" />
-                </div>
-                <div>
-                  <label class="lbl" for="tr-tel">연락처</label>
-                  <input class="field" id="tr-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" required placeholder="010-0000-0000" />
-                </div>
-              </div>
-              <div>
-                <label class="lbl" for="tr-prog">관심 프로그램</label>
-                <select class="field" id="tr-prog" name="program" required>
-                  <option value="">선택해 주세요</option>
-                  <option>1:1 프라이빗</option>
-                  <option>듀엣</option>
-                  <option>그룹</option>
-                </select>
-              </div>
-              <fieldset>
-                <legend class="lbl">희망 시간대</legend>
-                <div class="seg">
-                  <label><input type="radio" name="slot" value="평일 오전" checked /><span>평일 오전</span></label>
-                  <label><input type="radio" name="slot" value="평일 저녁" /><span>평일 저녁</span></label>
-                  <label><input type="radio" name="slot" value="주말" /><span>주말</span></label>
-                </div>
-              </fieldset>
-              <div>
-                <label class="lbl" for="tr-body">현재 가장 불편한 부위 (선택)</label>
-                <input class="field" id="tr-body" name="body" placeholder="예: 허리, 어깨, 골반" />
-              </div>
-              <label class="agree">
-                <input type="checkbox" name="agree" required />
-                <span><strong>(필수)</strong> 개인정보 수집·이용에 동의합니다. 수집 항목·목적·보유 기간 등 자세한 사항은 <a href="#">개인정보처리방침</a>에서 확인하실 수 있습니다.</span>
-              </label>
-              <button type="submit" class="btn btn-primary">체험 신청하기 <span class="arr" aria-hidden="true">→</span></button>
-              <p class="toast" id="trialToast" role="status" aria-live="polite"></p>
-              <p class="fine">남겨 주신 정보는 체험 일정 안내에만 사용합니다.</p>
-            </div>
-          </form>
-        </div>
-      </section>
-    </main>
-
-    <footer class="ft">
-      <div class="wrap">
-        <div class="ft-top">
-          <a href="#top" class="logo" aria-label="루티드 필라테스 처음으로">
-            <span class="logo-mark" aria-hidden="true"><span class="grain"></span></span>
-            <span class="logo-word">ROOTED</span>
-            <span class="logo-ko">루티드</span>
-          </a>
-          <a href="/" class="ft-back">← 쇼룸으로 돌아가기</a>
-        </div>
-        <p class="ft-info">© 2026 ROOTED Pilates · 사업자등록번호 000-00-00000</p>
-        <p class="ft-demo">본 페이지는 NOAH 레퍼런스 디자인 시안입니다. 업체명·연락처·수치는 가상의 예시입니다.</p>
-      </div>
-    </footer>
-
-    <script>
-      const io = new IntersectionObserver(
-        (es) => es.forEach((e) => e.isIntersecting && (e.target.classList.add('in'), io.unobserve(e.target))),
-        { rootMargin: '0px 0px -10% 0px', threshold: 0.05 }
-      );
-      document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
-
-      (() => {
-        /* 숨 쉬는 블롭 — 화면 안에 있을 때만 */
-        const live = new IntersectionObserver(
-          (entries) => entries.forEach((e) => e.target.classList.toggle('is-live', e.isIntersecting)),
-          { rootMargin: '60px 0px' }
-        );
-        document.querySelectorAll('[data-ambient]').forEach((el) => live.observe(el));
-
-        /* 헤더 스크롤 상태 */
-        const hd = document.getElementById('hd');
-        let ticking = false;
-        const sync = () => { hd.classList.toggle('is-scrolled', window.scrollY > 8); ticking = false; };
-        window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(sync); } }, { passive: true });
-        sync();
-
-        /* 모바일 메뉴 */
-        const btn = document.getElementById('menuBtn');
-        const panel = document.getElementById('mnav');
-        const setOpen = (open) => {
-          btn.setAttribute('aria-expanded', String(open));
-          btn.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
-          panel.hidden = !open;
-        };
-        btn.addEventListener('click', () => setOpen(btn.getAttribute('aria-expanded') !== 'true'));
-        panel.addEventListener('click', (e) => { if (e.target.closest('a')) setOpen(false); });
-        document.addEventListener('keydown', (e) => {
-          if (e.key === 'Escape' && !panel.hidden) { setOpen(false); btn.focus(); }
-        });
-
-        /* 체험 신청 — 시안 데모 */
-        const form = document.getElementById('trialForm');
-        const toast = document.getElementById('trialToast');
-        let timer;
-        form.addEventListener('submit', (e) => {
-          e.preventDefault();
-          if (!form.checkValidity()) { form.reportValidity(); return; }
-          toast.textContent = '시안 데모 — 실제로 전송되지 않습니다.';
-          toast.classList.add('show');
-          clearTimeout(timer);
-          timer = setTimeout(() => toast.classList.remove('show'), 5000);
-        });
-      })();
-    </script>
-    <script src="../assets/js/showroom.js?v=c8ceb05b" defer></script>
-
-    <!-- 가로 하단 배너 -->
-    <div class="banner-bottom" data-banner-id="pilates" role="region" aria-label="알림 배너">
-      <span class="pulse" aria-hidden="true"></span>
-      <span class="label"><span class="strong">1회 무료 체험 신청 중</span></span>
-      <a class="cta" href="#trial">체험 신청</a>
-      <button class="close" aria-label="배너 닫기">×</button>
+<body id="top">
+<a class="skip" href="#main">본문 바로가기</a>
+<header>
+  <a class="logo" href="#top"><svg viewBox="0 0 52 52" stroke="currentColor" fill="none" stroke-width="3" aria-hidden="true"><path d="M2 31Q2 9 13 9T24 31Q24 43 13 43T2 31ZM16 31Q16 9 27 9T38 31Q38 43 27 43T16 31ZM30 31Q30 9 40 9T50 31Q50 43 40 43T30 31Z"/></svg>루티드 필라테스</a>
+  <nav aria-label="스튜디오 안내"><a href="#programs">수업과 수강료</a><a href="#way">수업 방식</a><a href="#trial">스튜디오 안내</a></nav>
+  <a href="#trial" class="btn">첫 체험 안내 <svg viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M3 17 17 3M3 3h14v14"/></svg></a>
+</header>
+<main id="main">
+  <section class="cover" id="pilates">
+    <div class="poster">
+      <strong class="wordmark" data-enter>ROOTED</strong>
+      <div><h1>내 호흡에 맞춰,<br>한 동작씩.</h1><p>한남동 기구 필라테스 스튜디오</p></div>
     </div>
-
-    <!-- 우측 세로 배너 -->
-    <div class="banner-side" role="region" aria-label="채널·연락 바로가기">
-      <a class="kakao" href="https://pf.kakao.com/" target="_blank" rel="noopener" aria-label="카카오톡 상담"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 4C6.477 4 2 7.582 2 12c0 2.85 1.86 5.34 4.65 6.78l-.95 3.46c-.08.3.24.55.5.39L10.55 20.4c.48.06.96.1 1.45.1 5.523 0 10-3.582 10-8s-4.477-8-10-8z"/></svg><span class="tip">카카오톡 상담</span></a>
-      <a class="insta" href="https://instagram.com/" target="_blank" rel="noopener" aria-label="@rooted.pilates"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span class="tip">@rooted.pilates</span></a>
-      <a class="phone" href="tel:0200000000" target="_blank" rel="noopener" aria-label="예약 문의 전화"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span class="tip">예약 문의 전화</span></a>
+    <div class="photo">
+      <img src="/assets/images/pilates/02-focus.webp" alt="리포머의 스트랩을 잡고 양팔을 길게 뻗은 회원" fetchpriority="high">
+      <div class="timer">
+        <div class="face" role="timer" aria-label="남은 호흡 시간">
+          <div class="disc"></div><b>30</b><span>초 타이머</span>
+        </div>
+        <button type="button" aria-pressed="false">호흡 시작</button>
+      </div>
+      <div class="caption"><a href="#programs">수업 비교하기 &nbsp; ↓</a><span>ROOTED PILATES &nbsp; / &nbsp; HANNAM</span></div>
     </div>
-
-  </body>
+  </section>
+  <section class="panel classes" id="programs">
+    <div><p class="meta">01 &nbsp; / &nbsp; CLASSES</p><h2>누구와 함께<br>운동할까요?</h2>
+      <div role="group" aria-label="수업 선택">
+        <button aria-pressed="true">혼자 집중하기<small>1 : 1</small></button>
+        <button aria-pressed="false">친구와 나란히<small>1 : 2</small></button>
+        <button aria-pressed="false">네 명이 함께<small>1 : 4</small></button>
+      </div>
+      <p class="note">수강료는 1인 기준의 예시 금액입니다.</p>
+    </div>
+    <div class="receipt">
+      <h3>Private</h3>
+      <p aria-live="polite">강사 한 명과 회원 한 명이 만납니다. 리포머를 처음 다루거나 한 가지 동작을 오래 연습하고 싶은 분께 어울립니다.</p>
+      <div class="fee" aria-live="polite"><strong>8회 880,000원</strong><span>12회 1,200,000원</span></div>
+      <a href="#trial" class="btn">첫 체험 살펴보기 &nbsp; ↓</a>
+    </div>
+  </section>
+  <section class="panel studio" id="way">
+    <figure><img src="/assets/images/pilates/01-correction.webp" alt="리포머 위에서 동작을 연습하는 회원과 옆에서 자세를 살피는 강사" loading="lazy"></figure>
+    <div id="trainers"><p class="meta">02 &nbsp; / &nbsp; IN THE STUDIO</p>
+      <h2 data-words><span>숨을</span> <span>고르고,</span><br><span>천천히</span> <span>뻗어봅니다.</span></h2>
+      <p>매트 위에서 오늘 몸이 어떤지 이야기합니다. 편안한 호흡을 찾으면 강사와 함께 리포머의 스프링을 맞춥니다.</p>
+      <p>발을 어디에 두는지, 팔을 뻗을 때 어깨가 따라 움직이는지 살펴보세요. 강사가 곁에서 동작을 짚어 드립니다.</p>
+      <p>수업을 마칠 때는 가장 편했던 동작을 한 번 더 해봅니다.</p>
+    </div>
+  </section>
+  <section class="panel trial" id="trial">
+    <div><p class="meta">03 &nbsp; / &nbsp; FIRST SESSION</p>
+      <h2>처음 만나는 50분</h2>
+      <p>첫 체험은 무료입니다. 편한 운동복을 준비해 오세요. 매트는 스튜디오에 있습니다.</p>
+      <dl>
+        <div><dt>체험 순서</dt><dd>자세 살피기 · 호흡 연습 · 기구 체험</dd></div>
+        <div><dt>운영 시간</dt><dd>평일 06:30 ~ 22:00<br>주말 09:00 ~ 18:00</dd></div>
+        <div><dt>시설</dt><dd>개인 사물함 · 샤워실</dd></div>
+        <div><dt>스튜디오</dt><dd>서울 용산구 한남동</dd></div>
+      </dl>
+      <p class="note">가상 스튜디오의 체험 예시입니다. 실제 수업 예약은 진행하지 않습니다.</p>
+    </div>
+    <figure id="space"><img src="/assets/images/pilates/04-greeting.webp" loading="lazy" alt="스튜디오 입구에서 방문객을 맞이하는 강사"></figure>
+  </section>
+</main>
+<footer><strong>ROOTED</strong><p>NOAH 홈페이지 시안입니다. 업체와 수업은 가상입니다.</p><a href="#top">맨 위로 ↑</a></footer>
+<script>
+  (() => {
+    const lines=document.querySelectorAll('[data-words]')
+    if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const observer=new IntersectionObserver(entries=>{
+        for (const entry of entries) if(entry.isIntersecting){
+          entry.target.querySelectorAll('span').forEach((word,i)=>word.style.setProperty('--i',i))
+          entry.target.classList.add('read')
+          observer.unobserve(entry.target)
+        }
+      },{threshold:.45})
+      lines.forEach(line=>observer.observe(line))
+    }
+    const start=document.querySelector('.timer button')
+    const time=document.querySelector('.face b')
+    const cue=document.querySelector('.face span')
+    const disc=document.querySelector('.disc')
+    const reduced=matchMedia('(prefers-reduced-motion: reduce)')
+    let frame,begin=0,elapsed=0
+    function pause(){
+      cancelAnimationFrame(frame)
+      start.setAttribute('aria-pressed','false')
+      start.textContent='이어 하기'
+    }
+    function tick(now){
+      elapsed=Math.min(30000,Math.max(0,now-begin))
+      const phase=(elapsed%10000)/10000
+      const seconds=String(Math.ceil((30000-elapsed)/1000))
+      const direction=phase<.5?'들이쉬기':'내쉬기'
+      if(time.textContent!==seconds) time.textContent=seconds
+      if(cue.textContent!==direction) cue.textContent=direction
+      if(!reduced.matches) disc.style.transform='scale('+(0.78+0.22*Math.sin(Math.PI*phase)**2)+')'
+      if(elapsed===30000){
+        pause()
+        start.textContent='다시 시작'
+        cue.textContent='마쳤어요'
+        disc.style.transform=''
+        elapsed=0
+      }else frame=requestAnimationFrame(tick)
+    }
+    start.addEventListener('click',()=>{
+      if(start.getAttribute('aria-pressed')==='true'){pause();return}
+      begin=performance.now()-elapsed
+      start.setAttribute('aria-pressed','true')
+      start.textContent='잠깐 멈춤'
+      frame=requestAnimationFrame(tick)
+    })
+    document.addEventListener('visibilitychange',()=>{
+      if(document.hidden && start.getAttribute('aria-pressed')==='true') pause()
+    })
+    const options=document.querySelectorAll('.classes button')
+    const rows=document.querySelectorAll('.receipt h3,.receipt p,.fee strong,.fee span')
+    const plan=[
+      [...rows].map(el=>el.textContent),
+      ['Duet','두 사람이 한 강사와 함께합니다. 친구나 가족과 시간을 맞추고 각자 익숙한 동작을 번갈아 연습합니다.','8회 550,000원','두 명이 함께 등록하는 수업입니다.'],
+      ['Group','비슷한 단계의 회원 네 명이 함께합니다. 매트와 소도구를 중심으로 강사의 시범에 맞춰 움직입니다.','월 8회 330,000원','한 그룹의 정원은 4명입니다.']
+    ]
+    options.forEach((button,index)=>button.addEventListener('click',()=>{
+      options.forEach(item=>item.setAttribute('aria-pressed',item===button))
+      rows.forEach((el,i)=>el.textContent=plan[index][i])
+    }))
+  })()
+</script>
+</body>
 </html>

@@ -49,28 +49,37 @@ def to_webp(slug, cap, dst, width, q):
 
 
 def main():
+    # 특정 시안만 바꾸는 경우 기존 나머지 WebP는 그대로 사용한다.
+    only = set(sys.argv[1:])
     designs = json.load(open(os.path.join(SRC, 'designs.json'), encoding='utf-8'))['designs']
+    unknown = only.difference(d['slug'] for d in designs)
+    if unknown:
+        sys.exit(f'등록되지 않은 디자인: {sorted(unknown)}')
     os.makedirs(OUT, exist_ok=True)
     total = 0
     items = []
     for d in designs:
-        for cap, width in PREVIEWS:
-            to_webp(d['slug'], cap, os.path.join(PREV, f"{d['slug']}-{cap}.webp"), width, 80)
+        render = not only or d['slug'] in only
+        if render:
+            for cap, width in PREVIEWS:
+                to_webp(d['slug'], cap, os.path.join(PREV, f"{d['slug']}-{cap}.webp"), width, 80)
         if d.get('previewOnly'):
             continue
         item = {k: d[k] for k in ('slug', 'nameKo', 'industryKo', 'tagKo', 'accent')}
         item['url'] = f"/templates/{d['slug']}"
         for cap, suf, width, q in VIEWS:
             dst = os.path.join(OUT, f"{d['slug']}-{suf}.webp")
-            im = to_webp(d['slug'], cap, dst, width, q)
+            if render:
+                to_webp(d['slug'], cap, dst, width, q)
             total += os.path.getsize(dst)
             h = hashlib.sha1(open(dst, 'rb').read()).hexdigest()[:8]
             item[suf] = f"/assets/showcase/{d['slug']}-{suf}.webp?v={h}"
             if suf in ('dt', 'mt'):
-                item[suf + 'Ratio'] = round(im.height / im.width, 4)   # 스크롤 길이 계산용
+                with Image.open(dst) as im:
+                    item[suf + 'Ratio'] = round(im.height / im.width, 4)
         items.append(item)
 
-    with open(os.path.join(OUT, 'showcase-data.js'), 'w', encoding='utf-8') as f:
+    with open(os.path.join(OUT, 'showcase-data.js'), 'w', encoding='utf-8', newline='\n') as f:
         f.write('/* tools/build_showcase.py 가 생성 — content/showcase/designs.json 을 고치세요 */\n')
         f.write('export const DESIGNS = ' + json.dumps(items, ensure_ascii=False, indent=2) + ';\n')
 
@@ -82,10 +91,10 @@ def main():
         t = open(intro, encoding='utf-8').read()
         t2 = re.sub(r"from '\./showcase-data\.js(?:\?v=[0-9a-f]+)?'", f"from './showcase-data.js?v={data_hash}'", t)
         if t2 != t:
-            open(intro, 'w', encoding='utf-8').write(t2)
+            open(intro, 'w', encoding='utf-8', newline='\n').write(t2)
 
     print(f'✓ {len(items)}종 × 4장 WebP  합계 {total / 1e6:.1f}MB (한 번에 다 받지 않음 — 보이는 것부터)')
-    print(f'✓ showcase-data.js · 레퍼런스 미리보기 {len(designs)}종 × 2장')
+    print(f'✓ showcase-data.js · 레퍼런스 미리보기 {len(only) or len(designs)}종 × 2장')
 
 
 if __name__ == '__main__':

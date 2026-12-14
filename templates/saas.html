@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko">
+<html lang="ko" data-type="software">
   <head>
 
     <!-- Google Analytics (GA4) -->
@@ -14,428 +14,333 @@
     <script src="/assets/js/tags.js?v=463f8e8a" defer></script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Stackline — 흩어진 업무 데이터를 한 줄로</title>
+    <title>Stackline — 팀의 일정을 한 줄로 잇는 협업 보드 · NOAH 디자인 시안</title>
     <link rel="canonical" href="https://noahhomepage.co.kr/templates/saas" />
-    <meta property="og:image" content="https://noahhomepage.co.kr/assets/images/previews/saas-desktop.webp?v=6844eae9" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://noahhomepage.co.kr/assets/images/previews/saas-desktop.webp?v=6844eae9" />
-    <meta name="description" content="Stackline은 슬랙·노션·시트에 흩어진 데이터를 한 줄의 업무 흐름으로 정리해주는 협업 자동화 도구입니다." />
+    <meta name="description" content="기획부터 공개까지 팀의 일정을 연결합니다. Stackline에서 업무 막대를 옮기고 후속 일정이 바뀌는 모습을 확인해 보세요." />
+    <meta name="page-type" content="software" />
+    <meta name="site-kind" content="software" />
+    <meta name="theme-color" content="#173df0" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Stackline — 흩어진 업무 데이터를 한 줄로" />
-    <meta property="og:description" content="협업 자동화 도구 Stackline의 기능과 가격을 안내합니다." />
+    <meta property="og:title" content="Stackline — 팀의 일정을 한 줄로 잇는 협업 보드 · NOAH 디자인 시안" />
+    <meta property="og:description" content="기획부터 공개까지 팀의 일정을 연결합니다. Stackline에서 업무 막대를 옮기고 후속 일정이 바뀌는 모습을 확인해 보세요." />
     <meta property="og:locale" content="ko_KR" />
+    <meta property="og:url" content="https://noahhomepage.co.kr/templates/saas" />
+    <meta property="og:image" content="https://noahhomepage.co.kr/assets/images/previews/saas-desktop.webp?v=620ba27e" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%237c5cff'/%3E%3C/svg%3E" />
+    <meta name="twitter:image" content="https://noahhomepage.co.kr/assets/images/previews/saas-desktop.webp?v=620ba27e" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23173df0'/%3E%3Cpath d='M7 21L21 7H25V11L11 25H7Z' fill='white'/%3E%3C/svg%3E" />
     <link rel="stylesheet" href="/assets/fonts/pretendard/pretendard.css?v=35af2173" />
-    <link rel="stylesheet" href="/assets/fonts/jetbrains-mono/jetbrains-mono.css?v=e8155caf" />
-    <link rel="stylesheet" href="/assets/css/tw.css?v=d92e7755" />
-    <link rel="stylesheet" href="../assets/css/common.css?v=540a13bb" />
+    <link rel="stylesheet" href="/assets/fonts/bricolage-grotesque/bricolage-grotesque.css?v=e46df364" />
+    <script defer src="/assets/js/reference-dock.js?v=ce9b9588"></script>
+
     <style>
-      :root {
-        --bg: #08070d;
-        --bg-soft: #0f0e18;
-        --primary: #7c5cff;
-        --primary-soft: #b8a9ff;
-        --ink: #f3f3f7;
-        --ink-soft: rgba(243,243,247,.6);
-        --line: rgba(255,255,255,.08);
+      * {box-sizing:border-box}
+      body {margin:0; font:500 16px/1.6 "Pretendard Variable",sans-serif; word-break:keep-all; letter-spacing:-.025em}
+      a {color:inherit;text-decoration:none}
+      img,svg {display:block;max-width:100%}
+      button,select,input {color:inherit;font:inherit;letter-spacing:inherit}
+      button {padding:0;background:none;border:0}
+      button,select,summary {cursor:pointer}
+      h1,h2,h3,p,figure {margin:0}
+      h1,h2,h3 {text-wrap:balance}
+      button,a,summary {transition:transform .35s cubic-bezier(.22,1,.36,1),background-color .25s,color .25s}
+      :focus-visible {outline:3px solid currentColor;outline-offset:4px}
+      .skip {position:fixed;top:8px;left:10px;padding:10px;background:white;color:black;z-index:100;transform:translateY(-150%)}
+      .skip:focus {transform:none}
+      summary {list-style:none}
+      summary::-webkit-details-marker {display:none}
+      @media (hover:hover){button:hover,.action:hover{transform:translateY(-2px)}}
+      button:active,.action:active {transform:scale(.98)}
+      @media (prefers-reduced-motion:no-preference){
+        html {scroll-behavior:smooth}
+        [data-enter] {animation:arrive .85s cubic-bezier(.22,1,.36,1) both}
+        @keyframes arrive {from{opacity:0;transform:translateY(18px)}}
       }
-      html { scroll-behavior: smooth; }
-      body { font-family: 'Pretendard Variable', Pretendard, system-ui, sans-serif; background: var(--bg); color: var(--ink); -webkit-font-smoothing: antialiased; font-feature-settings: 'tnum'; }
-      .number-tabular, code { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
-      h1, h2, h3 { font-weight: 800; letter-spacing: -0.035em; }
-      .container-x { max-width: 1200px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
-      @media (min-width: 768px) { .container-x { padding-left: 40px; padding-right: 40px; } }
-      .reveal { opacity: 0; transform: translateY(24px); transition: opacity .9s cubic-bezier(.2,.8,.2,1), transform .9s cubic-bezier(.2,.8,.2,1); }
-      .reveal.in { opacity: 1; transform: translateY(0); }
-      .grad-text { background: linear-gradient(135deg, #fff 0%, #c7b8ff 50%, #7c5cff 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
-      .ph { background: linear-gradient(135deg, #1a1530 0%, #08070d 100%); position: relative; overflow: hidden; border: 1px solid var(--line); border-radius: 16px; }
-      .ph::after { content:''; position:absolute; inset:0; background: radial-gradient(ellipse at 30% 20%, rgba(124,92,255,.25), transparent 55%); }
-      .ph-mark { position:absolute; inset:0; display:grid; place-items:center; color: rgba(255,255,255,.18); font-size: clamp(48px,7vw,100px); font-weight:700; letter-spacing:-.04em; z-index:1; font-family:'Pretendard Variable',sans-serif; }
-      .top { position: sticky; top: 0; z-index: 50; background: rgba(8,7,13,.7); backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
-      .eyebrow { font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--primary-soft); font-weight: 600; }
-      .btn-primary { display:inline-flex; align-items:center; gap:8px; padding:13px 24px; background:#fff; color:#08070d; border-radius:999px; font-weight:600; font-size:14px; transition:.2s; }
-      .btn-primary:hover { background: var(--primary-soft); }
-      .btn-ghost { display:inline-flex; align-items:center; gap:8px; padding:13px 22px; color:#fff; border:1px solid var(--line); border-radius:999px; font-weight:500; font-size:14px;}
-      .btn-ghost:hover { border-color: var(--primary); color: var(--primary-soft); }
-      .card { background: var(--bg-soft); border: 1px solid var(--line); border-radius: 18px; padding: 28px; transition:.3s; }
-      .card:hover { border-color: rgba(124,92,255,.4); transform: translateY(-3px); }
-      .pricing { background: var(--bg-soft); border: 1px solid var(--line); border-radius: 18px; padding: 36px; }
-      .pricing.feat { border-color: var(--primary); background: linear-gradient(180deg, rgba(124,92,255,.08), transparent); }
+
+      :root {--blue:#173df0;--ink:#10131b;--lime:#dfff57;--pink:#ffa8d2;--aqua:#63f3d8;--paper:#faf9f1}
+      body {color:var(--ink);background:var(--paper)}
+      .wrap {width:min(89%,1440px);margin:auto}
+      .brand,.en {font-family:"Bricolage Grotesque",sans-serif}
+      header {position:absolute;inset:0 0 auto;z-index:2;color:white}
+      header .wrap,.brand,nav,.action,.tool,.bar,.legend,summary,.counter,.links {display:flex;align-items:center}
+      header .wrap {height:96px;justify-content:space-between}
+      .brand {font-size:32px;font-weight:700;letter-spacing:-.065em;gap:10px;line-height:1.15}
+      .brand svg {width:36px}
+      nav {gap:36px;font-weight:600}
+      nav a:hover,.links a:hover {text-decoration:underline;text-underline-offset:6px}
+      .action {gap:24px;justify-content:center;min-height:50px;padding:0 22px;border-radius:9px;font-weight:700;background:var(--ink);width:fit-content;color:white}
+      .action svg {width:18px}
+      header .action {color:var(--ink);background:var(--lime)}
+      .hero {background:var(--blue);color:white;min-height:max(780px,100svh);display:grid;align-items:center;padding:120px 0 60px;overflow:hidden}
+      h1 {font-size:clamp(58px,7vw,124px);font-weight:700;letter-spacing:-.053em;line-height:1.15;text-align:center}
+      h1 svg {display:inline-block;width:1.32em;vertical-align:-.055em;margin-inline:.09em}
+      .hero p {font-size:clamp(17px,1.4vw,24px);text-align:center;margin:22px auto 0;color:#e2eaff}
+      .chart {margin-top:clamp(40px,6vh,80px)}
+      .tool {justify-content:space-between;gap:16px;margin-bottom:12px}
+      .tool .en {font-weight:600;letter-spacing:0;font-size:17px}
+      .tool .en:before {content:"";display:inline-block;vertical-align:2px;background:var(--lime);height:10px;width:10px;border-radius:50%;margin-right:10px}
+      .tool button,.legend button {min-height:44px;padding:0 8px;font-size:15px;font-weight:600}
+      .tool button {display:flex;align-items:center;gap:9px}
+      .tool button:hover,.legend button:hover {background:#ffffff24}
+      .rail {position:relative}
+      .rail:before {content:"";position:absolute;inset:0;pointer-events:none;border-right:1px solid #ffffff55;background:repeating-linear-gradient(90deg,#ffffff55 0 1px,transparent 1px 10%)}
+      .ticks {display:grid;grid-template-columns:repeat(10,1fr);border-block:1px solid #ffffff55;text-align:center;color:#edf4ff;padding:8px 0;font-size:14px;font-variant-numeric:tabular-nums}
+      .lane {position:relative;height:clamp(76px,10.5vh,116px);border-bottom:1px dashed #ffffff50;display:flex;align-items:center}
+      .bar {position:absolute;left:var(--pos);width:40%;height:83%;border-radius:12px;gap:14px;padding:0 1.6%;cursor:grab;touch-action:none;user-select:none;color:var(--ink);background:var(--color);font-size:clamp(21px,2.18vw,38px);font-weight:700;letter-spacing:-.045em;overflow:hidden;transition:left .28s cubic-bezier(.22,1,.36,1),transform .2s}
+      .bar svg {height:100%;width:28%;position:absolute;right:0;top:0}
+      .bar:focus-visible {outline-color:white}
+      .bar::before {content:"";height:27px;width:14px;flex:none;background:radial-gradient(circle at center,currentColor 1.8px,transparent 2.2px) 0 0/7px 9px;opacity:.65}
+      .bar:active {cursor:grabbing}
+      .dragging .bar {transition:none}
+      .legend {font-size:15px;justify-content:space-between;margin-top:12px}
+      .legend output {color:var(--lime)}
+      #board {scroll-margin-top:12vh}
+      .switch {display:flex;align-items:center;gap:4px}
+      .switch button:disabled {opacity:.45;cursor:default}
+      .switch button {width:44px;border:1px solid #ffffff90;border-radius:50%;font-size:20px}
+      .section {min-height:100svh;padding:100px 0;display:flex;align-items:center}
+      h2 {font-size:clamp(44px,5.5vw,94px);line-height:1.1;letter-spacing:-.07em;font-weight:700}
+      .section p {font-size:19px;line-height:1.7;max-width:25em;margin-top:24px}
+      .split {display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:8%}
+      .eyebrow {font-size:16px;letter-spacing:.04em;font-weight:700;display:block;margin-bottom:28px}
+      .ticket {padding:clamp(24px,4vw,72px);border:2px solid;border-radius:24px;background:white;box-shadow:10px 10px var(--ink)}
+      .ticket h3 {font-size:26px;letter-spacing:-.04em}
+      .ticket .counter {justify-content:space-between;gap:10px}
+      .meter {margin:24px 0;height:14px;border-radius:8px;background:#ebedf3;overflow:hidden}
+      .meter span {display:block;height:100%;background:var(--blue);transition:width .3s}
+      .ticket label {padding:22px 0;border-bottom:1px solid #ddd;display:flex;align-items:center;gap:14px;font-size:19px;cursor:pointer;font-weight:600}
+      .ticket input {width:24px;height:24px;accent-color:var(--blue);cursor:pointer;margin:0}
+      .ticket input:checked+span {text-decoration:line-through;color:#606670}
+      .ticket output {margin-top:32px;display:block;font-size:17px;color:var(--blue)}
+      #cases {background:var(--ink);color:white}
+      #cases .eyebrow {color:var(--lime)}
+      .plans {margin-top:64px;display:grid;gap:12px}
+      .plans a {padding:24px 30px;color:var(--ink);display:grid;align-items:center;grid-template-columns:1fr 2fr auto;background:var(--color);border-radius:12px;gap:12px}
+      .plans a:hover {transform:translateX(8px);background:white}
+      .plans b {font-size:clamp(22px,2.3vw,40px);letter-spacing:-.05em}
+      .plans span {font-size:18px}
+      .plans svg {width:28px}
+      .questions {background:var(--lime)}
+      .questions .split {align-items:start}
+      details {border-top:1px solid}
+      details:last-child {border-bottom:1px solid}
+      summary {justify-content:space-between;gap:16px;font-size:clamp(18px,1.65vw,26px);font-weight:650;padding:20px 0}
+      summary::after {content:"+";font-size:26px}
+      details[open] summary::after {content:"−"}
+      details p {margin:0 0 24px!important;font-size:17px!important}
+      .questions .action {margin-top:40px}
+      footer {background:var(--ink);color:white;padding:48px 0 96px}
+      .links {gap:20px;flex-wrap:wrap;font-size:14px}
+      .links .brand {margin-right:auto}
+      @media(max-width:850px){
+        nav {display:none}
+        .split {grid-template-columns:1fr;gap:48px}
+        .bar {font-size:2.7vw}
+        .section {min-height:unset;padding:88px 0}
+        .plans a {grid-template-columns:1fr auto}
+        .plans svg {grid-area:1/2/3}
+        .plans span {font-size:16px}
+      }
+      @media(max-width:640px){
+        header .wrap {height:76px}
+        .brand {font-size:25px;gap:6px}
+        .brand svg {width:26px}
+        .action {min-height:44px;gap:12px;padding:0 14px;font-size:14px}
+        .hero {padding:114px 0 66px;min-height:100svh}
+        h1 {font-size:14vw;line-height:1.08}
+        h1 .next {display:block}
+        h1 svg {margin-inline:.055em}
+        .hero p {max-width:21em;line-height:1.55;font-size:16px}
+        .chart {margin-top:36px}
+        .tool .en {font-size:15px}
+        .ticks {font-size:12px;padding:6px 0}
+        .lane {height:73px}
+        .bar {font-size:clamp(13px,3.8vw,21px);gap:5px;border-radius:7px;padding-left:2%}
+        .bar::before {width:8px;height:18px;background-size:4px 6px;background-image:radial-gradient(circle at center,currentColor 1px,transparent 1.4px)}
+        .bar svg {width:25%;height:auto;top:50%;transform:translateY(-50%) scale(1.05);right:2%}
+        .bar {padding-left:1.5%}
+
+        .legend {align-items:flex-start;gap:12px;font-size:13px}
+        .legend output {display:block}
+        .legend span {display:block}
+        .tool {margin-bottom:4px}
+        .tool button {font-size:13px}
+        .section p {font-size:17px}
+        .ticket h3 {font-size:22px}
+        .plans {margin-top:40px}
+        .plans a {padding:20px 16px;gap:4px}
+        .plans span {font-size:14px}
+        .links .brand {flex-basis:100%}
+      }
+      @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
     </style>
-    <meta name="theme-color" content="#7c5cff" />
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "WebPage",
-      "@id": "https://noahhomepage.co.kr/templates/saas#webpage",
+      "name": "Stackline — 팀의 일정을 한 줄로 잇는 협업 보드",
       "url": "https://noahhomepage.co.kr/templates/saas",
-      "name": "Stackline — 흩어진 업무 데이터를 한 줄로",
-      "description": "NOAH 노아홈페이지의 SaaS·스타트업 홈페이지 디자인 시안입니다. 업체명·연락처·수치는 가상의 예시입니다.",
+      "description": "기획부터 공개까지 팀의 일정을 연결합니다. Stackline에서 업무 막대를 옮기고 후속 일정이 바뀌는 모습을 확인해 보세요.",
       "inLanguage": "ko-KR",
-      "isPartOf": {
-        "@id": "https://noahhomepage.co.kr/#website"
-      },
-      "publisher": {
-        "@id": "https://noahhomepage.co.kr/#org"
-      }
+      "image": "https://noahhomepage.co.kr/assets/images/previews/saas-desktop.webp?v=620ba27e"
     }
     </script>
   </head>
-  <body>
-    <a href="/" class="fab-back" aria-label="쇼룸으로 돌아가기"><span class="arrow">←</span> 쇼룸</a>
-    <header class="top">
-      <div class="container-x flex items-center justify-between h-16">
-        <a href="#top" class="font-bold tracking-tight text-lg flex items-center gap-2">
-          <span class="inline-block w-6 h-6 rounded" style="background: linear-gradient(135deg, var(--primary), var(--primary-soft))"></span>
-          Stackline
+  <body id="top">
+    <a class="skip" href="#main">본문으로 건너뛰기</a>
+    <header>
+      <div class="wrap">
+        <a class="brand" href="#top">
+          <svg viewBox="0 0 36 32" fill="currentColor" aria-hidden="true"><path d="M8 1h28l-6 8H2zM6 12h24l-6 8H0zM6 23h22l-6 8H0z"/></svg>Stackline
         </a>
-        <nav class="hidden md:flex items-center gap-8 text-sm" style="color: var(--ink-soft)">
-          <a href="#problem">문제</a>
-          <a href="#features">기능</a>
-          <a href="#price">가격</a>
-          <a href="#voice">고객 사례</a>
-        </nav>
-        <div class="flex items-center gap-3">
-          <a href="#" class="text-sm hidden sm:inline" style="color: var(--ink-soft)">로그인</a>
-          <a href="#cta" class="btn-primary text-sm">14일 무료 시작</a>
-        </div>
+        <nav aria-label="제품 둘러보기"><a href="#features">진행 관리</a><a href="#cases">업무 템플릿</a><a href="#faq">자주 묻는 질문</a></nav>
+        <a class="action" href="#cases">템플릿 선택<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
       </div>
     </header>
-
-    <main id="top">
-      <!-- HERO -->
-      <section class="container-x pt-20 md:pt-28 pb-24 md:pb-32 text-center relative overflow-hidden">
-        <!-- 시그니처 오너먼트: 도트 그리드 + 데이터 라인 -->
-        <svg class="absolute inset-0 w-full h-full pointer-events-none opacity-50" aria-hidden="true" style="z-index:0">
-          <defs>
-            <pattern id="dotgrid" x="0" y="0" width="32" height="32" patternUnits="userSpaceOnUse">
-              <circle cx="1" cy="1" r="1" fill="rgba(124,92,255,0.18)" />
-            </pattern>
-            <linearGradient id="lineFade" x1="0" x2="1">
-              <stop offset="0" stop-color="#7c5cff" stop-opacity="0" />
-              <stop offset="0.5" stop-color="#7c5cff" stop-opacity="0.6" />
-              <stop offset="1" stop-color="#ff7ac6" stop-opacity="0" />
-            </linearGradient>
-          </defs>
-          <rect width="100%" height="100%" fill="url(#dotgrid)" />
-          <path d="M0,80 Q20%,40 50%,60 T100%,30" stroke="url(#lineFade)" stroke-width="1.2" fill="none" />
-        </svg>
-        <div class="relative" style="z-index:1">
-        <p class="eyebrow mb-6 reveal relative">FOR PRODUCT TEAMS · 2026</p>
-        <h1 class="grad-text text-5xl md:text-7xl lg:text-[84px] font-bold leading-[1.15] tracking-[-0.03em] max-w-4xl mx-auto reveal">
-          흩어진 업무 데이터를<br />한 줄로 잇습니다.
-        </h1>
-        <p class="mt-8 text-base md:text-lg max-w-2xl mx-auto reveal" style="color: var(--ink-soft)">
-          슬랙의 결정, 노션의 기록, 시트의 숫자가 같은 화면에서 한 번에 흐릅니다.
-          더 이상 ‘어디 있더라’를 묻지 않는, 가장 단순한 협업의 흐름.
-        </p>
-        <div class="mt-10 flex flex-wrap gap-3 justify-center reveal">
-          <a href="#cta" class="btn-primary">14일 무료 체험 →</a>
-          <a href="#features" class="btn-ghost">기능 둘러보기</a>
-        </div>
-        <div class="mt-16 reveal">
-          <div class="ph aspect-[16/9] max-w-5xl mx-auto"  style="background-image:url('../assets/images/saas/01-dashboard.webp');background-size:cover;background-position:center;"></div>
-        </div>
-        <p class="mt-12 text-sm" style="color: var(--ink-soft)">국내·외 320+ 프로덕트 팀이 함께 쓰고 있습니다</p>
-        <div class="mt-6 flex flex-wrap justify-center gap-x-12 gap-y-4 opacity-60 text-sm" aria-hidden="true">
-          <span>LOGO A</span><span>LOGO B</span><span>LOGO C</span><span>LOGO D</span><span>LOGO E</span><span>LOGO F</span>
-        </div>
-        <p class="mt-3 text-xs" style="color: var(--ink-soft)">고객사 로고 자리 · 실제 고객사 로고로 교체 (수치는 예시)</p>
-        </div><!-- /.relative content wrapper -->
-      </section>
-
-      <!-- PROBLEM -->
-      <section id="problem" class="py-24 md:py-32" style="background: var(--bg-soft)">
-        <div class="container-x">
-          <div class="reveal max-w-3xl mb-14">
-            <p class="eyebrow mb-4">PROBLEM</p>
-            <h2 class="text-3xl md:text-5xl font-bold leading-tight tracking-tight">
-              일이 늘어난 게 아닙니다.<br />
-              <span style="color: var(--primary-soft)">정보가 흩어져 있을 뿐.</span>
-            </h2>
+    <main id="main">
+      <section class="hero">
+        <div class="wrap">
+          <div data-enter>
+            <h1>팀의 일을<svg viewBox="0 0 140 94" aria-hidden="true"><g stroke="var(--lime)" stroke-width="14" fill="none"><path d="M4 64Q24 -9 38 47T69 47T99 47L128 39"/><path d="M99 14l31 23-19 34"/></g></svg><span class="next">한 줄로.</span></h1>
+            <p>첫 일정이 바뀌면 다음 일도 따라 움직입니다.<br>서로의 마감을 잇는 팀 협업 보드, Stackline.</p>
           </div>
-          <div class="grid md:grid-cols-3 gap-6">
-            <div class="card reveal">
-              <p class="text-3xl font-bold" style="color: var(--primary-soft)">×4</p>
-              <h3 class="mt-4 text-lg font-semibold">평균 4개의 도구</h3>
-              <p class="mt-3 text-sm" style="color: var(--ink-soft)">한 가지 결정에 평균 4개 도구를 오갑니다. 그 이동만으로 하루 1시간이 사라집니다.</p>
+          <div class="chart" id="board" data-enter style="animation-delay:.1s">
+            <div class="tool"><span class="en" id="project" style="font-family:inherit">새 제품 공개</span><button id="reset"><svg width="16" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" fill="none"><path d="M3 3v6h6M3 9a7 7 0 1 1 1 5"/></svg>처음 일정으로</button></div>
+            <div class="rail">
+              <div class="ticks" aria-hidden="true"><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span><span>07</span><span>08</span><span>09</span><span>10</span></div>
+              <div class="lane">
+                <div class="bar" tabindex="0" role="slider" aria-label="기획 시작일" aria-valuemin="1" aria-valuemax="3" aria-valuenow="1" style="--color:var(--lime);--pos:0%">
+                  <span>제품 기획</span><svg viewBox="0 0 120 80" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path stroke="currentColor" stroke-width="11" d="M60 -13V93M7 40h106M22 2l76 76m0-76L22 78M40 -9l40 98M11 60l98-40M11 20l98 40M40 89 80-9"/></svg>
+                </div>
+              </div>
+              <div class="lane">
+                <div class="bar" tabindex="0" role="slider" aria-label="시안 시작일" aria-valuemin="3" aria-valuemax="5" aria-valuenow="3" style="--color:var(--pink);--pos:20%">
+                  <span>시안 제작</span><svg viewBox="0 0 120 80" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="7"><circle cx="64" cy="40" r="11"/><circle cx="64" cy="40" r="24"/><circle cx="64" cy="40" r="37"/><circle cx="64" cy="40" r="50"/></g></svg>
+                </div>
+              </div>
+              <div class="lane">
+                <div class="bar" tabindex="0" role="slider" aria-label="공개 시작일" aria-valuemin="5" aria-valuemax="7" aria-valuenow="5" style="--color:var(--aqua);--pos:40%">
+                  <span>검토와 공개</span><svg viewBox="0 0 120 80" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="12" d="M-20 9 11 40-20 71M3 9l31 31L3 71M26 9l31 31-31 31M49 9l31 31-31 31M72 9l31 31-31 31M95 9l31 31-31 31"/></svg>
+                </div>
+              </div>
             </div>
-            <div class="card reveal">
-              <p class="text-3xl font-bold" style="color: var(--primary-soft)">37%</p>
-              <h3 class="mt-4 text-lg font-semibold">‘어디 있더라’의 시간</h3>
-              <p class="mt-3 text-sm" style="color: var(--ink-soft)">팀원이 정보를 찾는 데 쓰는 평균 시간 비율. 결정을 위한 검색이 결정 자체보다 깁니다.</p>
-            </div>
-            <div class="card reveal">
-              <p class="text-3xl font-bold" style="color: var(--primary-soft)">2.4×</p>
-              <h3 class="mt-4 text-lg font-semibold">중복 문서</h3>
-              <p class="mt-3 text-sm" style="color: var(--ink-soft)">한 회의 결정이 평균 2.4개의 문서로 흩어집니다. 어느 것이 최신인지는 누구도 모릅니다.</p>
-            </div>
+            <div class="legend"><div><span>막대를 옮겨 일정을 조정해 보세요. </span><output id="result" aria-live="polite"></output></div><div class="switch"><button id="earlier" aria-label="하루 앞당기기">←</button><button id="later" aria-label="하루 미루기">→</button></div></div>
           </div>
         </div>
       </section>
-
-      <!-- FEATURES -->
-      <section id="features" class="container-x py-24 md:py-32">
-        <div class="reveal max-w-3xl mb-14">
-          <p class="eyebrow mb-4">CORE FEATURES</p>
-          <h2 class="text-3xl md:text-5xl font-bold leading-tight tracking-tight">결정과 데이터, 같은 줄 위에.</h2>
-        </div>
-        <div class="space-y-20">
-          <article class="grid md:grid-cols-12 gap-10 items-center reveal">
-            <div class="md:col-span-5">
-              <p class="text-sm font-semibold" style="color: var(--primary-soft)">FEATURE 01</p>
-              <h3 class="mt-3 text-2xl md:text-3xl font-bold tracking-tight">한 줄로 흐르는 워크플로우</h3>
-              <p class="mt-4 leading-relaxed" style="color: var(--ink-soft)">슬랙의 메시지에 ‘/track’ 한 번이면 바로 노션 기록과 KPI 시트가 함께 업데이트됩니다.</p>
-            </div>
-            <div class="md:col-span-7"><div class="ph aspect-[16/10]"><div class="ph-mark">/track flow</div></div></div>
-          </article>
-          <article class="grid md:grid-cols-12 gap-10 items-center reveal">
-            <div class="md:col-span-7 md:order-1 order-2"><div class="ph aspect-[16/10]"><div class="ph-mark">Source of Truth</div></div></div>
-            <div class="md:col-span-5 md:order-2 order-1">
-              <p class="text-sm font-semibold" style="color: var(--primary-soft)">FEATURE 02</p>
-              <h3 class="mt-3 text-2xl md:text-3xl font-bold tracking-tight">단일 소스 오브 트루스</h3>
-              <p class="mt-4 leading-relaxed" style="color: var(--ink-soft)">최신 결정은 항상 한 곳에 살아 있습니다. 여기저기 흩어진 문서도 자동으로 동기화됩니다.</p>
-            </div>
-          </article>
-          <article class="grid md:grid-cols-12 gap-10 items-center reveal">
-            <div class="md:col-span-5">
-              <p class="text-sm font-semibold" style="color: var(--primary-soft)">FEATURE 03</p>
-              <h3 class="mt-3 text-2xl md:text-3xl font-bold tracking-tight">실시간 의사결정 로그</h3>
-              <p class="mt-4 leading-relaxed" style="color: var(--ink-soft)">왜 그런 결정을 내렸는지가 함께 남습니다. 한 달 뒤 자신을 가장 많이 도와주는 데이터.</p>
-            </div>
-            <div class="md:col-span-7"><div class="ph aspect-[16/10]"><div class="ph-mark">Decision Log</div></div></div>
-          </article>
-        </div>
-      </section>
-
-      <!-- PRICING -->
-      <section id="price" class="py-24 md:py-32" style="background: var(--bg-soft)">
-        <div class="container-x">
-          <div class="reveal max-w-2xl mx-auto text-center mb-14">
-            <p class="eyebrow mb-4">PRICING</p>
-            <h2 class="text-3xl md:text-5xl font-bold leading-tight tracking-tight">팀의 크기에 따라, 함께 자랍니다.</h2>
-          </div>
-          <div class="grid md:grid-cols-3 gap-6">
-            <div class="pricing reveal">
-              <h3 class="text-lg font-semibold">Starter</h3>
-              <p class="text-sm mt-1" style="color: var(--ink-soft)">3명까지 무료</p>
-              <p class="mt-6 text-4xl font-bold">₩0</p>
-              <p class="text-sm mt-1" style="color: var(--ink-soft)">/ 월</p>
-              <ul class="mt-8 space-y-3 text-sm" style="color: var(--ink-soft)">
-                <li>· 워크플로우 5개</li>
-                <li>· 슬랙·노션 연동</li>
-                <li>· 30일 결정 로그</li>
-              </ul>
-              <a href="#cta" class="btn-ghost w-full justify-center mt-8">무료로 시작</a>
-            </div>
-            <div class="pricing feat reveal">
-              <p class="text-xs font-semibold mb-2" style="color: var(--primary-soft)">MOST POPULAR</p>
-              <h3 class="text-lg font-semibold">Team</h3>
-              <p class="text-sm mt-1" style="color: var(--ink-soft)">10–50명 팀에 최적</p>
-              <p class="mt-6 text-4xl font-bold">₩12,000</p>
-              <p class="text-sm mt-1" style="color: var(--ink-soft)">/ 사용자 / 월</p>
-              <ul class="mt-8 space-y-3 text-sm" style="color: var(--ink-soft)">
-                <li>· 워크플로우 무제한</li>
-                <li>· 모든 도구 연동</li>
-                <li>· 1년 결정 로그</li>
-                <li>· 우선 지원 (24시간 내)</li>
-              </ul>
-              <a href="#cta" class="btn-primary w-full justify-center mt-8">14일 무료 체험</a>
-            </div>
-            <div class="pricing reveal">
-              <h3 class="text-lg font-semibold">Enterprise</h3>
-              <p class="text-sm mt-1" style="color: var(--ink-soft)">SSO · 보안 정책 맞춤</p>
-              <p class="mt-6 text-4xl font-bold">문의</p>
-              <p class="text-sm mt-1" style="color: var(--ink-soft)">맞춤 견적</p>
-              <ul class="mt-8 space-y-3 text-sm" style="color: var(--ink-soft)">
-                <li>· SSO · SAML · SCIM</li>
-                <li>· VPC 단독 배포 (서울/도쿄/오리건)</li>
-                <li>· 99.95% SLA · 전담 매니저</li>
-                <li>· ISO 27001 · SOC 2 Type II · ISMS-P</li>
-              </ul>
-              <a href="#cta" class="btn-ghost w-full justify-center mt-8">영업팀 문의</a>
-            </div>
+      <section id="features" class="section">
+        <div class="wrap split">
+          <div><span class="en eyebrow">01 / CHECKLIST</span><h2>다음 차례가<br>보입니다.</h2><p>마친 업무에 체크하면 다음 작업이 표시됩니다. 선택한 일정과 진행 상황을 한곳에서 확인하세요.</p></div>
+          <div class="ticket">
+            <div class="counter"><h3 id="current">새 제품 공개</h3><b id="done">0 / 3</b></div>
+            <div class="meter"><span></span></div>
+            <label><input type="checkbox"><span>제품 기획</span></label>
+            <label><input type="checkbox"><span>시안 제작</span></label>
+            <label><input type="checkbox"><span>검토와 공개</span></label>
+            <output id="next" aria-live="polite"></output>
           </div>
         </div>
       </section>
-
-      <!-- VOICE -->
-      <section id="voice" class="container-x py-24 md:py-32">
-        <div class="reveal mb-14 max-w-2xl">
-          <p class="eyebrow mb-4">CUSTOMER STORIES</p>
-          <h2 class="text-3xl md:text-5xl font-bold leading-tight tracking-tight">팀이 가벼워졌다는 말, 가장 많이 들었습니다.</h2>
-        </div>
-        <div class="grid md:grid-cols-2 gap-6">
-          <figure class="card reveal">
-            <blockquote class="text-lg leading-relaxed">“회의 후 ‘지금 뭐가 정해진 거였지’를 묻는 일이 사라졌습니다. PM 한 명이 추가된 것과 비슷한 효과예요.”</blockquote>
-            <figcaption class="mt-6 text-sm" style="color: var(--ink-soft)">최영진 · OOLab CTO</figcaption>
-          </figure>
-          <figure class="card reveal">
-            <blockquote class="text-lg leading-relaxed">“노션과 슬랙을 그대로 쓰면서, 사이의 마찰이 사라졌습니다. 새로 익힐 도구가 없다는 게 가장 큰 장점.”</blockquote>
-            <figcaption class="mt-6 text-sm" style="color: var(--ink-soft)">박민서 · OO 핀테크 프로덕트 리드</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <!-- CTA -->
-      
-      <!-- JOURNEY (StoryBrand) -->
-      
-      <!-- ====================== CUSTOMER STORIES ====================== -->
-      <section id="cases" class="py-24 md:py-32" style="background: var(--bg-soft)">
-        <div class="container-x">
-          <div class="reveal mb-14 max-w-3xl">
-            <p class="eyebrow mb-4">CUSTOMER STORIES</p>
-            <h2 class="serif text-3xl md:text-5xl font-semibold leading-tight tracking-tight">우리 같은 팀은 어떻게 쓰고 있을까</h2>
-          </div>
-          <div class="grid md:grid-cols-2 gap-x-10 gap-y-0">
-            <article class="reveal pt-6 pb-6" style="border-top: 1px solid var(--line);">
-              <h3 class="font-semibold text-lg leading-snug">이커머스 — 물류 운영팀 (예시)</h3>
-              <p class="mt-2 leading-relaxed text-[15px]" style="color: var(--ink-soft)">물류 SLA 모니터링 자동화, 리포트 시간 주 12시간 절감.</p>
-            </article>
-            <article class="reveal pt-6 pb-6" style="border-top: 1px solid var(--line);">
-              <h3 class="font-semibold text-lg leading-snug">핀테크 — 결제 운영팀 (예시)</h3>
-              <p class="mt-2 leading-relaxed text-[15px]" style="color: var(--ink-soft)">결제 이상 탐지 알림 통합, 장애 평균 대응 시간 38% 단축.</p>
-            </article>
-            <article class="reveal pt-6 pb-6" style="border-top: 1px solid var(--line);">
-              <h3 class="font-semibold text-lg leading-snug">제조 — 생산관리팀 (예시)</h3>
-              <p class="mt-2 leading-relaxed text-[15px]" style="color: var(--ink-soft)">공장별 KPI 대시보드 일원화, 임원 보고 자료 자동 생성.</p>
-            </article>
-            <article class="reveal pt-6 pb-6" style="border-top: 1px solid var(--line);">
-              <h3 class="font-semibold text-lg leading-snug">콘텐츠 — 마케팅팀 (예시)</h3>
-              <p class="mt-2 leading-relaxed text-[15px]" style="color: var(--ink-soft)">마케팅·CS 데이터 통합, 캠페인 ROI 가시성 2배 향상.</p>
-            </article>
+      <section id="cases" class="section">
+        <div class="wrap">
+          <span class="en eyebrow">02 / TEMPLATES</span><h2 data-reveal><span>팀에</span> <span>맞는</span> <span>순서로</span><br><span>일정을</span> <span>시작하세요.</span></h2>
+          <div class="plans">
+            <a href="#board" style="--color:var(--lime)"><b>새 제품 공개</b><span>제품 기획 → 시안 제작 → 검토와 공개</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20 20 4M4 4h16v16"/></svg></a>
+            <a href="#board" style="--color:var(--pink)"><b>뉴스레터 발행</b><span>취재 준비 → 원고 작성 → 교정과 발송</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20 20 4M4 4h16v16"/></svg></a>
+            <a href="#board" style="--color:var(--aqua)"><b>전시회 준비</b><span>장소 섭외 → 작품 선정 → 설치와 개막</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20 20 4M4 4h16v16"/></svg></a>
           </div>
         </div>
       </section>
-
-      <section id="journey" class="py-24 md:py-32" style="background: var(--bg-soft)">
-        <div class="container-x max-w-5xl">
-          <div class="reveal">
-            <p class="eyebrow mb-5">흩어진 협업, 다시 정리하고 싶다면</p>
-            <h2 class="serif text-3xl md:text-5xl font-semibold leading-tight tracking-tight max-w-3xl">
-              회의는 늘어나는데, 진행은 멈춰 있나요.
-            </h2>
+      <section class="section questions" id="faq">
+        <div class="wrap split">
+          <div><h2>보드를 쓰기 전에.</h2><a class="action" href="#board">일정으로 돌아가기 ↑</a></div>
+          <div>
+            <details open><summary>막대가 함께 움직이는 이유는 뭔가요?</summary><p>이 예시에서는 각 업무가 이틀 간격으로 시작합니다. 어느 막대를 옮겨도 같은 간격으로 팀 전체 일정이 바뀝니다.</p></details>
+            <details><summary>키보드로 일정을 바꿀 수 있나요?</summary><p>Tab 키로 막대를 선택하고 좌우 방향키를 누르세요. 아래 화살표 버튼으로도 하루씩 옮길 수 있습니다.</p></details>
+            <details><summary>업무 순서를 바꾸려면 어떻게 하나요?</summary><p>업무 템플릿에서 프로젝트를 고르면 보드와 진행 목록이 함께 바뀝니다. 새 템플릿을 고르면 완료 표시가 초기화됩니다.</p></details>
+            <details><summary>동료에게 일정이 전달되나요?</summary><p>이 화면은 가입 없이 사용하는 예시입니다. 실제 알림이 나가지 않으며 새로고침하면 처음 상태로 돌아갑니다.</p></details>
           </div>
-
-          <div class="grid md:grid-cols-3 gap-8 mt-16">
-            <article class="reveal">
-              <p class="serif text-3xl" style="color: var(--accent)">01</p>
-              <h3 class="mt-4 text-lg font-semibold">30분 워크플로 진단</h3>
-              <p class="mt-2 text-sm leading-relaxed" style="color: var(--ink-soft)">지금 팀의 병목을 함께 짚습니다</p>
-            </article>
-            <article class="reveal">
-              <p class="serif text-3xl" style="color: var(--accent)">02</p>
-              <h3 class="mt-4 text-lg font-semibold">한 화면에 일감 통합</h3>
-              <p class="mt-2 text-sm leading-relaxed" style="color: var(--ink-soft)">문서·일정·결정사항을 한 곳에</p>
-            </article>
-            <article class="reveal">
-              <p class="serif text-3xl" style="color: var(--accent)">03</p>
-              <h3 class="mt-4 text-lg font-semibold">팀 단위 온보딩</h3>
-              <p class="mt-2 text-sm leading-relaxed" style="color: var(--ink-soft)">도입 2주 안에 팀 전체가 정착합니다</p>
-            </article>
-          </div>
-
-          <div class="grid md:grid-cols-2 gap-8 mt-16 pt-12 border-t reveal" style="border-color: var(--line)">
-            <div>
-              <p class="text-xs font-semibold" style="color: var(--ink-soft); letter-spacing: 0.18em; text-transform: uppercase">미루시면</p>
-              <p class="mt-3 text-base md:text-lg leading-relaxed">툴이 흩어진 팀은 매주 8시간을 '어디 있더라'에 씁니다.</p>
-            </div>
-            <div>
-              <p class="text-xs font-semibold" style="color: var(--accent); letter-spacing: 0.18em; text-transform: uppercase">시작하시면</p>
-              <p class="mt-3 text-base md:text-lg leading-relaxed">월요일 회의가 짧아지고, 결정이 그날 안에 끝납니다.</p>
-            </div>
-          </div>
-
-          <div class="mt-12 flex flex-wrap gap-3 reveal">
-            <a href="#cta" class="btn-primary">14일 무료 시작 <span aria-hidden="true">→</span></a>
-            <a href="#" class="btn-ghost">팀 협업 진단표 받기</a>
-          </div>
-        </div>
-      </section>
-
-      
-      <!-- ====================== SECURITY &amp; INTEGRATIONS ====================== -->
-      <section id="trust" class="py-24 md:py-32" style="background: var(--bg-soft)">
-        <div class="container-x">
-          <div class="reveal mb-14 max-w-3xl">
-            <p class="eyebrow mb-4">SECURITY &amp; INTEGRATIONS</p>
-            <h2 class="serif text-3xl md:text-5xl font-semibold leading-tight tracking-tight">안전하게, 그리고 연결되게</h2>
-            <p class="mt-6 leading-relaxed text-base md:text-lg" style="color: var(--ink-soft)">엔터프라이즈 보안 기준과 60+ 통합으로 첫날부터 운영에 투입됩니다.</p>
-          </div>
-          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-0">
-            <article class="reveal pt-6 pb-6" style="border-top: 1px solid var(--line);">
-              <h3 class="font-semibold text-lg leading-snug">ISO 27001 / SOC 2 Type II</h3>
-              <p class="mt-2 leading-relaxed text-[15px]" style="color: var(--ink-soft)">연 1회 외부 감사를 거친 정보보호 체계를 운영합니다.</p>
-            </article>
-            <article class="reveal pt-6 pb-6" style="border-top: 1px solid var(--line);">
-              <h3 class="font-semibold text-lg leading-snug">ISMS-P 인증</h3>
-              <p class="mt-2 leading-relaxed text-[15px]" style="color: var(--ink-soft)">국내 개인정보·정보보호 관리체계 인증을 보유합니다.</p>
-            </article>
-            <article class="reveal pt-6 pb-6" style="border-top: 1px solid var(--line);">
-              <h3 class="font-semibold text-lg leading-snug">SSO / SAML / SCIM</h3>
-              <p class="mt-2 leading-relaxed text-[15px]" style="color: var(--ink-soft)">Okta·Azure AD 등 주요 IdP와 즉시 연동됩니다.</p>
-            </article>
-            <article class="reveal pt-6 pb-6" style="border-top: 1px solid var(--line);">
-              <h3 class="font-semibold text-lg leading-snug">데이터 리전 선택</h3>
-              <p class="mt-2 leading-relaxed text-[15px]" style="color: var(--ink-soft)">한국·일본·미국 리전 중 선택해 데이터를 격리합니다.</p>
-            </article>
-            <article class="reveal pt-6 pb-6" style="border-top: 1px solid var(--line);">
-              <h3 class="font-semibold text-lg leading-snug">60+ 네이티브 통합</h3>
-              <p class="mt-2 leading-relaxed text-[15px]" style="color: var(--ink-soft)">Slack·Jira·Salesforce·Notion 등을 코드 없이 연결하세요.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-
-      <section id="cta" class="container-x py-24 md:py-32">
-        <div class="text-center max-w-2xl mx-auto reveal">
-          <h2 class="grad-text text-3xl md:text-5xl font-bold leading-tight tracking-tight">14일, 신용카드 없이.</h2>
-          <p class="mt-6" style="color: var(--ink-soft)">설치 없이 워크스페이스에 연결하면 5분 안에 시작합니다.</p>
-          <a href="#" class="btn-primary mt-10">무료로 시작하기 →</a>
         </div>
       </section>
     </main>
-
-    <footer class="border-t py-10 text-sm" style="color: var(--ink-soft); border-color: var(--line)">
-      <div class="container-x">
-        <div class="flex flex-wrap gap-x-6 gap-y-2 mb-4">
-          <a href="#" class="hover:text-white">개인정보처리방침</a>
-          <a href="#" class="hover:text-white">이용약관</a>
-          <a href="#" class="hover:text-white">SLA</a>
-          <a href="#" class="hover:text-white">Security</a>
-          <a href="#" class="hover:text-white">API Docs</a>
-        </div>
-        <div class="flex flex-wrap justify-between gap-4">
-          <span>© 2026 Stackline, Inc. · 데이터 처리 위치: 서울(KR) · 도쿄(JP) 선택 가능</span>
-          <a href="/" class="hover:text-white">← 쇼룸으로 돌아가기</a>
-        </div>
-      </div>
-      <p class="container-x mt-6 text-[11px]" style="opacity:.6">본 페이지는 NOAH 레퍼런스 디자인 시안입니다. 업체명·연락처·수치는 가상의 예시입니다.</p>
-    </footer>
-
+    <footer><div class="wrap links"><a href="#top" class="brand">Stackline ↑</a><a href="/privacy">개인정보처리방침</a><a href="/terms">이용약관</a></div></footer>
     <script>
-      const io = new IntersectionObserver((es) => es.forEach(e => e.isIntersecting && (e.target.classList.add('in'), io.unobserve(e.target))), { rootMargin:'0px 0px -10% 0px', threshold:.05 });
-      document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    (()=>{
+      'use strict';
+
+      const byId = id => document.getElementById(id);
+      const bars = [...document.querySelectorAll('.bar')];
+      const checks = [...document.querySelectorAll('.ticket input')];
+      let start = 1;
+      function updateList() {
+        const count = checks.filter(check => check.checked).length;
+        const next = checks.findIndex(check => !check.checked);
+        byId('done').textContent = count+' / 3';
+        document.querySelector('.meter span').style.width = (100 * count / 3)+'%';
+        byId('next').textContent = next < 0 ? '모든 업무를 마쳤습니다.' :
+          '다음 업무 · '+checks[next].nextElementSibling.textContent+' / '+(start + 1 + next*2)+'일 시작';
+      }
+      function move(value) {
+        start = Math.max(0,Math.min(2,value));
+        bars.forEach((bar,i)=>{
+          const day = start + i*2;
+          bar.style.setProperty('--pos',day*10+'%');
+          bar.setAttribute('aria-valuenow',day+1);
+          bar.setAttribute('aria-valuetext',(day+1)+'일부터 '+(day+4)+'일까지');
+        });
+        byId('result').textContent = (start+1)+'일 시작 · '+(start+8)+'일 마감';
+        byId('earlier').disabled = start===0;
+        byId('later').disabled = start===2;
+        updateList();
+      }
+      bars.forEach(bar=>{
+        const rail = bar.closest('.rail');
+        let initial, origin;
+        bar.onpointerdown = event=>{
+          if(event.button!==0) return;
+          bar.setPointerCapture(event.pointerId);
+          initial = event.clientX;
+          origin = start;
+          rail.classList.add('dragging');
+        };
+        bar.onpointermove = event=>{
+          if(bar.hasPointerCapture(event.pointerId)) move(origin+Math.round((event.clientX-initial)*10/rail.clientWidth));
+        };
+        bar.onlostpointercapture = ()=>rail.classList.remove('dragging');
+        bar.onkeydown = e=>{
+          const keys = {ArrowLeft:start-1,ArrowDown:start-1,ArrowUp:start+1,ArrowRight:start+1,Home:0,End:2};
+          if(Object.hasOwn(keys,e.key)){e.preventDefault();move(keys[e.key])}
+        };
+      });
+      checks.forEach(check=>check.onchange = updateList);
+      byId('earlier').onclick = ()=>move(start-1);
+      byId('later').onclick = ()=>move(start+1);
+      byId('reset').onclick = ()=>move(1);
+      document.querySelectorAll('.plans a').forEach(link=>link.onclick = ()=>{
+        byId('project').textContent = byId('current').textContent = link.querySelector('b').textContent;
+        const names = link.querySelector('span').textContent.split(' → ');
+        names.forEach((name,i)=>{
+          checks[i].checked = false;
+          checks[i].nextElementSibling.textContent = name;
+          bars[i].querySelector('span').textContent = name;
+          bars[i].setAttribute('aria-label',name+' 시작일');
+        });
+        move(1);
+      });
+      move(1);
+      if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const reveal = new IntersectionObserver(([entry], observer) => {
+          if (!entry.isIntersecting) return;
+          observer.disconnect();
+          entry.target.querySelectorAll('span').forEach((word, i) => {
+            word.animate([{opacity: .32}, {opacity: 1}], {
+              duration: 550, delay: i * 85, fill: 'backwards', easing: 'cubic-bezier(.22,1,.36,1)'
+            });
+          });
+        }, {rootMargin: '0px 0px -8% 0px'});
+        reveal.observe(document.querySelector('[data-reveal]'));
+      }
+    })();
     </script>
-      <script src="../assets/js/showroom.js?v=c8ceb05b" defer></script>
-
-    <!-- 가로 하단 배너 -->
-    <div class="banner-bottom" data-banner-id="saas" role="region" aria-label="알림 배너">
-      <span class="pulse" aria-hidden="true"></span>
-      <span class="label"><span class="strong">14일, 신용카드 없이 시작</span></span>
-      <a class="cta" href="#cta">무료 체험</a>
-      <button class="close" aria-label="배너 닫기">×</button>
-    </div>
-
-    <!-- 우측 세로 배너 -->
-    <div class="banner-side" role="region" aria-label="채널·연락 바로가기">
-      <a class="live" href="#" target="_blank" rel="noopener" aria-label="라이브 챗"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span class="tip">라이브 챗</span></a>
-      <a class="slack" href="https://slack.com/" target="_blank" rel="noopener" aria-label="Slack 커뮤니티"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5.042 15.165a2.528 2.528 0 0 1-2.52 2.523A2.528 2.528 0 0 1 0 15.165a2.527 2.527 0 0 1 2.522-2.52h2.52v2.52zM6.313 15.165a2.527 2.527 0 0 1 2.521-2.52 2.527 2.527 0 0 1 2.521 2.52v6.313A2.528 2.528 0 0 1 8.834 24a2.528 2.528 0 0 1-2.521-2.522v-6.313zM8.834 5.042a2.528 2.528 0 0 1-2.521-2.52A2.528 2.528 0 0 1 8.834 0a2.528 2.528 0 0 1 2.521 2.522v2.52H8.834zM8.834 6.313a2.528 2.528 0 0 1 2.521 2.521 2.528 2.528 0 0 1-2.521 2.521H2.522A2.528 2.528 0 0 1 0 8.834a2.528 2.528 0 0 1 2.522-2.521h6.312zM18.956 8.834a2.528 2.528 0 0 1 2.522-2.521A2.528 2.528 0 0 1 24 8.834a2.528 2.528 0 0 1-2.522 2.521h-2.522V8.834zM17.688 8.834a2.528 2.528 0 0 1-2.523 2.521 2.527 2.527 0 0 1-2.52-2.521V2.522A2.527 2.527 0 0 1 15.165 0a2.528 2.528 0 0 1 2.523 2.522v6.312zM15.165 18.956a2.528 2.528 0 0 1 2.523 2.522A2.528 2.528 0 0 1 15.165 24a2.527 2.527 0 0 1-2.52-2.522v-2.522h2.52zM15.165 17.688a2.527 2.527 0 0 1-2.52-2.523 2.526 2.526 0 0 1 2.52-2.52h6.313A2.527 2.527 0 0 1 24 15.165a2.528 2.528 0 0 1-2.522 2.523h-6.313z"/></svg><span class="tip">Slack 커뮤니티</span></a>
-      <a class="mail" href="mailto:support@stackline.app" target="_blank" rel="noopener" aria-label="support@stackline.app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><span class="tip">support@stackline.app</span></a>
-    </div>
-
   </body>
 </html>

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko">
+<html lang="ko" data-type="service">
   <head>
 
     <!-- Google Analytics (GA4) -->
@@ -14,795 +14,335 @@
     <script src="/assets/js/tags.js?v=463f8e8a" defer></script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>온재무설계 한지원 — 인생의 굽이마다, 곁에 있겠습니다</title>
+    <title>온재무설계 — 우리 집 보험, 어디부터 볼까요? · NOAH 디자인 시안</title>
     <link rel="canonical" href="https://noahhomepage.co.kr/templates/insurance" />
-    <meta property="og:image" content="https://noahhomepage.co.kr/assets/images/previews/insurance-desktop.webp?v=aa175848" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://noahhomepage.co.kr/assets/images/previews/insurance-desktop.webp?v=aa175848" />
-    <meta name="description" content="13년차 보험설계사 한지원의 이야기. 상품을 팔지 않고, 인생의 계절을 함께 설계합니다. 생애주기별 보장 설계 · 보험금 청구 동행 · 연 2회 정기 점검." />
+    <meta name="description" content="독립, 결혼, 은퇴 등 생활의 변화에 맞춰 보험 상담에서 물어볼 질문을 고르고 나만의 질문지를 만듭니다." />
+    <meta name="page-type" content="service" />
+    <meta name="site-kind" content="other" />
+    <meta name="theme-color" content="#9b3f27" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="온재무설계 한지원 — 인생의 굽이마다, 곁에 있겠습니다" />
-    <meta property="og:description" content="스토리로 읽는 보험 설계. 만남 · 설계 · 동행, 세 개의 장으로 안내합니다." />
+    <meta property="og:title" content="온재무설계 — 우리 집 보험, 어디부터 볼까요? · NOAH 디자인 시안" />
+    <meta property="og:description" content="독립, 결혼, 은퇴 등 생활의 변화에 맞춰 보험 상담에서 물어볼 질문을 고르고 나만의 질문지를 만듭니다." />
     <meta property="og:locale" content="ko_KR" />
+    <meta property="og:url" content="https://noahhomepage.co.kr/templates/insurance" />
+    <meta property="og:image" content="https://noahhomepage.co.kr/assets/images/previews/insurance-desktop.webp?v=240e9794" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23122320'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23d9a441'/%3E%3C/svg%3E" />
+    <meta name="twitter:image" content="https://noahhomepage.co.kr/assets/images/previews/insurance-desktop.webp?v=240e9794" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%239b3f27'/%3E%3Cpath d='M7 21L21 7H25V11L11 25H7Z' fill='white'/%3E%3C/svg%3E" />
     <link rel="stylesheet" href="/assets/fonts/pretendard/pretendard.css?v=35af2173" />
-    <link rel="stylesheet" href="/assets/fonts/noto-serif-kr/noto-serif-kr.css?v=40c0665d" />
-    <link rel="stylesheet" href="/assets/fonts/cormorant-garamond/cormorant-garamond.css?v=6359ce6c" />
-    <link rel="stylesheet" href="/assets/css/tw.css?v=d92e7755" />
-    <link rel="stylesheet" href="../assets/css/common.css?v=540a13bb" />
+    <link rel="stylesheet" href="/assets/fonts/maruburi/maruburi.css?v=481df8bb" />
+    <link rel="stylesheet" href="/assets/fonts/instrument-serif/instrument-serif.css?v=a8a8e007" />
+    <script defer src="/assets/js/reference-dock.js?v=ce9b9588"></script>
+
     <style>
-      /* ── 온재무설계 한지원 · 에디토리얼(작은 에세이 책) ── */
-      :root {
-        --paper: #f6f2ea;
-        --paper-2: #efe8db;
-        --card: #fbf9f4;
-        --ink: #1d3329;
-        --green: #1f3a30;
-        --green-2: #2f5a48;
-        --muted: #5b6b63;
-        --rule: #dacfbd;
-        --field-line: #cbbfaa;
-        --gold: #b08d45;
-        --gold-ink: #7d6328;
-        --serif: 'Noto Serif KR', 'Nanum Myeongjo', serif;
-        --sans: 'Pretendard Variable', Pretendard, system-ui, -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
-        --latin: 'Cormorant Garamond', 'Noto Serif KR', serif;
-        --wrap: 1080px;
-        --pad: 20px;
-        --gutter: 20px;
-        --measure: 620px;
-        --ease: cubic-bezier(.2, .8, .2, 1);
-      }
-      @media (min-width: 768px) { :root { --pad: 40px; --gutter: 32px; } }
-
-      html { scroll-behavior: smooth; scroll-padding-top: 100px; }
-      body { font-family: var(--sans); background: var(--paper); color: var(--ink); font-size: 17px; line-height: 1.75; }
-      @media (max-width: 640px) { body { font-size: 16px; } }
-      ::selection { background: var(--green); color: var(--paper); }
-      :focus-visible { outline: 2px solid var(--green-2); outline-offset: 3px; border-radius: 1px; }
-      h1, h2, h3, h4, p, ol, ul, dl, dd, figure, blockquote { margin: 0; }
-      ol, ul { padding: 0; list-style: none; }
-      a { color: inherit; }
-      .latin { font-family: var(--latin); font-synthesis: none; }
-      .wrap { max-width: calc(var(--wrap) + var(--pad) * 2); margin-inline: auto; padding-inline: var(--pad); }
-
-      /* 스크롤 리빌 */
-      .reveal { opacity: 0; transform: translateY(16px); transition: opacity .9s var(--ease), transform .9s var(--ease); }
-      .reveal.in { opacity: 1; transform: none; }
-
-      .chip { display: inline-flex; align-items: center; font-family: var(--sans); font-size: 11.5px; font-weight: 600; line-height: 1; letter-spacing: 0; color: var(--gold-ink); border: 1px solid currentColor; border-radius: 2px; padding: 4px 7px; white-space: nowrap; vertical-align: .15em; margin-left: 6px; }
-
-      /* ── 머리(고정 헤더 · 읽기 진행선) ── */
-      .top { position: sticky; top: 0; z-index: 60; background: rgba(246, 242, 234, .95); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--rule); }
-      .top-in { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 52px; max-width: calc(var(--wrap) + var(--pad) * 2); margin-inline: auto; padding: 0 16px 0 96px; }
-      .brand { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; color: var(--green); white-space: nowrap; }
-      .brand svg { width: 26px; height: 14px; flex-shrink: 0; }
-      .brand-name { font-family: var(--serif); font-weight: 800; font-size: 18px; letter-spacing: -.04em; }
-      .brand-sub { font-family: var(--serif); font-weight: 500; font-size: 14px; color: var(--muted); letter-spacing: -.02em; }
-      .chap-nav { display: flex; justify-content: center; gap: 20px; height: 34px; align-items: center; border-top: 1px solid var(--rule); padding-inline: 16px; overflow-x: auto; scrollbar-width: none; }
-      .chap-nav::-webkit-scrollbar { display: none; }
-      .chap-nav a { position: relative; padding: 4px 0; font-size: 13.5px; font-weight: 500; color: var(--muted); text-decoration: none; white-space: nowrap; transition: color .2s ease; }
-      .chap-nav a::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--gold); transform: scaleX(0); transform-origin: left; transition: transform .35s var(--ease); }
-      .chap-nav a:hover, .chap-nav a[aria-current="true"] { color: var(--green); }
-      .chap-nav a:hover::after, .chap-nav a[aria-current="true"]::after { transform: scaleX(1); }
-      .chap-nav .wide { display: none; }
-      .read-line { position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: var(--gold); transform: scaleX(0); transform-origin: left; pointer-events: none; }
-      @media (min-width: 768px) {
-        .top-in { height: 64px; padding-left: 112px; padding-right: var(--pad); }
-        .brand-name { font-size: 20px; }
-        .chap-nav { position: absolute; top: 0; left: 50%; transform: translateX(-50%); height: 64px; border-top: 0; padding: 0; gap: 26px; z-index: 1; }
-        .chap-nav .wide { display: block; }
-      }
-      @media (min-width: 1320px) { .top-in { padding-left: var(--pad); } }
-
-      /* ── 버튼 ── */
-      .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 0 26px; font-size: 15px; font-weight: 650; letter-spacing: -.01em; text-decoration: none; border: 1px solid var(--green); border-radius: 2px; cursor: pointer; white-space: nowrap; transition: background .25s ease, color .25s ease, border-color .25s ease; }
-      @media (max-width: 380px) { .brand-sub { display: none; } }
-      .btn .arr { display: inline-block; transition: transform .25s var(--ease); }
-      .btn:hover .arr { transform: translateX(3px); }
-      .btn:hover .arr.down { transform: translateY(3px); }
-      .btn-ink { background: var(--green); color: var(--paper); }
-      .btn-ink:hover { background: #142a21; border-color: #142a21; }
-      .btn-line { background: transparent; color: var(--green); }
-      .btn-line:hover { background: var(--green); color: var(--paper); }
-      .btn-sm { min-height: 36px; padding: 0 14px; font-size: 13.5px; }
-
-      /* ── 프롤로그(히어로) ── */
-      .hero { padding-top: clamp(28px, 3vw, 40px); }
-      .kicker { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; font-size: 13px; color: var(--muted); }
-      .kicker .latin { font-style: italic; font-size: 21px; line-height: 1; color: var(--gold-ink); }
-      .kicker .bar { align-self: center; width: 28px; height: 1px; background: var(--gold); }
-      .hero h1 { margin-top: clamp(14px, 1.6vw, 22px); font-family: var(--serif); font-weight: 700; font-size: clamp(29px, 8.2vw, 66px); line-height: 1.3; letter-spacing: -.045em; color: var(--green); }
-      .hero h1 .ln { display: block; }
-      .hero h1 .hl { color: var(--gold-ink); text-decoration: underline; text-decoration-color: rgba(176, 141, 69, .55); text-decoration-thickness: .045em; text-underline-offset: .2em; text-decoration-skip-ink: none; }
-      @media (min-width: 768px) { .hero h1 { font-size: clamp(44px, 5.2vw, 64px); } }
-      .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr); }
-      .hero-stand { margin-top: 22px; }
-      .hero-act { margin-top: 4px; }
-      .curve-fig { margin-top: 40px; }
-      .contents { margin-top: 44px; }
-      .standfirst { font-family: var(--serif); font-size: clamp(17px, 1.5vw, 19.5px); line-height: 1.85; letter-spacing: -.025em; color: var(--ink); }
-      .services { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 14px; font-size: 13.5px; color: var(--green-2); font-weight: 600; }
-      .services li { display: inline-flex; align-items: center; gap: 7px; }
-      .services li::before { content: ''; width: 5px; height: 5px; border-radius: 50%; background: var(--gold); }
-      .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
-      .contents { border-top: 1px solid var(--green); }
-      .contents-h { display: flex; justify-content: space-between; align-items: baseline; padding: 10px 0 8px; font-size: 13px; font-weight: 700; color: var(--green); border-bottom: 1px solid var(--rule); }
-      .contents-h .latin { font-style: italic; font-weight: 500; font-size: 17px; color: var(--gold-ink); }
-      .contents a { display: grid; grid-template-columns: 58px minmax(0, 1fr) auto; align-items: baseline; gap: 8px; padding: 9px 0; border-bottom: 1px solid var(--rule); text-decoration: none; font-size: 14.5px; color: var(--ink); transition: background .25s ease, padding .3s var(--ease); }
-      .contents a .k { font-size: 12.5px; font-weight: 600; color: var(--gold-ink); }
-      .contents a .t { font-family: var(--serif); font-weight: 600; letter-spacing: -.03em; }
-      .contents a .go { font-size: 13px; color: var(--muted); transition: transform .25s var(--ease); }
-      .contents a:hover { background: var(--paper-2); padding-left: 6px; }
-      .contents a:hover .go { transform: translateX(3px); color: var(--green); }
-      @media (min-width: 960px) {
-        .hero-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); }
-        .hero-head { grid-column: 1 / span 8; grid-row: 1; }
-        .contents { grid-column: 9 / -1; grid-row: 1; align-self: end; margin-top: 0; margin-bottom: 10px; }
-        .curve-fig { grid-column: 1 / -1; grid-row: 2; margin-top: clamp(26px, 2.6vw, 34px); }
-        .hero-stand { grid-column: 1 / span 6; grid-row: 3; margin-top: 22px; }
-        .hero-act { grid-column: 8 / -1; grid-row: 3; margin-top: 22px; }
-        .hero-act .services { margin-top: 4px; }
-        .hero-act .cta-row { margin-top: 16px; }
+      * {box-sizing:border-box}
+      body {margin:0; font:500 16px/1.6 "Pretendard Variable",sans-serif; word-break:keep-all; letter-spacing:-.025em}
+      a {color:inherit;text-decoration:none}
+      img,svg {display:block;max-width:100%}
+      button,select,input {color:inherit;font:inherit;letter-spacing:inherit}
+      button {padding:0;background:none;border:0}
+      button,select,summary {cursor:pointer}
+      h1,h2,h3,p,figure {margin:0}
+      h1,h2,h3 {text-wrap:balance}
+      button,a,summary {transition:transform .35s cubic-bezier(.22,1,.36,1),background-color .25s,color .25s}
+      :focus-visible {outline:3px solid currentColor;outline-offset:4px}
+      .skip {position:fixed;top:8px;left:10px;padding:10px;background:white;color:black;z-index:100;transform:translateY(-150%)}
+      .skip:focus {transform:none}
+      summary {list-style:none}
+      summary::-webkit-details-marker {display:none}
+      @media (hover:hover){button:hover,.action:hover{transform:translateY(-2px)}}
+      button:active,.action:active {transform:scale(.98)}
+      @media (prefers-reduced-motion:no-preference){
+        html {scroll-behavior:smooth}
+        [data-enter] {animation:arrive .85s cubic-bezier(.22,1,.36,1) both}
+        @keyframes arrive {from{opacity:0;transform:translateY(18px)}}
       }
 
-      /* 인생 곡선 그림 */
-      .curve { position: relative; height: clamp(150px, 14vw, 196px); }
-      .curve svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
-      .curve .life { fill: none; stroke: var(--green); stroke-width: 2; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 2.6s cubic-bezier(.45, .05, .2, 1) .25s forwards; }
-      .curve .beside { fill: none; stroke: var(--gold); stroke-width: 2.2; stroke-linecap: round; stroke-dasharray: 0 9; opacity: 0; animation: fadeIn 1.2s ease 1.9s forwards; }
-      .curve .area { fill: rgba(31, 58, 48, .055); opacity: 0; animation: fadeIn 1.4s ease 1.2s forwards; }
-      .curve .base { stroke: var(--rule); stroke-width: 1; }
-      @keyframes draw { to { stroke-dashoffset: 0; } }
-      @keyframes fadeIn { to { opacity: 1; } }
-      .dot { position: absolute; width: 11px; height: 11px; margin: -5.5px 0 0 -5.5px; border-radius: 50%; background: var(--paper); border: 2px solid var(--green); opacity: 0; animation: fadeIn .6s ease forwards; }
-      .dot.d1 { animation-delay: .7s; } .dot.d2 { animation-delay: 1.1s; } .dot.d3 { animation-delay: 1.6s; } .dot.d4 { animation-delay: 2.1s; }
-      .dot.dip { width: 13px; height: 13px; margin: -6.5px 0 0 -6.5px; background: var(--gold); border-color: var(--paper); box-shadow: 0 0 0 1px var(--gold); }
-      .dip-note { position: absolute; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; text-align: center; text-decoration: none; opacity: 0; animation: fadeIn .8s ease 1.8s forwards; }
-      .dip-note .lbl { font-family: var(--serif); font-weight: 600; font-size: 14px; letter-spacing: -.03em; color: var(--gold-ink); white-space: nowrap; }
-      .dip-note .sub { font-size: 12px; color: var(--muted); white-space: nowrap; border-bottom: 1px solid transparent; transition: border-color .2s ease, color .2s ease; }
-      .dip-note .stem { width: 1px; height: clamp(28px, 6vw, 60px); margin-top: 6px; background: repeating-linear-gradient(to bottom, var(--gold) 0 3px, transparent 3px 6px); }
-      .dip-note:hover .sub { color: var(--green); border-color: var(--green); }
-      .ages { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--green); }
-      .ages a { display: block; padding: 10px 4px 2px; text-align: center; text-decoration: none; transition: background .25s ease; }
-      .ages a:hover { background: var(--paper-2); }
-      .ages b { display: block; font-family: var(--serif); font-weight: 700; font-size: clamp(16px, 1.6vw, 20px); color: var(--green); letter-spacing: -.03em; }
-      .ages span { display: block; font-size: 12.5px; color: var(--muted); line-height: 1.5; }
-      .curve-cap { display: flex; gap: 10px; margin-top: 10px; font-size: 13px; color: var(--muted); }
-      .curve-cap .no { flex-shrink: 0; font-family: var(--serif); font-weight: 600; color: var(--green); }
-      @media (max-width: 560px) { .ages span { font-size: 11.5px; } .dip-note .sub { display: none; } }
-
-      /* ── 장(챕터) 공통 ── */
-      .chapter { padding-top: clamp(96px, 12vw, 168px); }
-      .ch-open { text-align: center; }
-      .ch-num { font-family: var(--latin); font-weight: 300; font-size: clamp(96px, 13vw, 168px); line-height: .8; color: var(--gold); font-variant-numeric: lining-nums; font-synthesis: none; }
-      .ch-label { margin-top: 18px; font-size: 13px; color: var(--muted); letter-spacing: .02em; }
-      .ch-label .latin { font-style: italic; font-size: 19px; color: var(--gold-ink); margin-right: 6px; }
-      .ch-title { margin-top: 12px; font-family: var(--serif); font-weight: 700; font-size: clamp(30px, 4.6vw, 54px); line-height: 1.28; letter-spacing: -.05em; color: var(--green); text-wrap: balance; }
-      .ornament { display: block; width: 72px; height: 16px; margin: 26px auto 0; }
-      .ornament path { fill: none; stroke: var(--gold); stroke-width: 1.4; stroke-linecap: round; }
-
-      /* 책 지면: 왼쪽 여백 · 본문 · 방주(오른쪽 여백) */
-      .page { margin-top: clamp(40px, 5vw, 64px); }
-      .row { display: grid; grid-template-columns: minmax(0, 1fr); }
-      .row + .row { margin-top: 1.25em; }
-      .row > .side { margin-bottom: 6px; }
-      @media (min-width: 1024px) {
-        .row { grid-template-columns: 170px minmax(0, var(--measure)) 170px; column-gap: 48px; justify-content: center; }
-        .row > .side { grid-column: 1; grid-row: 1; text-align: right; margin-bottom: 0; }
-        .row > .main { grid-column: 2; grid-row: 1; }
-        .row > .note { grid-column: 3; grid-row: 1; }
+      :root {--linen:#f8f4e9;--brick:#9b3f27;--ink:#342d26;--sage:#35473d;--rose:#eccab8;--book:"MaruBuri",serif}
+      body {background:var(--linen);color:var(--ink)}
+      .page {width:min(89%,1540px);margin:auto}
+      header {position:absolute;inset:0 0 auto;z-index:2}
+      .logo,.menu,.action,.group,.launch,.options button,.footer,.balance {display:flex;align-items:center}
+      .menu,.footer,.balance {justify-content:space-between}
+      .menu {min-height:110px}
+      .logo {font:600 25px/1 var(--book);letter-spacing:-.067em;color:var(--brick);gap:10px}
+      .logo svg {width:38px}
+      .group {gap:32px}
+      .group a {padding:12px 0}
+      .group a:hover,footer a:hover {color:var(--brick);text-decoration:underline;text-underline-offset:6px}
+      .print-link {border-bottom:1px solid;color:var(--brick);font-size:16px}
+      .action {display:inline-flex;justify-content:center;gap:32px;padding:15px 24px;border-radius:40px;font-weight:650;background:var(--brick);color:white;min-height:54px}
+      .action svg {width:17px}
+      .action:hover {background:#792f1b}
+      .intro {min-height:100svh;display:grid;align-items:center;padding:130px 0 76px;overflow:hidden}
+      .launch {justify-content:space-between;position:relative}
+      .lead {width:29%;z-index:1}
+      .book {font:400 clamp(28px,3vw,56px)/1.2 "Instrument Serif",serif;color:var(--brick);letter-spacing:-.01em}
+      h1,h2,h3 {font-family:var(--book);font-weight:400;line-height:1.35;letter-spacing:-.052em}
+      h1 {font-size:clamp(42px,4.65vw,84px);margin:28px 0 34px;line-height:1.26}
+      h1 span {position:relative;color:var(--brick)}
+      h1 svg {position:absolute;bottom:-.11em;left:0;width:100%}
+      .lead p {font-size:clamp(16px,1.25vw,22px);line-height:1.8}
+      .cover {width:40%;position:relative}
+      .arch {overflow:hidden;position:relative;aspect-ratio:.78;border-radius:50% 50% 48% 48% / 40% 40% 40% 40%}
+      .arch img {width:100%;height:100%;object-fit:cover;object-position:50% 51%;transition:transform .7s cubic-bezier(.22,1,.36,1)}
+      .arch:hover img {transform:scale(1.025)}
+      .thread {position:absolute;width:139%;max-width:none;left:-21%;top:52%;pointer-events:none}
+      .flower {color:var(--brick);position:absolute;width:28%;right:0;top:0}
+      .select {width:23%;margin-inline:3% 0;z-index:1}
+      .select legend {font:600 clamp(20px,1.7vw,30px)/1.5 var(--book);letter-spacing:-.04em;margin-bottom:20px}
+      fieldset {border:0;padding:0;margin:0;min-width:0}
+      .options button {width:100%;border-top:1px solid #3e392840;gap:16px;font-size:clamp(17px,1.32vw,23px);min-height:68px}
+      .options button:last-child {border-bottom:1px solid #3e392840}
+      .options button:before {content:"";width:16px;height:16px;border:1px solid;border-radius:50%}
+      .options [aria-pressed=true],.options button:hover {color:var(--brick);font-weight:700}
+      .options [aria-pressed=true]:before {background:var(--brick);box-shadow:inset 0 0 0 3.5px var(--linen)}
+      .select .action {margin-top:32px}
+      .section {min-height:100svh;padding:84px 0;display:grid;align-items:center}
+      h2 {font-size:clamp(44px,4.4vw,82px)}
+      .columns {display:grid;grid-template-columns:38% 1fr;gap:10%;align-items:center}
+      .section p {font-size:clamp(17px,1.3vw,23px);line-height:1.85;margin-top:28px}
+      .paper {background:#fffdf6;color:var(--ink);padding:clamp(24px,4vw,68px);border-radius:3px;box-shadow:0 23px 42px #10190f20}
+      #planner {background:var(--sage);color:var(--linen)}
+      #planner .book {color:var(--rose);margin-bottom:24px}
+      .paper h3 {font-size:clamp(24px,2.1vw,38px)}
+      .balance {gap:12px;padding-bottom:20px;border-bottom:1px solid var(--ink)}
+      .balance output {font-weight:650;color:var(--brick)}
+      .paper label {cursor:pointer;display:flex;align-items:start;gap:16px;padding:20px 0;font-size:clamp(17px,1.3vw,22px);border-bottom:1px solid #342d2636}
+      .paper input {display:block;min-width:21px;height:21px;margin:4px 0 0;accent-color:var(--brick);cursor:pointer}
+      .paper input:checked+span {color:var(--brick);font-weight:650}
+      .paper .action {margin-top:28px}
+      .paper .action:disabled {opacity:.56;cursor:default}
+      .back {display:inline-block;margin-top:34px;padding:12px 0;text-decoration:underline;text-underline-offset:6px}
+      .journey {background:#ede8da}
+      .journey .columns {grid-template-columns:45% 1fr;gap:9%}
+      .journey .scene {height:auto;aspect-ratio:1/1.15;object-fit:cover;object-position:31% 50%;width:100%;border-radius:50% 50% 0 0 / 39% 39% 0 0}
+      .journey h2 {margin:20px 0 40px}
+      .journey .note {font-size:15px}
+      .journey .steps {border-top:1px solid #342d2650;margin-top:20px;padding-top:20px}
+      .steps b {display:block;font-weight:650;color:var(--brick)}
+      .steps span {margin-right:16px;font-size:17px;letter-spacing:.04em}
+      .last {text-align:center}
+      .last .book {margin-bottom:18px}
+      .faq {text-align:left;margin:46px auto;max-width:760px}
+      summary {padding:21px 0;cursor:pointer;display:flex;justify-content:space-between;gap:16px;font-size:clamp(18px,1.45vw,24px);border-top:1px solid #342d2660}
+      summary:after {content:"+";color:var(--brick)}
+      details[open] summary:after {content:"−"}
+      details:last-child {border-bottom:1px solid #342d2660}
+      .faq p {font-size:17px;margin:0 0 24px}
+      .footer {border-top:1px solid #342d2660;gap:20px;flex-wrap:wrap;padding:48px 0 92px;font-size:14px}
+      .footer .logo {margin-right:auto}
+      @media(max-width:1020px){
+        .menu {min-height:86px}
+        .group {display:none}
+        .intro {padding-top:118px}
+        .launch {display:grid;grid-template-columns:1fr 1fr;gap:32px}
+        .lead,.cover,.select {width:100%;margin:0}
+        .select {grid-column:1/-1;text-align:center}
+        .thread {width:126%;left:-21%}
+        .options {display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid #3e392840}
+        .options button {justify-content:center}
+        .options button:last-child {border-bottom:none}
+        .select .action {margin-top:22px}
+        .section {min-height:unset;padding:88px 0}
+        .columns,.journey .columns {grid-template-columns:1fr;gap:40px}
+        .journey .scene {height:auto;aspect-ratio:1.3;object-position:35% 34%;border-radius:50% 50% 0 0 / 50% 50% 0 0}
       }
-      .prose p, .prose-p { font-family: var(--serif); font-size: clamp(16.5px, 1.3vw, 18px); line-height: 1.95; letter-spacing: -.018em; color: var(--ink); }
-      .dropcap::first-letter { float: left; font-family: var(--serif); font-weight: 700; font-size: 3.4em; line-height: 1; margin: .08em .12em 0 0; color: var(--green); }
-      sup.n { font-family: var(--latin); font-weight: 600; font-size: .78em; line-height: 0; color: var(--gold-ink); margin-left: 2px; font-synthesis: none; }
-      .note { margin-top: 12px; padding: 2px 0 2px 12px; border-left: 2px solid var(--gold); font-size: 13px; line-height: 1.7; color: var(--muted); }
-      .note .n { font-family: var(--latin); font-weight: 600; font-size: 15px; color: var(--gold-ink); margin-right: 4px; font-synthesis: none; }
-      @media (min-width: 1024px) { .note { margin-top: 8px; padding: 0 0 0 14px; border-left: 1px solid var(--rule); font-size: 12.5px; } }
-
-      .epigraph { padding: 26px 0 28px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-family: var(--serif); font-weight: 500; font-size: clamp(19px, 2.1vw, 25px); line-height: 1.8; letter-spacing: -.035em; color: var(--green); }
-      .epigraph::before { content: '\201C'; display: block; height: .5em; font-family: var(--latin); font-size: 2.6em; line-height: .9; color: var(--gold); }
-      .epigraph .voice { display: block; margin-top: 10px; color: var(--gold-ink); font-weight: 600; }
-      .closing { margin-top: 2em; padding-top: 22px; border-top: 1px solid var(--rule); font-family: var(--serif); font-weight: 600; font-size: clamp(18.5px, 1.8vw, 22px); line-height: 1.75; letter-spacing: -.035em; color: var(--green); }
-
-      /* 약속(간주) */
-      .vows-wrap { margin-top: clamp(64px, 8vw, 104px); }
-      .vows-h { text-align: center; font-family: var(--serif); font-weight: 700; font-size: clamp(22px, 2.6vw, 32px); letter-spacing: -.045em; color: var(--green); }
-      .vows-h small { display: block; margin-bottom: 8px; font-family: var(--sans); font-weight: 600; font-size: 12.5px; letter-spacing: .08em; color: var(--gold-ink); }
-      .vows { display: grid; margin-top: 30px; border-top: 1px solid var(--green); border-bottom: 1px solid var(--rule); }
-      .vow { padding: 24px 0 26px; }
-      .vow + .vow { border-top: 1px solid var(--rule); }
-      .vow .n { font-family: var(--serif); font-size: 14px; font-weight: 600; letter-spacing: .06em; color: var(--gold-ink); }
-      .vow h4 { margin-top: 8px; font-family: var(--serif); font-weight: 700; font-size: 22px; letter-spacing: -.04em; color: var(--green); }
-      .vow p { margin-top: 10px; font-size: 15px; line-height: 1.85; color: var(--muted); }
-      @media (min-width: 900px) {
-        .vows { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-        .vow { padding: 28px 30px 32px; }
-        .vow:first-child { padding-left: 0; }
-        .vow:last-child { padding-right: 0; }
-        .vow + .vow { border-top: 0; border-left: 1px solid var(--rule); }
+      @media(max-width:610px){
+        .menu {min-height:76px}
+        .logo {font-size:21px;gap:7px}
+        .logo svg {width:30px}
+        .print-link {font-size:14px}
+        .intro {padding:100px 0 54px}
+        .launch {display:flex;flex-direction:column;gap:26px}
+        .lead {text-align:center}
+        .lead .book,.lead p {display:none}
+        h1 {font-size:10.3vw;margin:0;line-height:1.26}
+        h1 .mobile {display:none}
+        .cover {width:68%;max-width:280px}
+        .arch {aspect-ratio:.88}
+        .thread {width:150%;left:-24%;top:50%}
+        .flower {width:32%;right:-12%}
+        .select legend {font-size:18px;text-align:center;margin-bottom:14px;width:100%}
+        .options button {font-size:clamp(13px,3.6vw,18px);gap:6px;min-height:52px}
+        .options button:before {width:12px;height:12px}
+        .options [aria-pressed=true]:before {box-shadow:inset 0 0 0 2.5px var(--linen)}
+        .action {min-height:48px;padding:12px 20px;gap:20px;font-size:15px}
+        h2 {font-size:9vw}
+        .paper label {font-size:16px;gap:12px}
+        .paper input {margin-top:2px}
+        .paper h3 {font-size:22px}
+        .footer .logo {flex-basis:100%}
       }
-
-      /* 2장 · 계절 */
-      .season { padding-top: 26px; border-top: 1px solid var(--rule); }
-      .row.season + .row.season { margin-top: 28px; }
-      .season .age { font-family: var(--serif); font-weight: 700; font-size: clamp(30px, 3vw, 40px); line-height: 1; letter-spacing: -.04em; color: var(--gold-ink); }
-      .season h3 { font-family: var(--serif); font-weight: 700; font-size: clamp(20px, 1.9vw, 24px); line-height: 1.4; letter-spacing: -.04em; color: var(--green); }
-      .season .prose-p { margin-top: 8px; }
-      .tags { display: flex; flex-wrap: wrap; margin-top: 12px; font-size: 13.5px; font-weight: 600; color: var(--green-2); }
-      .tags li + li::before { content: '·'; margin: 0 9px; color: var(--gold); }
-      @media (min-width: 1024px) { .season { border-top: 0; padding-top: 0; } .season .main { padding-top: 22px; border-top: 1px solid var(--rule); } .season .side { padding-top: 20px; } .season .note { margin-top: 30px; } }
-
-      /* 숫자 지면 */
-      .numbers { margin-top: clamp(80px, 10vw, 128px); border-top: 3px double var(--green); border-bottom: 1px solid var(--rule); }
-      .numbers-h { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding: 12px 0; border-bottom: 1px solid var(--rule); font-size: 13px; font-weight: 700; color: var(--green); }
-      .numbers-h .chip { margin-left: 0; }
-      .numbers dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .numbers dl > div { padding: 20px 0 22px; }
-      .numbers dl > div:nth-child(even) { padding-left: 18px; border-left: 1px solid var(--rule); }
-      .numbers dl > div:nth-child(-n+2) { border-bottom: 1px solid var(--rule); }
-      .numbers dd { font-family: var(--latin); font-weight: 500; font-size: clamp(48px, 5.6vw, 72px); line-height: 1; color: var(--green); font-variant-numeric: lining-nums; font-synthesis: none; }
-      .numbers dd small { margin-left: 4px; font-family: var(--sans); font-weight: 600; font-size: 14px; color: var(--gold-ink); }
-      .numbers dt { margin-top: 8px; font-size: 13px; color: var(--muted); }
-      .numbers dl > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
-      @media (min-width: 768px) {
-        .numbers dl { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-        .numbers dl > div { padding: 26px 24px 28px; border-left: 1px solid var(--rule); border-bottom: 0 !important; }
-        .numbers dl > div:first-child { padding-left: 0; border-left: 0; }
+      @media print {
+        header,.skip,.intro,.journey,.last,footer,.fab-back,.back,.paper button,#planner .columns>div:first-child,.paper label:has(input:not(:checked)),#cc-ad-choice {display:none!important}
+        #planner,.columns,.paper {display:block;background:white;box-shadow:none;color:black;padding:0}
+        .paper {padding-top:3cm}
+        .paper::before {content:"온재무설계  /  보험 상담 질문지";display:block;margin-bottom:48px}
       }
-
-      /* 3장 · 동행 */
-      .acts .row + .row { margin-top: 44px; }
-      .act-k { font-family: var(--latin); font-style: italic; font-weight: 500; font-size: 22px; line-height: 1; color: var(--gold-ink); font-synthesis: none; }
-      .act h3 { font-family: var(--serif); font-weight: 700; font-size: clamp(21px, 2vw, 25px); line-height: 1.4; letter-spacing: -.04em; color: var(--green); }
-      .act .prose-p { margin-top: 10px; }
-      .claim-steps { counter-reset: st; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 16px; font-size: 13.5px; font-weight: 600; color: var(--green); }
-      .claim-steps li { counter-increment: st; position: relative; display: flex; align-items: baseline; gap: 8px; padding: 7px 12px; border: 1px solid var(--rule); background: var(--card); border-radius: 2px; white-space: nowrap; }
-      .claim-steps li::before { content: counter(st); font-family: var(--latin); font-weight: 600; font-size: 16px; line-height: 1; color: var(--gold-ink); font-synthesis: none; }
-      @media (min-width: 640px) {
-        .claim-steps { display: flex; flex-wrap: wrap; gap: 8px 0; }
-        .claim-steps li + li { margin-left: 30px; }
-        .claim-steps li + li::after { content: ''; position: absolute; left: -24px; top: 50%; width: 18px; height: 1px; background: var(--gold); }
-      }
-
-      /* 고객의 편지 */
-      .letters { margin-top: clamp(96px, 12vw, 168px); padding: clamp(64px, 8vw, 104px) 0; background: var(--paper-2); }
-      .letters-grid { display: grid; gap: 20px; margin-top: clamp(36px, 4vw, 52px); }
-      .letter { position: relative; display: flex; flex-direction: column; padding: 28px 28px 24px; background: var(--card); border: 1px solid var(--rule); box-shadow: 0 18px 36px -30px rgba(29, 51, 41, .35); }
-      .letter .tag { align-self: flex-start; margin-left: 0; }
-      .letter blockquote { margin-top: 16px; font-family: var(--serif); font-size: 16px; line-height: 34px; letter-spacing: -.02em; color: var(--ink); background-image: repeating-linear-gradient(to bottom, transparent 0, transparent 33px, rgba(176, 141, 69, .28) 33px, rgba(176, 141, 69, .28) 34px); }
-      .letter .from { margin-top: auto; padding-top: 18px; font-size: 13px; color: var(--muted); }
-      @media (min-width: 900px) { .letters-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gutter); } }
-
-      /* 부록 · FAQ */
-      .faq-list { max-width: 760px; margin: clamp(32px, 4vw, 48px) auto 0; border-top: 1px solid var(--green); }
-      details.faq { border-bottom: 1px solid var(--rule); }
-      details.faq summary { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 20px 2px; cursor: pointer; list-style: none; font-family: var(--serif); font-weight: 600; font-size: clamp(17px, 1.6vw, 19px); letter-spacing: -.03em; color: var(--green); }
-      details.faq summary::-webkit-details-marker { display: none; }
-      details.faq summary .ic { position: relative; flex-shrink: 0; width: 14px; height: 14px; }
-      details.faq summary .ic::before, details.faq summary .ic::after { content: ''; position: absolute; left: 0; top: 6.5px; width: 14px; height: 1.5px; background: var(--gold-ink); transition: transform .3s var(--ease); }
-      details.faq summary .ic::after { transform: rotate(90deg); }
-      details.faq[open] summary .ic::after { transform: rotate(0deg); }
-      details.faq summary:hover { color: var(--green-2); }
-      details.faq .a { padding: 0 2px 22px; font-size: 15.5px; line-height: 1.85; color: var(--muted); }
-
-      /* 에필로그 · 상담 */
-      .epi-grid { display: grid; gap: 40px; margin-top: clamp(36px, 5vw, 60px); }
-      .epi-text .prose-p + .prose-p { margin-top: 1em; }
-      .contact-dl { margin-top: 28px; border-top: 1px solid var(--green); }
-      .contact-dl > div { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 10px; padding: 12px 0; border-bottom: 1px solid var(--rule); font-size: 15px; }
-      .contact-dl dt { font-size: 12.5px; font-weight: 700; color: var(--muted); padding-top: 2px; }
-      .contact-dl .tel { font-family: var(--latin); font-weight: 600; font-size: 24px; line-height: 1.1; color: var(--green); text-decoration: none; font-variant-numeric: lining-nums; font-synthesis: none; }
-      .form-card { background: var(--card); border: 1px solid var(--rule); border-top: 3px solid var(--green); padding: clamp(22px, 3.2vw, 40px); }
-      .form-card h3 { font-family: var(--serif); font-weight: 700; font-size: clamp(22px, 2.2vw, 27px); letter-spacing: -.045em; color: var(--green); }
-      .form-card .lede { margin-top: 6px; font-size: 14px; color: var(--muted); }
-      .fields { display: grid; gap: 16px; margin-top: 22px; }
-      .half { display: grid; gap: 16px; }
-      @media (min-width: 560px) { .half { grid-template-columns: 1fr 1fr; } }
-      .fld label { display: block; margin-bottom: 7px; font-size: 13.5px; font-weight: 650; color: var(--ink); }
-      .fld label .req { color: var(--gold-ink); margin-left: 2px; }
-      .fld label .opt { font-weight: 400; color: var(--muted); }
-      .field { display: block; width: 100%; min-height: 50px; padding: 12px 14px; border: 1px solid var(--field-line); border-radius: 2px; background: #fff; font: inherit; font-size: 16px; line-height: 1.5; color: var(--ink); transition: border-color .2s ease, box-shadow .2s ease; }
-      .field::placeholder { color: #87908b; }
-      .field:hover { border-color: #ab9f88; }
-      .field:focus { outline: none; border-color: var(--green); box-shadow: 0 0 0 3px rgba(176, 141, 69, .32); }
-      select.field { appearance: none; -webkit-appearance: none; padding-right: 42px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%231f3a30' stroke-width='1.4'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 16px center; }
-      textarea.field { min-height: 116px; resize: vertical; }
-      .consent { display: flex; align-items: flex-start; gap: 10px; font-size: 13px; line-height: 1.6; color: var(--muted); cursor: pointer; }
-      .consent input { flex-shrink: 0; width: 18px; height: 18px; margin-top: 1px; accent-color: var(--green); }
-      .form-card .btn { width: 100%; }
-      .form-status { padding: 12px 14px; border-left: 3px solid var(--gold); background: var(--paper-2); font-size: 14px; font-weight: 600; color: var(--green); }
-      .form-status:empty { display: none; }
-      .form-fine { font-size: 12.5px; color: var(--muted); text-align: center; }
-      @media (min-width: 960px) {
-        .epi-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); align-items: start; }
-        .epi-text { grid-column: 1 / span 5; }
-        .form-card { grid-column: 7 / -1; }
-      }
-
-      /* 판권면(푸터) */
-      .colophon { margin-top: clamp(96px, 12vw, 160px); padding: clamp(56px, 7vw, 80px) 0 clamp(64px, 8vw, 96px); background: var(--paper-2); border-top: 3px double var(--green); text-align: center; }
-      .colophon .t { font-family: var(--serif); font-weight: 800; font-size: clamp(24px, 3vw, 32px); letter-spacing: -.05em; color: var(--green); }
-      .colophon .s { margin-top: 4px; font-family: var(--serif); font-size: 15px; color: var(--muted); }
-      .colophon .orn { display: block; width: 64px; height: 14px; margin: 22px auto; }
-      .colophon .orn path { fill: none; stroke: var(--gold); stroke-width: 1.4; stroke-linecap: round; }
-      .colophon .lines { max-width: 640px; margin-inline: auto; font-size: 13px; line-height: 1.8; color: var(--muted); }
-      .colophon .lines p + p { margin-top: 8px; }
-      .colophon .lines .warn { padding-top: 12px; border-top: 1px solid var(--rule); }
-
-      @media (prefers-reduced-motion: reduce) {
-        .curve .life { animation: none; stroke-dashoffset: 0; }
-        .curve .beside, .curve .area, .dot, .dip-note { animation: none; opacity: 1; }
-      }
+      @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
     </style>
-    <meta name="theme-color" content="#122320" />
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "WebPage",
-      "@id": "https://noahhomepage.co.kr/templates/insurance#webpage",
+      "name": "온재무설계 — 우리 집 보험, 어디부터 볼까요?",
       "url": "https://noahhomepage.co.kr/templates/insurance",
-      "name": "온재무설계 한지원 — 인생의 굽이마다, 곁에 있겠습니다",
-      "description": "NOAH 노아홈페이지의 보험·재무설계 홈페이지 디자인 시안입니다. 업체명·연락처·수치는 가상의 예시입니다.",
+      "description": "독립, 결혼, 은퇴 등 생활의 변화에 맞춰 보험 상담에서 물어볼 질문을 고르고 나만의 질문지를 만듭니다.",
       "inLanguage": "ko-KR",
-      "isPartOf": {
-        "@id": "https://noahhomepage.co.kr/#website"
-      },
-      "publisher": {
-        "@id": "https://noahhomepage.co.kr/#org"
-      }
+      "image": "https://noahhomepage.co.kr/assets/images/previews/insurance-desktop.webp?v=240e9794"
     }
     </script>
   </head>
-  <body>
-    <a href="/" class="fab-back" aria-label="쇼룸으로 돌아가기"><span class="arrow">←</span> 쇼룸</a>
-    <a href="#main" class="skip-link">본문 바로가기</a>
-
-    <header class="top" id="top-bar">
-      <div class="top-in">
-        <a href="#prologue" class="brand" aria-label="온재무설계 한지원 — 처음으로">
-          <svg viewBox="0 0 26 14" aria-hidden="true"><path d="M1 11 C5 11 7 3 11 3 S16 12 19 11 S23 5 25 6" fill="none" stroke="#b08d45" stroke-width="1.6" stroke-linecap="round"/></svg>
-          <span class="brand-name">온재무설계</span><span class="brand-sub">한지원</span>
-        </a>
-        <a href="#epilogue" class="btn btn-ink btn-sm">상담 예약</a>
-        <div class="read-line" id="read-line" aria-hidden="true"></div>
+  <body id="top">
+    <a class="skip" href="#main">본문으로 건너뛰기</a>
+    <header>
+      <div class="page menu">
+        <a class="logo" href="#top"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="20" cy="13" r="10"/><circle cx="13" cy="25" r="10"/><circle cx="27" cy="25" r="10"/></svg>온재무설계</a>
+        <nav class="group" aria-label="상담 준비"><a href="#planner">나의 질문지</a><a href="#journey">상담 과정</a><a href="#faq">자주 묻는 질문</a></nav>
+        <a class="print-link" href="#planner">질문지 만들기 ↘</a>
       </div>
-      <nav class="chap-nav" aria-label="이야기 차례">
-        <a class="wide" href="#prologue">프롤로그</a>
-        <a href="#ch1">1장 만남</a>
-        <a href="#ch2">2장 설계</a>
-        <a href="#ch3">3장 동행</a>
-        <a href="#letters">고객의 편지</a>
-      </nav>
     </header>
-
     <main id="main">
-
-      <!-- ═══════════ 프롤로그 ═══════════ -->
-      <section class="wrap hero" id="prologue" aria-labelledby="hero-title">
-        <div class="hero-grid">
-          <div class="hero-head">
-            <p class="kicker"><span class="latin">Prologue</span><span>프롤로그 — 보험설계사 한지원의 13년</span></p>
-            <h1 id="hero-title">
-              <span class="ln">인생은 곡선입니다.</span>
-              <span class="ln">오르막이 있고,</span>
-              <span class="ln"><span class="hl">예고 없는 내리막</span>이 있죠.</span>
-            </h1>
+      <section class="intro" id="prologue">
+        <div class="page launch">
+          <div class="lead" data-enter>
+            <div class="book">Life &amp; Care</div>
+            <h1>우리 집 보험,<br>어디부터<br class="mobile"> <span>볼까요?<svg viewBox="0 0 240 16" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M1 13Q97 -4 238 6Q100 4 44 13"/></svg></span></h1>
+            <p>생활이 달라진 순간을 골라 보세요.<br>상담에서 함께 살필 질문을 모아 드립니다.</p>
           </div>
-          <p class="standfirst hero-stand">13년 동안 731가정의 곡선 옆에 서 있었습니다. 이것은 상품 안내서가 아니라, 그 시간들의 이야기입니다.<span class="chip">예시 수치</span></p>
-          <div class="hero-act">
-            <ul class="services" aria-label="하는 일">
-              <li>생애주기별 보장 설계</li>
-              <li>보험금 청구 동행</li>
-              <li>연 2회 정기 점검</li>
-            </ul>
-            <div class="cta-row">
-              <a href="#ch1" class="btn btn-ink">이야기 읽기 <span class="arr down" aria-hidden="true">↓</span></a>
-              <a href="#epilogue" class="btn btn-line">바로 상담 예약</a>
-            </div>
+          <div class="cover" data-enter style="animation-delay:.1s">
+            <div class="arch"><img id="moment" src="/assets/images/editions/on-together.webp" alt="이삿짐을 풀다 마주 앉아 식사하는 두 사람" fetchpriority="high"></div>
+            <svg class="thread" viewBox="0 0 660 226" fill="none" stroke="#ce744d" stroke-width="2.3" aria-hidden="true">
+              <path d="M14 170C23 97 94 134 102 167C116 223 32 204 70 152C107 97 264 227 431 164C600 99 538 -2 505 47C455 124 607 202 651 153"/>
+              <circle cx="14" cy="170" r="5" fill="#ce744d"/><circle cx="651" cy="153" r="5" fill="#ce744d"/>
+            </svg>
+            <svg class="flower" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <ellipse cx="60" cy="32" rx="10" ry="27" transform="rotate(0 60 60)"/><ellipse cx="60" cy="32" rx="10" ry="27" transform="rotate(36 60 60)"/><ellipse cx="60" cy="32" rx="10" ry="27" transform="rotate(72 60 60)"/><ellipse cx="60" cy="32" rx="10" ry="27" transform="rotate(108 60 60)"/><ellipse cx="60" cy="32" rx="10" ry="27" transform="rotate(144 60 60)"/><ellipse cx="60" cy="32" rx="10" ry="27" transform="rotate(180 60 60)"/><ellipse cx="60" cy="32" rx="10" ry="27" transform="rotate(216 60 60)"/><ellipse cx="60" cy="32" rx="10" ry="27" transform="rotate(252 60 60)"/><ellipse cx="60" cy="32" rx="10" ry="27" transform="rotate(288 60 60)"/><ellipse cx="60" cy="32" rx="10" ry="27" transform="rotate(324 60 60)"/><circle cx="60" cy="60" r="10" fill="#e5b199"/>
+            </svg>
           </div>
-          <figure class="curve-fig">
-            <div class="curve">
-              <svg viewBox="0 0 1200 250" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-                <line class="base" x1="0" y1="249.5" x2="1200" y2="249.5" vector-effect="non-scaling-stroke" />
-                <path class="area" d="M0,206 C32,199 75,190 150,170 C225,150 350,81 450,84 C550,87 650,188 750,190 C850,192 975,108 1050,96 C1125,84 1168,112 1200,116 L1200,250 L0,250 Z" />
-                <path class="beside" d="M0,232 C32,225 75,216 150,196 C225,176 350,107 450,110 C550,113 650,214 750,216 C850,218 975,134 1050,122 C1125,110 1168,138 1200,142" vector-effect="non-scaling-stroke" />
-                <path class="life" pathLength="1" d="M0,206 C32,199 75,190 150,170 C225,150 350,81 450,84 C550,87 650,188 750,190 C850,192 975,108 1050,96 C1125,84 1168,112 1200,116" vector-effect="non-scaling-stroke" />
-              </svg>
-              <span class="dot d1" style="left:12.5%; top:68%" aria-hidden="true"></span>
-              <span class="dot d2" style="left:37.5%; top:33.6%" aria-hidden="true"></span>
-              <span class="dot d3 dip" style="left:62.5%; top:76%" aria-hidden="true"></span>
-              <span class="dot d4" style="left:87.5%; top:38.4%" aria-hidden="true"></span>
-              <a class="dip-note" href="#ch1" style="left:62.5%; bottom:calc(24% + 12px)">
-                <span class="lbl">예고 없는 내리막</span>
-                <span class="sub">1장 · 새벽 두 시의 전화</span>
-                <span class="stem" aria-hidden="true"></span>
-              </a>
-            </div>
-            <ol class="ages" aria-label="인생의 네 계절">
-              <li><a href="#s20"><b>20대</b><span>첫 월급의 계절</span></a></li>
-              <li><a href="#s30"><b>30대</b><span>가족이 생기는 계절</span></a></li>
-              <li><a href="#s40"><b>40대</b><span>책임이 무거운 계절</span></a></li>
-              <li><a href="#s50"><b>50대+</b><span>거두는 계절</span></a></li>
-            </ol>
-            <figcaption class="curve-cap"><span class="no">그림 1</span><span>인생 곡선. 실선은 삶의 굴곡, 그 아래 점선은 곁을 지키는 설계입니다.</span></figcaption>
-          </figure>
-          <nav class="contents" aria-label="차례">
-            <p class="contents-h"><span>차례</span><span class="latin">Contents</span></p>
-            <a href="#ch1"><span class="k">1장 만남</span><span class="t">새벽 두 시의 전화</span><span class="go" aria-hidden="true">→</span></a>
-            <a href="#ch2"><span class="k">2장 설계</span><span class="t">인생의 계절마다</span><span class="go" aria-hidden="true">→</span></a>
-            <a href="#ch3"><span class="k">3장 동행</span><span class="t">가입 이후가 진짜 시작</span><span class="go" aria-hidden="true">→</span></a>
-            <a href="#letters"><span class="k">편지</span><span class="t">고객의 편지</span><span class="go" aria-hidden="true">→</span></a>
-            <a href="#epilogue"><span class="k">에필로그</span><span class="t">상담 예약</span><span class="go" aria-hidden="true">→</span></a>
-          </nav>
+          <div class="select">
+            <fieldset>
+              <legend>어떤 변화가 있었나요?</legend>
+              <div class="options">
+                <button aria-pressed="false">첫 독립</button>
+                <button aria-pressed="true">결혼과 동거</button>
+                <button aria-pressed="false">은퇴 준비</button>
+              </div>
+            </fieldset>
+            <a class="action" href="#planner">질문 살펴보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a>
+          </div>
         </div>
       </section>
-
-      <!-- ═══════════ 1장 · 만남 ═══════════ -->
-      <section class="wrap chapter" id="ch1" aria-labelledby="ch1-title">
-        <header class="ch-open reveal">
-          <p class="ch-num" aria-hidden="true">1</p>
-          <p class="ch-label"><span class="latin">Chapter One</span>1장 · 만남</p>
-          <h2 class="ch-title" id="ch1-title">새벽 두 시의 전화</h2>
-          <svg class="ornament" viewBox="0 0 72 16" aria-hidden="true"><path d="M2 12 C12 12 16 4 26 4 S40 14 48 12 S62 5 70 6" /></svg>
-        </header>
-
+      <section class="section" id="planner">
+        <div class="page columns">
+          <div>
+            <div class="book">Your notes</div>
+            <h2 data-reveal><span>물어보고</span> <span>싶었던</span><br><span>이야기만</span> <span>남기세요.</span></h2>
+            <p>상담에서 꺼내고 싶은 질문에 표시해 보세요. 고른 항목만 모아 종이나 PDF로 간직할 수 있습니다.</p>
+            <a class="back" href="#prologue">다른 생활 변화 선택하기 ↑</a>
+          </div>
+          <div class="paper">
+            <div class="balance"><h3 id="topic"></h3><output aria-live="polite" id="count"></output></div>
+            <div id="choices"></div>
+            <button type="button" class="action" id="print">선택한 질문 인쇄하기<svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M4 20 20 4M4 4h16v16"/></svg></button>
+          </div>
+        </div>
+      </section>
+      <section class="section journey" id="journey">
+        <div class="page columns">
+          <img class="scene" src="/assets/column-photos/consultation-1200.webp" alt="상담 테이블에서 서로 이야기를 나누는 모습" width="1200" height="675" loading="lazy">
+          <div>
+            <div class="book">The conversation</div>
+            <h2>상담은 질문지 한 장으로<br>시작합니다.</h2>
+            <p class="steps"><b><span>01</span>달라진 생활 이야기</b>고른 질문을 보며 지금 가장 궁금한 점부터 듣습니다.</p>
+            <p class="steps"><b><span>02</span>함께 펼쳐 보는 증권</b>어디에서 답을 찾을지 표시하고 낯선 용어를 풀어 읽습니다.</p>
+            <p class="steps"><b><span>03</span>남은 질문 정리</b>확인한 내용과 보험사에 더 물어볼 항목을 나눠 적습니다.</p>
+            <p class="note">온재무설계 · 한지원 설계사의 상담 과정 예시입니다.</p>
+          </div>
+        </div>
+      </section>
+      <section class="section last" id="faq">
         <div class="page">
-          <div class="row reveal">
-            <div class="main">
-              <blockquote class="epigraph">
-                <p>2019년 겨울, 새벽 두 시에 전화가 왔습니다.<br />7년 전 암보험 하나 들어두셨던 사장님이었어요.</p>
-                <span class="voice">“지원 씨, 나 검사 결과가 안 좋대.”</span>
-              </blockquote>
-            </div>
+          <div class="book">Before we talk</div>
+          <h2>질문지를 준비할 때</h2>
+          <div class="faq">
+            <details open><summary>아직 가입한 보험이 없어도 되나요?</summary><p>증권이 없어도 생활 주제에 맞는 질문을 고를 수 있습니다. 내 상황과 거리가 먼 질문은 체크를 해제하세요.</p></details>
+            <details><summary>두 가지 주제로 준비할 수 있나요?</summary><p>주제마다 고른 질문을 따로 유지합니다. 다른 주제로 바꾸기 전에 현재 질문지를 인쇄하거나 PDF로 저장할 수 있습니다.</p></details>
+            <details><summary>내 답변이나 연락처를 보내야 하나요?</summary><p>이 화면은 질문지 체험용입니다. 답변이나 개인정보 입력 없이 이용하며 새로고침하면 선택이 초기화됩니다.</p></details>
+            <details><summary>이곳에서 보험을 추천받을 수 있나요?</summary><p>질문지는 상담을 준비하는 예시입니다. 상품을 추천하거나 가입 신청을 받지 않습니다.</p></details>
           </div>
-          <div class="row reveal" style="margin-top: 2em">
-            <div class="main prose">
-              <p class="dropcap">그날 밤 제가 한 일은 보험 이야기가 아니었습니다. 그냥 들었어요. 한 시간쯤. 그리고 아침이 되자마자 서류 가방을 챙겨 병원으로 갔습니다. 진단서 발급부터 보험금 청구까지, 사장님이 치료에만 집중할 수 있도록 나머지는 제가 뛰었습니다.<sup class="n">1</sup></p>
-            </div>
-            <p class="note"><span class="n">1</span>청구 동행 — 서류 준비부터 지급 확인까지 함께합니다. 3장에 자세히 적었습니다.</p>
-          </div>
-          <div class="row reveal">
-            <div class="main prose">
-              <p>3주 뒤 진단보험금 8천만 원이 입금되었고, 사장님은 가게 문을 닫지 않고 치료를 마쳤습니다. 지금도 그 가게 김치찌개를 먹으러 갑니다.<sup class="n">2</sup></p>
-            </div>
-            <p class="note"><span class="n">2</span>이야기 속 인물·금액·기간은 이해를 돕기 위한 예시입니다.</p>
-          </div>
-          <div class="row reveal">
-            <div class="main">
-              <p class="closing">보험은 종이가 아니라, 이런 새벽에 작동하는 약속이라고 — 저는 그날 다시 배웠습니다.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="vows-wrap">
-          <h3 class="vows-h reveal"><small>약속</small>그래서 세 가지만 약속합니다</h3>
-          <div class="vows">
-            <div class="vow reveal">
-              <p class="n">하나 —</p>
-              <h4>팔지 않겠습니다</h4>
-              <p>수수료가 높은 상품이 아니라, 그 집 가계부에 맞는 상품을 권합니다. 필요 없다면 “지금은 들지 마세요”라고 말씀드립니다. 실제로 상담의 3할은 그렇게 끝납니다.<span class="chip">예시 수치</span></p>
-            </div>
-            <div class="vow reveal">
-              <p class="n">둘 —</p>
-              <h4>설명하겠습니다</h4>
-              <p>약관의 작은 글씨까지, 이해되실 때까지. 서명은 모든 문장을 함께 읽은 다음에 받습니다. “그냥 좋은 걸로 해 줘요”라는 말씀은 정중히 사양합니다.</p>
-            </div>
-            <div class="vow reveal">
-              <p class="n">셋 —</p>
-              <h4>곁에 있겠습니다</h4>
-              <p>가입한 날이 아니라 청구하는 날이 진짜입니다. 보험금 청구는 서류 준비부터 지급 확인까지 제가 동행합니다. 새벽 전화도 받습니다. 진심입니다.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ═══════════ 2장 · 설계 ═══════════ -->
-      <section class="wrap chapter" id="ch2" aria-labelledby="ch2-title">
-        <header class="ch-open reveal">
-          <p class="ch-num" aria-hidden="true">2</p>
-          <p class="ch-label"><span class="latin">Chapter Two</span>2장 · 설계</p>
-          <h2 class="ch-title" id="ch2-title">인생의 계절마다<br />필요한 것이 다릅니다</h2>
-          <svg class="ornament" viewBox="0 0 72 16" aria-hidden="true"><path d="M2 12 C12 12 16 4 26 4 S40 14 48 12 S62 5 70 6" /></svg>
-        </header>
-
-        <div class="page">
-          <div class="row reveal">
-            <div class="main prose">
-              <p class="dropcap">같은 보험이 모두에게 맞을 리 없습니다. 지금 서 있는 계절을 먼저 여쭙고, 그 계절에 꼭 필요한 것부터 준비합니다.<sup class="n">3</sup></p>
-            </div>
-            <p class="note"><span class="n">3</span>프롤로그의 그림 1, 곡선 위 네 점이 아래 네 계절입니다.</p>
-          </div>
-
-          <div class="row season reveal" id="s20" style="margin-top: 48px">
-            <p class="side age">20대</p>
-            <div class="main">
-              <h3>첫 월급의 계절</h3>
-              <p class="prose-p">보험료가 평생 가장 저렴한 시기. 큰 보장보다, 평생 가져갈 뼈대 하나를 싸게 마련해 두는 때입니다. 월 3~5만 원이면 충분합니다.<sup class="n">4</sup></p>
-              <ul class="tags" aria-label="주요 보장"><li>실손의료비</li><li>상해</li><li>운전자</li></ul>
-            </div>
-            <p class="note"><span class="n">4</span>나이·직업·건강 상태에 따라 보험료는 달라집니다. 금액은 예시입니다.</p>
-          </div>
-          <div class="row season reveal" id="s30">
-            <p class="side age">30대</p>
-            <div class="main">
-              <h3>가족이 생기는 계절</h3>
-              <p class="prose-p">내가 아프면 나만의 일이 아니게 되는 때. 사망·진단 보장을 세우고, 아이가 태어나면 태아보험과 어린이보험까지 함께 봅니다.</p>
-              <ul class="tags" aria-label="주요 보장"><li>종신·정기</li><li>3대 진단</li><li>태아·어린이</li></ul>
-            </div>
-          </div>
-          <div class="row season reveal" id="s40">
-            <p class="side age">40대</p>
-            <div class="main">
-              <h3>책임이 가장 무거운 계절</h3>
-              <p class="prose-p">수입은 정점, 위험도 정점. 기존 보험을 전부 꺼내 겹치는 것은 덜어내고 비는 곳을 채웁니다. 리모델링만으로 월 보험료가 줄어드는 경우가 절반입니다.<span class="chip">예시 수치</span></p>
-              <ul class="tags" aria-label="주요 보장"><li>보장 리모델링</li><li>뇌·심혈관</li><li>소득보상</li></ul>
-            </div>
-          </div>
-          <div class="row season reveal" id="s50">
-            <p class="side age">50대+</p>
-            <div class="main">
-              <h3>거두는 계절</h3>
-              <p class="prose-p">이제는 ‘만약’이 아니라 ‘언젠가’를 준비합니다. 간병·치매 보장과 연금 수령 설계, 그리고 자녀에게 부담을 남기지 않는 정리까지.</p>
-              <ul class="tags" aria-label="주요 보장"><li>간병·치매</li><li>연금 설계</li><li>상속 준비</li></ul>
-            </div>
-          </div>
-        </div>
-
-        <section class="numbers reveal" aria-labelledby="numbers-h">
-          <div class="numbers-h"><h3 id="numbers-h">숫자로 남은 13년</h3><span class="chip">예시 수치 · 실제 데이터로 교체</span></div>
-          <dl>
-            <div><dt>한 자리에서</dt><dd><span data-to="13">13</span><small>년</small></dd></div>
-            <div><dt>함께한 가족</dt><dd><span data-to="731">731</span><small>가정</small></dd></div>
-            <div><dt>계약 유지율</dt><dd><span data-to="94">94</span><small>%</small></dd></div>
-            <div><dt>보험금 청구 동행</dt><dd><span data-to="212">212</span><small>건</small></dd></div>
-          </dl>
-        </section>
-      </section>
-
-      <!-- ═══════════ 3장 · 동행 ═══════════ -->
-      <section class="wrap chapter" id="ch3" aria-labelledby="ch3-title">
-        <header class="ch-open reveal">
-          <p class="ch-num" aria-hidden="true">3</p>
-          <p class="ch-label"><span class="latin">Chapter Three</span>3장 · 동행</p>
-          <h2 class="ch-title" id="ch3-title">가입 이후가<br />진짜 시작입니다</h2>
-          <svg class="ornament" viewBox="0 0 72 16" aria-hidden="true"><path d="M2 12 C12 12 16 4 26 4 S40 14 48 12 S62 5 70 6" /></svg>
-        </header>
-
-        <div class="page acts">
-          <div class="row act reveal">
-            <p class="side act-k">i.</p>
-            <div class="main">
-              <h3>연 2회, 먼저 연락드립니다</h3>
-              <p class="prose-p">봄·가을 정기 점검. 이사, 이직, 결혼, 출산 — 삶이 바뀌면 보장도 바뀌어야 하니까요. 바뀐 게 없으면 “그대로 두세요”가 결론입니다.<sup class="n">5</sup></p>
-            </div>
-            <p class="note"><span class="n">5</span>정기 점검은 언제나 무료입니다.</p>
-          </div>
-          <div class="row act reveal">
-            <p class="side act-k">ii.</p>
-            <div class="main">
-              <h3>청구는 제가 뜁니다</h3>
-              <ol class="claim-steps" aria-label="보험금 청구 동행 순서">
-                <li>서류 목록 정리</li><li>발급 동행</li><li>청구 접수</li><li>지급 확인</li>
-              </ol>
-              <p class="prose-p" style="margin-top: 14px">지난 13년, 212건의 청구에 동행했습니다.<span class="chip">예시 수치</span> 병원에 계시면 병원으로 갑니다.</p>
-            </div>
-          </div>
-          <div class="row act reveal">
-            <p class="side act-k">iii.</p>
-            <div class="main">
-              <h3>가족에게도 같은 자리를</h3>
-              <p class="prose-p">고객의 자녀가 사회에 나오면, 그 첫 보험도 함께 봅니다. 731가정 중 194가정이 2대째 함께하고 있습니다.<span class="chip">예시 수치</span> 저에겐 이 숫자가 제일 자랑스럽습니다.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ═══════════ 고객의 편지 ═══════════ -->
-      <section class="letters" id="letters" aria-labelledby="letters-title">
-        <div class="wrap">
-          <header class="ch-open reveal">
-            <p class="ch-label" style="margin-top: 0"><span class="latin">Letters</span>고객의 편지</p>
-            <h2 class="ch-title" id="letters-title">곡선 옆에서 받은 편지</h2>
-            <p style="margin-top: 12px; font-size: 14px; color: var(--muted)">예시 후기입니다. 실제 운영 시에는 고객 동의를 받은 후기로 바꿔 싣습니다.</p>
-          </header>
-          <div class="letters-grid">
-            <figure class="letter reveal">
-              <span class="chip tag">예시 후기</span>
-              <blockquote>남편 항암 치료 8개월, 서류 한 장 제 손으로 뗀 게 없어요. 지원 씨가 다 해 줬어요. 보험이 아니라 사람을 잘 만난 거였어요.</blockquote>
-              <figcaption class="from">— 8년째 함께한 고객 · 청구 동행</figcaption>
-            </figure>
-            <figure class="letter reveal">
-              <span class="chip tag">예시 후기</span>
-              <blockquote>“이 특약은 빼세요, 아까워요”라고 말하는 설계사는 처음 봤습니다. 월 보험료가 11만 원 줄었는데 보장은 더 촘촘해졌어요.</blockquote>
-              <figcaption class="from">— 보장 리모델링 상담 고객</figcaption>
-            </figure>
-            <figure class="letter reveal">
-              <span class="chip tag">예시 후기</span>
-              <blockquote>아버지 때부터 함께해 온 분께 이제 제 아이 태아보험까지 부탁드렸습니다. 저희 집엔 ‘보험 아줌마’가 아니라 ‘지원 이모’예요.</blockquote>
-              <figcaption class="from">— 2대째 함께하는 고객</figcaption>
-            </figure>
-          </div>
-        </div>
-      </section>
-
-      <!-- ═══════════ 부록 · 자주 묻는 질문 ═══════════ -->
-      <section class="wrap chapter" id="faq" aria-labelledby="faq-title">
-        <header class="ch-open reveal">
-          <p class="ch-label" style="margin-top: 0"><span class="latin">Appendix</span>부록</p>
-          <h2 class="ch-title" id="faq-title">자주 묻는 질문</h2>
-        </header>
-        <div class="faq-list reveal">
-          <details class="faq">
-            <summary>상담하면 꼭 가입해야 하나요?<span class="ic" aria-hidden="true"></span></summary>
-            <div class="a">아니요. “지금은 들지 마세요”로 끝나는 상담도 많습니다. 점검·상담은 모두 무료이고, 가입 권유 전화도 드리지 않습니다. 필요할 때 먼저 연락 주시면 됩니다.</div>
-          </details>
-          <details class="faq">
-            <summary>이미 다른 곳에서 든 보험도 봐 주시나요?<span class="ic" aria-hidden="true"></span></summary>
-            <div class="a">네, 가장 많이 하는 일입니다. 증권만 보내 주시면 겹치는 보장·비는 보장·줄일 수 있는 보험료를 한 장으로 정리해 드립니다. 타사 계약을 해지시키는 상담은 하지 않습니다. 유지가 유리하면 유지가 결론입니다.</div>
-          </details>
-          <details class="faq">
-            <summary>보험금 청구 동행은 정말 무료인가요?<span class="ic" aria-hidden="true"></span></summary>
-            <div class="a">네. 제 고객이라면 청구 규모와 상관없이 서류 준비부터 지급 확인까지 동행합니다. 그게 이 일의 본질이라고 생각합니다.</div>
-          </details>
-          <details class="faq">
-            <summary>상담은 어디서 하나요?<span class="ic" aria-hidden="true"></span></summary>
-            <div class="a">사무실, 자택, 직장 근처 카페, 화상 — 편하신 곳으로 갑니다. 평일 저녁과 주말 오전도 가능합니다.</div>
-          </details>
-          <details class="faq">
-            <summary>어떤 보험사 상품을 다루나요?<span class="ic" aria-hidden="true"></span></summary>
-            <div class="a">법인보험대리점(GA) 소속으로 생명보험·손해보험 주요 보험사 상품을 함께 비교합니다. 한 회사에 묶여 있지 않아서, 비교 결과를 그대로 보여 드릴 수 있습니다.</div>
-          </details>
-        </div>
-      </section>
-
-      <!-- ═══════════ 에필로그 · 상담 ═══════════ -->
-      <section class="wrap chapter" id="epilogue" aria-labelledby="epi-title">
-        <header class="ch-open reveal">
-          <p class="ch-label" style="margin-top: 0"><span class="latin">Epilogue</span>에필로그</p>
-          <h2 class="ch-title" id="epi-title">당신의 곡선은<br />지금 어디쯤인가요.</h2>
-          <svg class="ornament" viewBox="0 0 72 16" aria-hidden="true"><path d="M2 12 C12 12 16 4 26 4 S40 14 48 12 S62 5 70 6" /></svg>
-        </header>
-        <div class="epi-grid">
-          <div class="epi-text reveal">
-            <p class="prose-p">커피 한 잔 시간이면 충분합니다. 지금 갖고 계신 증권만 들고 오세요. 없어도 괜찮습니다.</p>
-            <p class="prose-p">이야기를 듣는 것부터가 설계의 시작이니까요.</p>
-            <dl class="contact-dl">
-              <div><dt>전화</dt><dd><a class="tel" href="tel:01000000000">010-0000-0000</a><br /><span style="font-size:13px;color:var(--muted)">평일 09–20시 · 주말 오전</span></dd></div>
-              <div><dt>이메일</dt><dd>onfp@example.com</dd></div>
-              <div><dt>사무실</dt><dd>서울시 ○○구 ○○로 00, 3층 온재무설계</dd></div>
-              <div><dt>상담 장소</dt><dd>사무실 · 자택 · 직장 근처 · 화상</dd></div>
-            </dl>
-          </div>
-
-          <form class="form-card reveal" id="story-consult" novalidate aria-labelledby="form-title">
-            <h3 id="form-title">상담 신청</h3>
-            <p class="lede">‘뭘 물어야 할지 모르겠어요’도 좋은 시작입니다.</p>
-            <div class="fields">
-              <div class="half">
-                <div class="fld">
-                  <label for="f-name">성함<span class="req" aria-hidden="true">*</span></label>
-                  <input class="field" id="f-name" name="name" required autocomplete="name" placeholder="홍길동" />
-                </div>
-                <div class="fld">
-                  <label for="f-phone">연락처<span class="req" aria-hidden="true">*</span></label>
-                  <input class="field" id="f-phone" name="phone" type="tel" inputmode="tel" required autocomplete="tel" placeholder="010-0000-0000" />
-                </div>
-              </div>
-              <div class="half">
-                <div class="fld">
-                  <label for="f-season">지금 나의 계절 <span class="opt">(선택)</span></label>
-                  <select class="field" id="f-season" name="season">
-                    <option value="">선택해 주세요</option>
-                    <option>20대 — 첫 월급의 계절</option>
-                    <option>30대 — 가족이 생기는 계절</option>
-                    <option>40대 — 책임이 무거운 계절</option>
-                    <option>50대+ — 거두는 계절</option>
-                  </select>
-                </div>
-                <div class="fld">
-                  <label for="f-topic">궁금한 것 <span class="opt">(선택)</span></label>
-                  <select class="field" id="f-topic" name="topic">
-                    <option value="">선택해 주세요</option>
-                    <option>갖고 있는 보험 점검 (리모델링)</option>
-                    <option>새 보험 상담</option>
-                    <option>보험금 청구 도움</option>
-                    <option>연금·노후 설계</option>
-                    <option>그냥 이야기부터</option>
-                  </select>
-                </div>
-              </div>
-              <div class="fld">
-                <label for="f-msg">하고 싶은 이야기 <span class="opt">(선택)</span></label>
-                <textarea class="field" id="f-msg" name="message" rows="4" placeholder="편하게 적어 주세요."></textarea>
-              </div>
-              <label class="consent">
-                <input type="checkbox" name="agree" required />
-                <span><strong style="color:var(--ink)">(필수)</strong> 개인정보 수집·이용에 동의합니다. 상담 목적 외에는 사용하지 않습니다.</span>
-              </label>
-              <button type="submit" class="btn btn-ink">이야기 시작하기 <span class="arr" aria-hidden="true">→</span></button>
-              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-              <p class="form-fine">보통 반나절 안에 연락드립니다.</p>
-            </div>
-          </form>
+          <a class="action" href="#prologue">생활 변화 고르기 ↑</a>
         </div>
       </section>
     </main>
-
-    <footer class="colophon">
-      <div class="wrap">
-        <p class="t">온재무설계 한지원</p>
-        <p class="s">인생의 굽이마다, 곁에 있겠습니다</p>
-        <svg class="orn" viewBox="0 0 64 14" aria-hidden="true"><path d="M2 10 C10 10 14 3 22 3 S35 12 42 10 S55 4 62 5" /></svg>
-        <div class="lines">
-          <p>온재무설계 한지원 · 등록번호 제0000-000호 · ○○금융서비스(주) 소속</p>
-          <p class="warn">보험 계약 전 상품설명서와 약관을 꼭 확인하세요. 기존 계약을 해지하고 새 계약을 맺으면 보험료가 오르거나 보장이 제한될 수 있습니다.</p>
-          <p>본 페이지는 NOAH 레퍼런스 디자인 시안입니다. 업체명·연락처·수치는 가상의 예시입니다.</p>
-        </div>
-      </div>
-    </footer>
-
+    <footer class="page footer"><a href="#top" class="logo">온재무설계</a><a href="/privacy">개인정보처리방침</a><a href="/terms">이용약관</a></footer>
     <script>
-      (() => {
-        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    (()=>{
+      'use strict';
 
-        // 스크롤 리빌
-        const io = new IntersectionObserver((entries) => {
-          entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-        }, { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
-        document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
-
-        // 읽기 진행선
-        const line = document.getElementById('read-line');
-        let ticking = false;
-        const update = () => {
-          const h = document.documentElement;
-          const p = h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight);
-          line.style.transform = 'scaleX(' + Math.min(1, Math.max(0, p)) + ')';
-          ticking = false;
-        };
-        addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
-        update();
-
-        // 현재 장 표시
-        const links = [...document.querySelectorAll('.chap-nav a')];
-        const byId = new Map(links.map((a) => [a.getAttribute('href').slice(1), a]));
-        const spy = new IntersectionObserver((entries) => entries.forEach((e) => {
-          if (!e.isIntersecting) return;
-          links.forEach((l) => l.removeAttribute('aria-current'));
-          const a = byId.get(e.target.id);
-          if (a) a.setAttribute('aria-current', 'true');
-        }), { rootMargin: '-45% 0px -50% 0px' });
-        ['prologue', 'ch1', 'ch2', 'ch3', 'letters', 'faq', 'epilogue'].forEach((id) => { const s = document.getElementById(id); if (s) spy.observe(s); });
-
-        // 숫자 — 화면에 들어오면 한 번 세기
-        if (!reduce) {
-          const cio = new IntersectionObserver((entries) => entries.forEach((e) => {
-            if (!e.isIntersecting) return;
-            cio.unobserve(e.target);
-            const to = +e.target.dataset.to;
-            const t0 = performance.now();
-            const tick = (t) => {
-              const p = Math.min((t - t0) / 1400, 1);
-              e.target.textContent = Math.round(to * (1 - Math.pow(1 - p, 3)));
-              if (p < 1) requestAnimationFrame(tick);
-            };
-            requestAnimationFrame(tick);
-          }), { threshold: 0.5 });
-          document.querySelectorAll('[data-to]').forEach((el) => cio.observe(el));
+      const $ = id=>document.getElementById(id);
+      const options = [...document.querySelectorAll('.options button')];
+      const subjects = [
+        {
+          file:'on-first',alt:'이사한 집 창가에 화분을 놓는 여성',position:'50% 47%',
+          questions:['제 이름으로 가입한 보험은 어떻게 찾나요?','보험료를 내는 사람과 보장받는 사람은 어디에 적혀 있나요?','이사 후 연락처와 우편물 주소는 어디서 바꾸나요?','혼자 보험금을 청구하려면 무엇부터 확인하나요?']
+        },
+        {
+          file:'on-together',alt:'이삿짐을 풀다 마주 앉아 식사하는 두 사람',position:'50% 51%',
+          questions:['두 사람이 각자 내는 보험료를 한눈에 정리할 수 있나요?','서로 어떤 상황에서 보장받는지 어디서 확인하나요?','가족 관계가 바뀌면 보험사에 무엇을 물어봐야 하나요?','둘 중 한 사람이 대신 보험금을 청구할 때 필요한 서류는 뭔가요?']
+        },
+        {
+          file:'on-craft',alt:'작업실에서 나무 그릇을 다듬는 은퇴 준비자',position:'50% 42%',
+          questions:['은퇴 후에도 계속 내는 보험료는 얼마인가요?','납입이 끝나는 날과 보장이 끝나는 날을 어디서 구분하나요?','직장 단체보험은 퇴직 후 어떻게 달라지나요?','다음 갱신 시점과 변경 조건은 어디서 확인하나요?']
         }
-
-        // 상담 신청 — 시안 데모
-        const form = document.getElementById('story-consult');
-        const status = document.getElementById('form-status');
-        form.addEventListener('submit', (e) => {
-          e.preventDefault();
-          if (!form.checkValidity()) { form.reportValidity(); return; }
-          status.textContent = '';
-          requestAnimationFrame(() => { status.textContent = '시안 데모 — 실제로 전송되지 않습니다.'; });
-        });
-      })();
+      ];
+      const selections=subjects.map(()=>new Set([0,1]));
+      function choose(index){
+        const item=subjects[index];
+        const selected=selections[index];
+        $('topic').textContent=options[index].textContent;
+        $('moment').src='/assets/images/editions/'+item.file+'.webp';
+        $('moment').alt=item.alt;
+        $('moment').style.objectPosition=item.position;
+        options.forEach((option,i)=>option.setAttribute('aria-pressed',i===index));
+        function count(){
+          $('count').textContent=selected.size+'개 선택';
+          $('print').disabled=!selected.size;
+          $('print').firstChild.textContent=selected.size?'선택한 질문 인쇄하기':'질문을 골라 주세요';
+        }
+        $('choices').replaceChildren(...item.questions.map((question,i)=>{
+          const row=document.createElement('label');
+          const input=document.createElement('input');
+          const span=document.createElement('span');
+          input.type='checkbox';
+          input.checked=selected.has(i);
+          input.onchange=()=>{
+            if(input.checked) selected.add(i); else selected.delete(i);
+            count();
+          };
+          span.textContent=question;
+          row.append(input,span);
+          return row;
+        }));
+        count();
+      }
+      options.forEach((option,i)=>option.onclick=()=>choose(i));
+      $('print').onclick=()=>window.print();
+      choose(1);
+      if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const reveal = new IntersectionObserver(([entry], observer) => {
+          if (!entry.isIntersecting) return;
+          observer.disconnect();
+          entry.target.querySelectorAll('span').forEach((word, i) => {
+            word.animate([{opacity: .32}, {opacity: 1}], {
+              duration: 550, delay: i * 85, fill: 'backwards', easing: 'cubic-bezier(.22,1,.36,1)'
+            });
+          });
+        }, {rootMargin: '0px 0px -8% 0px'});
+        reveal.observe(document.querySelector('[data-reveal]'));
+      }
+    })();
     </script>
   </body>
 </html>
