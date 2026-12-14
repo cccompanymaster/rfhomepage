@@ -981,6 +981,18 @@
       "kw": "홈페이지 결제",
       "slug": "homepage-card-payment",
       "cluster": "guide"
+    },
+    {
+      "n": 162,
+      "kw": "홈페이지 해킹",
+      "slug": "website-hacked-response",
+      "cluster": "ops"
+    },
+    {
+      "n": 163,
+      "kw": "도메인 이메일",
+      "slug": "domain-email-setup",
+      "cluster": "guide"
     }
   ]
 }

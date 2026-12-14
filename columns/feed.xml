@@ -6,7 +6,23 @@
     <atom:link href="https://noahhomepage.co.kr/columns/feed.xml" rel="self" type="application/rss+xml" />
     <description>홈페이지 제작 비용·업종별 제작·SEO·운영까지 정리한 칼럼</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 13 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>홈페이지가 해킹됐을 때 첫 대응 — 지우기 전에 남기고, 바꾸고, 알리기</title>
+      <link>https://noahhomepage.co.kr/columns/website-hacked-response</link>
+      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/website-hacked-response</guid>
+      <description>홈페이지가 해킹된 것 같을 때 첫 대응 순서를 정리했습니다. 흔적 남기기, 비밀번호와 키 바꾸기, KISA 118 상담·신고, 개인정보 유출 시 72시간 통지·신고, 깨끗한 백업으로 복구, 구글 경고 해제 검토 요청, 다시 당하지 않는 법까지.</description>
+      <category>운영·유지보수</category>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>가게 도메인으로 이메일 만들기 — 받기만 할지, 보내기도 할지부터</title>
+      <link>https://noahhomepage.co.kr/columns/domain-email-setup</link>
+      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/domain-email-setup</guid>
+      <description>info@가게도메인 같은 이메일을 만드는 방법을 정리했습니다. 받기만 전달하는 무료 방법(Cloudflare 이메일 라우팅)과 보내기까지 되는 업무용 메일 서비스의 차이, MX·SPF·DKIM·DMARC 설정, 스팸함에 빠지지 않게 하는 법, 하기 전에 확인할 것까지.</description>
+      <category>제작 가이드</category>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>홈페이지 문의가 안 들어올 때 — 고장, 방문, 검색, 머무름, 망설임 순서로 점검</title>
       <link>https://noahhomepage.co.kr/columns/no-inquiries-checklist</link>
@@ -310,22 +326,6 @@
       <description>네이버 메인·뉴스 같은 화면에 이미지·영상으로 뜨는 성과형 디스플레이 광고(GFA)가 무엇인지, 실시간 입찰과 노출·클릭·재생 과금, 대상 설정, 검색광고와 무엇이 다른지 정리했습니다.</description>
       <category>온라인 마케팅</category>
       <pubDate>Wed, 25 Nov 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>키워드 광고, 어떤 검색어에 돈을 쓸까 — 네이버 키워드 도구로 고르는 법</title>
-      <link>https://noahhomepage.co.kr/columns/ad-keyword-selection</link>
-      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/ad-keyword-selection</guid>
-      <description>키워드 광고에서 어떤 검색어를 살지 정하는 방법을 정리했습니다. 네이버 키워드 도구의 월간 검색수·클릭수·경쟁정도를 읽는 법과 대표 키워드·세부 키워드를 나눠 쓰는 법을 다룹니다.</description>
-      <category>온라인 마케팅</category>
-      <pubDate>Tue, 24 Nov 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>네이버 브랜드검색 광고란 — 비용이 정해지는 방식과 동네 가게에 필요한지</title>
-      <link>https://noahhomepage.co.kr/columns/naver-brand-search-ad</link>
-      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/naver-brand-search-ad</guid>
-      <description>브랜드 이름을 검색했을 때 위쪽에 크게 나오는 브랜드검색 광고가 무엇인지, 클릭당이 아닌 기간 정액제로 비용이 정해지는 방식, 작은 가게라면 먼저 확인할 것을 정리했습니다.</description>
-      <category>온라인 마케팅</category>
-      <pubDate>Tue, 24 Nov 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
