@@ -993,6 +993,18 @@
       "kw": "도메인 이메일",
       "slug": "domain-email-setup",
       "cluster": "guide"
+    },
+    {
+      "n": 164,
+      "kw": "영문 홈페이지",
+      "slug": "english-page-foreign-customers",
+      "cluster": "guide"
+    },
+    {
+      "n": 165,
+      "kw": "할인 광고",
+      "slug": "discount-event-ad-rules",
+      "cluster": "marketing"
     }
   ]
 }

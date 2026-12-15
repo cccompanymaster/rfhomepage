@@ -6,7 +6,23 @@
     <atom:link href="https://noahhomepage.co.kr/columns/feed.xml" rel="self" type="application/rss+xml" />
     <description>홈페이지 제작 비용·업종별 제작·SEO·운영까지 정리한 칼럼</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>외국인 손님을 위한 영어 페이지 — 무엇을 담고, 번역은 어떻게 할까</title>
+      <link>https://noahhomepage.co.kr/columns/english-page-foreign-customers</link>
+      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/english-page-foreign-customers</guid>
+      <description>외국인 손님이 오는 가게의 영어 페이지 만드는 법을 정리했습니다. 꼭 넣을 정보(메뉴·가격·영업시간·영문 주소·결제·예약), 영문 도로명주소와 메뉴 이름 쓰는 법, 자동 번역을 쓸 때 주의할 점, 언어별 주소와 hreflang 설정, 지도 앱 정보까지.</description>
+      <category>제작 가이드</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>할인·이벤트 문구, 어디까지 괜찮을까 — 정가 부풀리기와 다크패턴 규제</title>
+      <link>https://noahhomepage.co.kr/columns/discount-event-ad-rules</link>
+      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/discount-event-ad-rules</guid>
+      <description>할인율·&#x27;오늘만&#x27;·&#x27;마감 임박&#x27; 같은 이벤트 문구를 쓸 때 지킬 선을 정리했습니다. 정가를 올려 할인율을 부풀리는 행위, 거짓 시간제한, 2025년 2월부터 금지된 6가지 다크패턴, 2026년 공정위 점검 결과와 가이드라인까지.</description>
+      <category>온라인 마케팅</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>홈페이지가 해킹됐을 때 첫 대응 — 지우기 전에 남기고, 바꾸고, 알리기</title>
       <link>https://noahhomepage.co.kr/columns/website-hacked-response</link>
@@ -310,22 +326,6 @@
       <description>업체가 써 준 원고를 여러 블로그에 나눠 올리는 블로그 기자단·배포 마케팅이 왜 위험한지 정리했습니다. 체험 없는 후기에 대한 공정위 기준, 대가 표시, 같은 글이 여러 곳에 있을 때 네이버가 원본을 가려내는 방식까지 다룹니다.</description>
       <category>온라인 마케팅</category>
       <pubDate>Thu, 26 Nov 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>네이버 쇼핑검색광고 기본 — 세 가지 유형과 시작하기 전에 갖출 것</title>
-      <link>https://noahhomepage.co.kr/columns/naver-shopping-search-ad</link>
-      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/naver-shopping-search-ad</guid>
-      <description>네이버 쇼핑 검색 결과에 상품을 보여 주는 쇼핑검색광고의 세 가지 유형(쇼핑몰 상품형·제품 카탈로그형·쇼핑 브랜드형), 클릭당 과금과 순위가 정해지는 방식, 시작하기 전에 갖출 것을 정리했습니다.</description>
-      <category>온라인 마케팅</category>
-      <pubDate>Wed, 25 Nov 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>네이버 GFA(성과형 디스플레이 광고) 기본 — 어디에 뜨고 비용은 어떻게 나가나</title>
-      <link>https://noahhomepage.co.kr/columns/naver-gfa-basics</link>
-      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/naver-gfa-basics</guid>
-      <description>네이버 메인·뉴스 같은 화면에 이미지·영상으로 뜨는 성과형 디스플레이 광고(GFA)가 무엇인지, 실시간 입찰과 노출·클릭·재생 과금, 대상 설정, 검색광고와 무엇이 다른지 정리했습니다.</description>
-      <category>온라인 마케팅</category>
-      <pubDate>Wed, 25 Nov 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
