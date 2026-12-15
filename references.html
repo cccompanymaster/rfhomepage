@@ -35,7 +35,6 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="stylesheet" href="/assets/fonts/pretendard/pretendard.css?v=35af2173" />
     <link rel="stylesheet" href="/assets/fonts/space-grotesk/space-grotesk.css?v=ff64bde8" />
-    <link rel="stylesheet" href="/assets/fonts/noto-serif-kr/noto-serif-kr.css?v=40c0665d" />
     <link rel="stylesheet" href="/assets/css/tw.css?v=a088a52d" />
     <link rel="stylesheet" href="/assets/css/common.css?v=540a13bb" />
     <link rel="stylesheet" href="/assets/css/site.css?v=55286c77" />
@@ -265,6 +264,12 @@
     <!-- ====================== SHOWROOM (레퍼런스) ====================== -->
     <main id="main" tabindex="-1">
     <section id="showroom" class="container-x" data-mode="desktop">
+      <script>
+        // Pick the layout before the browser schedules the first row of preview images.
+        if (new URLSearchParams(location.search).get('view') === 'mobile') {
+          document.getElementById('showroom').dataset.mode = 'mobile';
+        }
+      </script>
       <div class="ref-intro">
         <div>
           <h1>홈페이지 디자인 모음</h1>
@@ -289,7 +294,7 @@
       <div class="editions">
         <a class="edition" href="/templates/studio" data-sector="lifestyle" data-new>
           <figure>
-            <img class="wide-screen" src="/assets/images/previews/studio-desktop.webp?v=17306366" width="880" height="550" alt="무드그래프 스튜디오 PC 시안" fetchpriority="high" decoding="async">
+            <img class="wide-screen" src="/assets/images/previews/studio-desktop.webp?v=17306366" width="880" height="550" alt="무드그래프 스튜디오 PC 시안" loading="lazy" fetchpriority="high" decoding="async">
             <img class="phone-screen" src="/assets/images/previews/studio-mobile.webp?v=fe8a3ba0" width="300" height="649" alt="무드그래프 스튜디오 모바일 시안" loading="lazy" decoding="async">
           </figure>
           <div class="edition-copy">
@@ -300,7 +305,7 @@
         </a>
         <a class="edition" href="/templates/interior" data-sector="professional" data-new>
           <figure>
-            <img class="wide-screen" src="/assets/images/previews/interior-desktop.webp?v=8c607982" width="880" height="550" alt="여백 스튜디오 PC 시안" loading="eager" decoding="async">
+            <img class="wide-screen" src="/assets/images/previews/interior-desktop.webp?v=8c607982" width="880" height="550" alt="여백 스튜디오 PC 시안" loading="lazy" decoding="async">
             <img class="phone-screen" src="/assets/images/previews/interior-mobile.webp?v=575064d0" width="300" height="649" alt="여백 스튜디오 모바일 시안" loading="lazy" decoding="async">
           </figure>
           <div class="edition-copy">

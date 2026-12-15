@@ -20,6 +20,7 @@ let sel = 0;
 let mode = 'shelf';
 let built = false;
 let leaving = false;
+let trigger = null;
 let geo = { mw: 560, pw: 150, H: 600, W: 1200, narrow: false };
 let items = [];   // [{ mon, phone }]
 
@@ -58,10 +59,10 @@ function build() {
   });
 }
 
-/* 보이는 것(가운데 ±3)부터 이미지 로드, 나머지는 한가할 때 */
-function loadNear(radius = 3) {
+/* 세 쌍만 보인다. 회전할 때 새로 보이는 한 쌍만 추가한다. */
+function loadNear() {
   items.forEach(({ mon, phone }, i) => {
-    if (Math.abs(circ(i)) > radius) return;
+    if (Math.abs(circ(i)) > 1) return;
     const d = DESIGNS[i];
     const a = mon.querySelector('img.sc-first');
     const b = phone.querySelector('img.sc-first');
@@ -224,10 +225,13 @@ function stopScroll() {
 
 /* 고르는 중 1초 머물면, 펼친 뒤엔 기기가 자리 잡으면(0.65초) 가운데 모니터·휴대폰이 스크롤 */
 let scrollTimer = 0;
+document.addEventListener('visibilitychange', () => {
+  if (html.classList.contains('intro-on')) scheduleScroll();
+});
 function scheduleScroll() {
   clearTimeout(scrollTimer);
   if (mode === 'shelf') stopScroll();
-  if (reduceMotion.matches || splashOn()) return;
+  if (reduceMotion.matches || splashOn() || leaving || document.hidden || navigator.connection?.saveData) return;
   const detail = mode === 'detail';
   scrollTimer = setTimeout(() => {
     const d = DESIGNS[sel];
@@ -289,9 +293,10 @@ if (splashOn()) {
 }
 
 /* ── 열기 / 나가기 ── */
-function start() {
+function start(from = document.activeElement) {
   leaving = false;
   root.classList.remove('is-leaving');
+  trigger = from;
   html.classList.add('intro-on');
   build();
   measure();
@@ -302,8 +307,6 @@ function start() {
   select(sel, false);
   track('intro_view');
   requestAnimationFrame(() => (splashOn() ? splash : $('.sc-stage')).focus({ preventScroll: true }));
-  const idle = window.requestIdleCallback || ((fn) => setTimeout(fn, 1200));
-  idle(() => loadNear(N));
 }
 
 /* "이게 좋겠어요!" — 고른 디자인을 기억해 상담 신청서·결제·사전정보 시트에 미리 채움 (assets/js/pick.js) */
@@ -343,11 +346,15 @@ function exit(method) {
   const d = DESIGNS[sel];
   track('intro_exit', { method, item: d?.slug });
   const picked = method === 'how' && d && rememberPick(d);
-  window.scrollTo(0, 0);
+  if (picked) window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
   const finish = () => {
     stopScroll();
     html.classList.remove('intro-on', 'intro-leaving');
     root.classList.remove('is-leaving');
+    if (!picked && trigger?.matches('[data-showcase-open]') && trigger.isConnected) {
+      trigger.focus({ preventScroll:true });
+      return;
+    }
     const h1 = document.querySelector('#hero h1');
     if (h1) { h1.setAttribute('tabindex', '-1'); h1.focus({ preventScroll: true }); }
     if (picked) pickToast(d);
@@ -395,6 +402,14 @@ root?.addEventListener('click', (e) => {
 
 root?.addEventListener('keydown', (e) => {
   if (e.target.closest('input, textarea')) return;
+  if (e.key === 'Tab') {
+    const stops = [...root.querySelectorAll('a[href], button, [tabindex]')].filter(el => el.tabIndex >= 0 && !el.disabled && el.getClientRects().length);
+    if (stops.length && (e.shiftKey ? stops[0] : stops.at(-1)) === document.activeElement) {
+      e.preventDefault();
+      (e.shiftKey ? stops.at(-1) : stops[0]).focus();
+    }
+    return;
+  }
   if (e.key === 'Escape') { e.preventDefault(); return mode === 'detail' ? setMode('shelf') : exit('skip'); }
   if (mode !== 'shelf') return;
   if (e.key === 'ArrowRight') { e.preventDefault(); select(sel + 1); }
@@ -416,7 +431,7 @@ window.addEventListener('resize', () => {
 
 /* 홈 레퍼런스 구간의 "펼쳐 보기" */
 document.querySelectorAll('[data-showcase-open]').forEach((el) => {
-  el.addEventListener('click', () => { html.classList.add('splash-off'); window.scrollTo(0, 0); start(); });
+  el.addEventListener('click', () => { html.classList.add('splash-off'); start(el); });
 });
 
 if (root && html.classList.contains('intro-on')) start();

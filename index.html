@@ -36,7 +36,6 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="stylesheet" href="/assets/fonts/pretendard/pretendard.css?v=35af2173" />
     <link rel="stylesheet" href="/assets/fonts/space-grotesk/space-grotesk.css?v=ff64bde8" />
-    <link rel="stylesheet" href="/assets/fonts/noto-serif-kr/noto-serif-kr.css?v=40c0665d" />
     <link rel="stylesheet" href="/assets/css/tw.css?v=a088a52d" />
     <link rel="stylesheet" href="/assets/css/common.css?v=540a13bb" />
 
@@ -44,6 +43,23 @@
     <link rel="stylesheet" href="/assets/css/site.css?v=55286c77" />
     <link rel="stylesheet" href="/assets/css/viz.css?v=45da2f51" />
     <style>
+      .hero-cost { display:inline-block; margin-top:12px; font-size:.87em; font-variant-numeric:tabular-nums; }
+      .hero-cost strong { color:var(--text); display:inline-block; margin-inline-start:6px; }
+      @media(max-width:767px){
+        #event-banner .event-banner { flex-direction:row; gap:7px; padding:8px 36px 8px 12px; min-height:46px; font-size:13px; }
+        #event-banner .event-banner__emoji { display:none; }
+        #event-banner .event-banner__cta { font-size:12px; padding:5px 8px; }
+        #event-banner .event-banner__close { right:2px; width:34px; height:40px; }
+        #hero { padding-top:clamp(32px,6svh,56px); }
+        #hero h1 { line-height:1.16; letter-spacing:-.042em; }
+        #hero .hero-details { margin-top:24px; gap:22px; }
+        #hero .hero-sub { line-height:1.6; word-break:keep-all; text-wrap:pretty; font-size:clamp(14px,3.86vw,17px); }
+        #hero .hero-actions { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+        #hero .hero-actions a { justify-content:center; padding:14px 2px; font-size:clamp(14px,3.75vw,16px); white-space:nowrap; }
+        #hero .hero-cost { font-size:14px; line-height:1.55; }
+        #hero .hero-cost strong { display:block; margin-left:0; font-size:16px; }
+        #hero .photo-hero { margin-top:28px; }
+      }
       /* 사진 — 히어로 와이드 · 제목 옆 카드 · 진행 방식 오른쪽 칸 · 수정 상자 띠 */
       .photo-hero { margin: 56px 0 0; border-radius: 28px; overflow: hidden; aspect-ratio: 16 / 7; background: var(--bg-soft); }
       .photo-hero img, .photo-band img { display: block; width: 100%; height: 100%; object-fit: cover; }
@@ -318,8 +334,8 @@
     <div class="event-banner-wrap" id="event-banner" role="region" aria-label="이벤트 선정자 안내">
       <a class="event-banner" href="/intake" data-banner-id="noah-intake">
         <span class="event-banner__emoji" aria-hidden="true">🎉</span>
-        <span class="event-banner__text"><b>홈페이지 제작 이벤트 선정자</b>분들은 여기를 눌러 정보를 작성해주세요!</span>
-        <span class="event-banner__cta">정보 작성하러 가기 →</span>
+        <span class="event-banner__text"><b>홈페이지 제작 이벤트 선정자</b></span>
+        <span class="event-banner__cta">정보 작성하기 →</span>
       </a>
       <button class="event-banner__close" id="event-banner-close" aria-label="이벤트 배너 닫기">×</button>
     </div>
@@ -369,12 +385,12 @@
       >
         일주일이면 열리는<br />홈페이지,<br /><span class="grad-pink">149,000원</span>으로.
       </h1>
-      <div class="mt-12 grid md:grid-cols-12 gap-8 items-end">
+      <div class="hero-details mt-12 grid md:grid-cols-12 gap-8 items-end">
         <p class="hero-sub md:col-span-7 text-base md:text-xl leading-relaxed" style="color: var(--text-dim)">
-          21개 레퍼런스로 검증된 디자인을 그대로 가져갑니다.<br />
-          모바일·검색 기본 설정·1년 호스팅까지 포함해, 자료 확인 후 <strong style="color:var(--text)">7일 안에 오픈</strong>.<br />기본 제작비 149,000원 + 부가세 14,900원 = 결제액 163,900원.
+          21개 시안에서 원하는 디자인을 고르세요.<br />
+          모바일 대응, 검색 기본 설정, 1년 호스팅을 포함합니다.<br />자료 확인 후 <strong style="color:var(--text)">7일 안에 오픈</strong>합니다.<br /><span class="hero-cost">기본 제작비 149,000원 + 부가세 14,900원 <strong>총 163,900원</strong></span>
         </p>
-        <div class="md:col-span-5 flex flex-wrap gap-3 md:justify-end">
+        <div class="hero-actions md:col-span-5 flex flex-wrap gap-3 md:justify-end">
           <a href="/contact" class="inline-flex items-center gap-2 px-7 py-4 rounded-full text-white nb-cta font-medium hover:brightness-110 transition">
             무료 상담 신청 <span aria-hidden="true">→</span>
           </a>
@@ -880,7 +896,7 @@
     <script src="/assets/js/receipt.js?v=2e3ddec2"></script>
     <script src="/assets/js/site.js?v=85a017c6"></script>
     <script src="/assets/js/viz.js?v=bd18d668" defer></script>
-    <script type="module" src="/assets/showcase/intro.js?v=c9d6bef2"></script>
+    <script type="module" src="/assets/showcase/intro.js?v=5f47820b"></script>
     <script src="/assets/js/attrib.js?v=55d85a2e" defer></script>
   </body>
 </html>
