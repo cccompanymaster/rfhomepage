@@ -269,6 +269,18 @@ def related(art, all_cols):
     return (same[:3] + other[:1] + same[3:] + other[1:])[:4]
 
 
+def reference_links(body):
+    """칼럼에서 독자에게 공개한 참고 자료만 출처로 표시한다."""
+    refs = {}
+    for block in re.findall(r'<ul class="refs">(.*?)</ul>', body, re.S):
+        for url, label in re.findall(r'<a [^>]*href="(https?://[^"]+)"[^>]*>(.*?)</a>', block, re.S):
+            url = html.unescape(url).strip()
+            label = html.unescape(re.sub('<[^>]+>', '', label)).strip()
+            if label and url:
+                refs[url] = {"@type": "CreativeWork", "name": label, "url": url}
+    return list(refs.values())
+
+
 def build_article(art, all_cols, slugset, by_cluster):
     cl = art['cluster']
     cat = CLUSTERS[cl]['name']
@@ -330,7 +342,9 @@ def build_article(art, all_cols, slugset, by_cluster):
 {chr(10).join(cells)}
       </nav>'''
 
+    references = reference_links(art['body'])
     ld_article = {
+        **({"citation": references} if references else {}),
         "@context": "https://schema.org",
         "@type": "Article",
         "headline": art['title'][:110],
@@ -350,6 +364,7 @@ def build_article(art, all_cols, slugset, by_cluster):
         "isPartOf": {"@type": "Blog", "name": "NOAH 홈페이지 제작 칼럼", "@id": f"{SITE}/columns/"},
         "about": {"@type": "Thing", "name": art['kw']},
     }
+    article_json = json.dumps(ld_article, ensure_ascii=False).replace('<', r'\u003c')
     ld_crumb = {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
@@ -396,7 +411,7 @@ def build_article(art, all_cols, slugset, by_cluster):
     {HEAD_COMMON}
     <link rel="stylesheet" href="/assets/css/common.css" />
     <link rel="stylesheet" href="/assets/css/columns.css" />{viz_css}
-    <script type="application/ld+json">{json.dumps(ld_article, ensure_ascii=False)}</script>
+    <script type="application/ld+json">{article_json}</script>
     <script type="application/ld+json">{json.dumps(ld_crumb, ensure_ascii=False)}</script>
   </head>
   <body>
