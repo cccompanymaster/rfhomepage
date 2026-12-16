@@ -461,7 +461,34 @@ def build_article(art, all_cols, slugset, by_cluster):
 '''
 
 
+# Keep the introductory questions stable when a new article is published.
+TOPIC_READS = {
+    'cost': ('homepage-quote', 'price-table'),
+    'guide': ('prepare-materials', 'production-steps'),
+    'industry': ('restaurant-homepage', 'manufacturing-homepage'),
+    'seo': ('seo-basics', 'ranking-problems'),
+    'compare': ('custom-vs-template', 'choose-agency'),
+    'ops': ('maintenance-scope', 'migration-guide'),
+    'design': ('main-page-structure', 'form-design'),
+    'local': ('seoul-homepage', 'gyeonggi-homepage'),
+    'marketing': ('place-reward-traffic-risk', 'bad-review-response'),
+}
+
+
 def build_hub(cl, arts, all_cols):
+    picks = {a['slug']: a for a in arts if a.get('answer') and a.get('question')}
+    questions = []
+    for slug in TOPIC_READS.get(cl, ()):
+        if slug not in picks:
+            continue
+        item = picks[slug]
+        questions.append(
+            f'<details style="padding:14px 0;border-bottom:1px solid var(--line)">'
+            f'<summary style="cursor:pointer;font-weight:700">{esc(item["question"])}</summary>'
+            f'<p class="mt-4 leading-8">{esc(item["answer"])}</p>'
+            f'<a class="underline" href="/columns/{slug}">{esc(item["title"])}</a></details>')
+    quick = ('<section class="max-w-2xl mt-8" aria-label="주요 질문">'
+             '<h2 class="text-lg font-bold">먼저 확인할 질문</h2>' + ''.join(questions) + '</section>') if questions else ''
     meta = CLUSTERS[cl]
     cards = '\n'.join(f'''          <a class="card" href="/columns/{a['slug']}">
             {thumbnail(a['slug'])}
@@ -542,7 +569,9 @@ def build_hub(cl, arts, all_cols):
         <p class="mt-4 text-sm" style="color: var(--text-quiet)">총 {len(arts)}편</p>
       </div>
 
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-12">
+      {quick}
+      <h2 class="text-lg font-bold mt-12">{esc(meta['name'])} 전체 글</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
 {cards}
       </div>
 
@@ -895,17 +924,15 @@ def sync_counts(cols):
     i = s.find('## 홈페이지 제작 칼럼')
     if i < 0:
         return
-    def short(t, lim=90):
-        t = re.sub(r'\s+', ' ', t).strip()
-        cut = t.find('. ')
-        t = t[:cut + 1] if 0 < cut < lim else t
-        return t if len(t) <= lim else t[:lim - 1] + '…'
     hubs = [k for k in CLUSTERS if any(a['cluster'] == k for a in cols)]
-    recent = sorted(cols, key=lambda a: (a['date'], a['n']), reverse=True)[:10]
+    recent = sorted(cols, key=lambda a: (a['date'], a['n']), reverse=True)
     lines = [f'## 홈페이지 제작 칼럼 ({n}편)', '', f'- [칼럼 전체]({site}/columns/)']
     lines += [f'- [{CLUSTERS[k]["name"]}]({site}/columns/topic/{k}): {LLMS_HUB.get(k, CLUSTERS[k]["lead"])}' for k in hubs]
-    lines += [f'- [RSS]({site}/columns/feed.xml)', '', '### 최근 칼럼', '']
-    lines += [f'- [{a["title"]}]({site}/columns/{a["slug"]}): {short(a.get("answer") or a["desc"])}' for a in recent]
+    lines += [f'- [RSS]({site}/columns/feed.xml)', '', '### 칼럼별 질문과 답변 (최신순)', '']
+    for a in recent:
+        question = a.get("question") or a["title"]
+        answer = ' '.join((a.get("answer") or a["desc"]).split())
+        lines.append(f'- [{question}]({site}/columns/{a["slug"]}) — {answer}')
     s2 = s[:i] + '\n'.join(lines) + '\n'
     if s2 != s:
         open(p, 'w', encoding='utf-8').write(s2)
