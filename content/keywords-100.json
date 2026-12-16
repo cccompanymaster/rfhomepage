@@ -1005,6 +1005,18 @@
       "kw": "할인 광고",
       "slug": "discount-event-ad-rules",
       "cluster": "marketing"
+    },
+    {
+      "n": 166,
+      "kw": "문자 마케팅",
+      "slug": "sms-marketing-rules",
+      "cluster": "marketing"
+    },
+    {
+      "n": 167,
+      "kw": "악성 리뷰",
+      "slug": "bad-review-response",
+      "cluster": "marketing"
     }
   ]
 }
