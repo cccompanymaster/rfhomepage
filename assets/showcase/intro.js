@@ -8,8 +8,6 @@
    ============================================================ */
 import { DESIGNS } from './showcase-data.js?v=4d3f9a5c';
 
-window.__scReady = true;   // <head> 안전장치: 이 스크립트가 안 뜨면 쇼케이스를 걷어냄
-
 const SEEN_KEY = 'noah_intro_seen';
 const html = document.documentElement;
 const root = document.getElementById('showcase-intro');
@@ -305,6 +303,8 @@ function start(from = document.activeElement) {
   $('[data-sc-bar="shelf"]').hidden = false;
   $('[data-sc-bar="detail"]').hidden = true;
   select(sel, false);
+  // 처음 열자마자 새로고침해도 같은 탭에서 인트로를 반복하지 않는다.
+  try { sessionStorage.setItem(SEEN_KEY, '1'); } catch (_) {}
   track('intro_view');
   requestAnimationFrame(() => (splashOn() ? splash : $('.sc-stage')).focus({ preventScroll: true }));
 }
@@ -342,7 +342,6 @@ function exit(method) {
   if (leaving) return;
   leaving = true;
   clearTimeout(scrollTimer);
-  try { sessionStorage.setItem(SEEN_KEY, '1'); } catch (_) {}
   const d = DESIGNS[sel];
   track('intro_exit', { method, item: d?.slug });
   const picked = method === 'how' && d && rememberPick(d);
@@ -435,3 +434,5 @@ document.querySelectorAll('[data-showcase-open]').forEach((el) => {
 });
 
 if (root && html.classList.contains('intro-on')) start();
+// 초기화 도중 오류가 나도 첫 화면이 가려지지 않게, 시작이 끝난 뒤에만 준비 완료를 알린다.
+if (root) window.__scReady = true;

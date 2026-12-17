@@ -87,7 +87,8 @@
 @media (prefers-reduced-motion: reduce) {
   .sc-splash *, .sc-splash::before { animation: none !important; }
   .sp-i { transform: none; }
-  .sc-splash::before, .sp-mark { opacity: 1; transform: none; }
+  .sc-splash::before { opacity: 1; }
+  .sp-mark { opacity: 1; transform: none; }
   .sp-l2 .sp-rich { font-weight: 860; background-size: 100% 100%, 100% 100%; }
   .sp-word { clip-path: none; }
   .sc-splash.is-out { clip-path: none; opacity: 0; transition: opacity 0.2s linear; }
