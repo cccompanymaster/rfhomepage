@@ -1017,6 +1017,18 @@
       "kw": "악성 리뷰",
       "slug": "bad-review-response",
       "cluster": "marketing"
+    },
+    {
+      "n": 168,
+      "kw": "초상권",
+      "slug": "customer-photo-consent",
+      "cluster": "marketing"
+    },
+    {
+      "n": 169,
+      "kw": "매장 QR코드",
+      "slug": "store-qr-code",
+      "cluster": "marketing"
     }
   ]
 }

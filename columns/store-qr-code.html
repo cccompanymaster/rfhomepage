@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5CRNX231R3"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-5CRNX231R3', { anonymize_ip: true });
+    </script>
+    <script src="/assets/js/tags.js?v=463f8e8a" defer></script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>QR코드로 매장 손님을 리뷰·예약·홈페이지로 — 만들기, 두는 곳, 가짜 QR 막기 · NOAH 칼럼</title>
+    <meta name="description" content="매장에 QR코드를 두어 손님을 리뷰·예약·홈페이지로 안내하는 방법을 정리했습니다. QR에 담을 주소 고르기, 나중에 바꿀 수 있게 만드는 법, 두는 곳과 안내 문구, 방문 측정, 가짜 QR(큐싱) 막기, 리뷰 QR에서 하면 안 되는 것까지." />
+    <link rel="canonical" href="https://noahhomepage.co.kr/columns/store-qr-code" />
+    <link rel="prev" href="https://noahhomepage.co.kr/columns/customer-photo-consent" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="QR코드로 매장 손님을 리뷰·예약·홈페이지로 — 만들기, 두는 곳, 가짜 QR 막기" />
+    <meta property="og:description" content="매장에 QR코드를 두어 손님을 리뷰·예약·홈페이지로 안내하는 방법을 정리했습니다. QR에 담을 주소 고르기, 나중에 바꿀 수 있게 만드는 법, 두는 곳과 안내 문구, 방문 측정, 가짜 QR(큐싱) 막기, 리뷰 QR에서 하면 안 되는 것까지." />
+    <meta property="og:url" content="https://noahhomepage.co.kr/columns/store-qr-code" />
+    <meta property="og:site_name" content="NOAH 노아홈페이지" />
+    <meta property="og:image" content="https://noahhomepage.co.kr/assets/column-photos/web-mobile-1200.webp" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="675" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="article:published_time" content="2026-12-17" />
+    <meta property="article:modified_time" content="2026-12-17" />
+    <meta property="article:section" content="온라인 마케팅" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="QR코드로 매장 손님을 리뷰·예약·홈페이지로 — 만들기, 두는 곳, 가짜 QR 막기" />
+    <meta name="twitter:description" content="매장에 QR코드를 두어 손님을 리뷰·예약·홈페이지로 안내하는 방법을 정리했습니다. QR에 담을 주소 고르기, 나중에 바꿀 수 있게 만드는 법, 두는 곳과 안내 문구, 방문 측정, 가짜 QR(큐싱) 막기, 리뷰 QR에서 하면 안 되는 것까지." />
+    <meta name="twitter:image" content="https://noahhomepage.co.kr/assets/column-photos/web-mobile-1200.webp" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="alternate" type="application/rss+xml" title="NOAH 칼럼" href="/columns/feed.xml" />
+    <meta name="theme-color" content="#FFFFFF" />
+    <link rel="stylesheet" href="/assets/fonts/pretendard/pretendard.css?v=35af2173" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap" />
+    <link rel="stylesheet" href="/assets/css/tw.css?v=a088a52d" />
+    <link rel="stylesheet" href="/assets/css/common.css?v=540a13bb" />
+    <link rel="stylesheet" href="/assets/css/columns.css?v=42628818" />
+    <script type="application/ld+json">{"citation": [{"@type": "CreativeWork", "name": "정책브리핑 — 경찰청, 큐싱(QR코드 피싱) 주의 안내", "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148926659"}, {"@type": "CreativeWork", "name": "정책브리핑 — 공공장소 가짜 QR 주의 안내", "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148935455"}, {"@type": "CreativeWork", "name": "뉴시스 — 공공장소 가짜 QR 스티커·메일 속 QR로 악성 앱 유도(2024.10)", "url": "https://www.newsis.com/view/NISX20241023_0002931067"}, {"@type": "CreativeWork", "name": "KB Think — 큐싱 사기 예방법", "url": "https://kbthink.com/life/voicephising/qshing.html"}, {"@type": "CreativeWork", "name": "QR TIGER — 정적 QR과 동적 QR의 차이", "url": "https://www.qrcode-tiger.com/ko/what-is-the-difference-between-static-and-dynamic-qr-code"}], "@context": "https://schema.org", "@type": "Article", "headline": "QR코드로 매장 손님을 리뷰·예약·홈페이지로 — 만들기, 두는 곳, 가짜 QR 막기", "description": "매장에 QR코드를 두어 손님을 리뷰·예약·홈페이지로 안내하는 방법을 정리했습니다. QR에 담을 주소 고르기, 나중에 바꿀 수 있게 만드는 법, 두는 곳과 안내 문구, 방문 측정, 가짜 QR(큐싱) 막기, 리뷰 QR에서 하면 안 되는 것까지.", "abstract": "손님이 검색 없이 바로 리뷰·예약·메뉴 페이지로 갈 수 있습니다. QR에는 우리 홈페이지 주소를 담아 나중에 연결 페이지를 바꿀 수 있게 하고, 가짜 QR 스티커가 덧붙지 않았는지 자주 확인하세요.", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "inLanguage": "ko-KR", "wordCount": 2079, "articleSection": "온라인 마케팅", "keywords": "매장 QR코드, 매장 QR코드, 테이블 QR, 큐싱", "image": "https://noahhomepage.co.kr/assets/column-photos/web-mobile-1200.webp", "author": {"@type": "Organization", "@id": "https://noahhomepage.co.kr/#org", "name": "NOAH 노아홈페이지", "url": "https://noahhomepage.co.kr"}, "publisher": {"@type": "Organization", "@id": "https://noahhomepage.co.kr/#org", "name": "NOAH 노아홈페이지", "logo": {"@type": "ImageObject", "url": "https://noahhomepage.co.kr/favicon.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://noahhomepage.co.kr/columns/store-qr-code"}, "isPartOf": {"@type": "Blog", "name": "NOAH 홈페이지 제작 칼럼", "@id": "https://noahhomepage.co.kr/columns/"}, "about": {"@type": "Thing", "name": "매장 QR코드"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://noahhomepage.co.kr"}, {"@type": "ListItem", "position": 2, "name": "칼럼", "item": "https://noahhomepage.co.kr/columns/"}, {"@type": "ListItem", "position": 3, "name": "온라인 마케팅", "item": "https://noahhomepage.co.kr/columns/topic/marketing"}, {"@type": "ListItem", "position": 4, "name": "QR코드로 매장 손님을 리뷰·예약·홈페이지로 — 만들기, 두는 곳, 가짜 QR 막기", "item": "https://noahhomepage.co.kr/columns/store-qr-code"}]}</script>
+  </head>
+  <body>
+    
+    <div class="bg-blobs" aria-hidden="true"></div>
+    <header class="container-x pt-8 pb-2 flex items-center justify-between gap-4">
+      <a href="/" class="inline-flex items-center gap-2 text-sm shrink-0" style="color: var(--text-dim)">
+        <span style="width:26px;height:26px;border-radius:7px;background:linear-gradient(135deg,#FF5A2B,#FFB300);display:inline-block"></span>
+        <span class="font-semibold" style="color: var(--text)">NOAH</span>
+        <span class="hidden sm:inline" style="color: var(--text-quiet)">· 칼럼</span>
+      </a>
+      <div class="flex items-center gap-2 shrink-0">
+        <a href="/references" class="text-sm hidden sm:inline" style="color: var(--text-dim)">레퍼런스</a>
+        <a href="/columns/" class="text-sm hidden sm:inline" style="color: var(--text-dim)">칼럼 목록</a>
+        <a href="/contact" class="text-sm font-bold px-5 py-2.5 rounded-full" style="background:var(--accent);color:var(--on-accent)">무료 상담</a>
+      </div>
+    </header>
+
+    <main class="container-x py-10" style="max-width: 760px">
+      <nav class="text-xs mb-7" style="color: var(--text-quiet)" aria-label="위치">
+        <a href="/" class="hover:text-[color:var(--text)]">홈</a> ·
+        <a href="/columns/" class="hover:text-[color:var(--text)]">칼럼</a> ·
+        <a href="/columns/topic/marketing" class="hover:text-[color:var(--text)]">온라인 마케팅</a>
+      </nav>
+
+      <p class="text-xs font-bold tracking-[0.2em] mb-4" style="color: var(--accent)">온라인 마케팅</p>
+      <h1 class="disp" style="font-size: clamp(28px, 5.6vw, 42px); line-height: 1.32">QR코드로 매장 손님을 리뷰·예약·홈페이지로 — 만들기, 두는 곳, 가짜 QR 막기</h1>
+      <p class="mt-5 text-[15px] leading-8" style="color: var(--text-dim)">매장에 QR코드를 두어 손님을 리뷰·예약·홈페이지로 안내하는 방법을 정리했습니다. QR에 담을 주소 고르기, 나중에 바꿀 수 있게 만드는 법, 두는 곳과 안내 문구, 방문 측정, 가짜 QR(큐싱) 막기, 리뷰 QR에서 하면 안 되는 것까지.</p>
+      <div class="flex items-center gap-3 mt-6 pb-8 text-xs col-head" style="color: var(--text-quiet)">
+        <time datetime="2026-12-17">2026.12.17</time>
+        <span>·</span><span>약 5분</span>
+        <span>·</span><a href="/about" class="underline-offset-2 hover:underline">NOAH 편집팀</a>
+      </div>
+
+      <section class="answer-box mt-8" aria-label="한 줄 답">
+        <p class="answer-q">매장에 QR코드를 두면 어떤 점이 좋나요?</p>
+        <p class="answer-a">손님이 검색 없이 바로 리뷰·예약·메뉴 페이지로 갈 수 있습니다. QR에는 우리 홈페이지 주소를 담아 나중에 연결 페이지를 바꿀 수 있게 하고, 가짜 QR 스티커가 덧붙지 않았는지 자주 확인하세요.</p>
+      </section>
+      <nav class="toc mt-10" aria-label="목차">
+        <p class="lb">이 글의 순서</p>
+        <ol>
+          <li><a href="#QR-하나에-한-가지-일만">QR 하나에 한 가지 일만</a></li>
+          <li><a href="#QR에-담을-주소-나중에-바꿀-수-있게">QR에 담을 주소 — 나중에 바꿀 수 있게</a></li>
+          <li><a href="#만들고-인쇄할-때-확인할-것">만들고 인쇄할 때 확인할 것</a></li>
+          <li><a href="#QR로-몇-명이-왔는지-보기">QR로 몇 명이 왔는지 보기</a></li>
+          <li><a href="#가짜-QR큐싱-막기">가짜 QR(큐싱) 막기</a></li>
+          <li><a href="#리뷰-QR에서-하면-안-되는-것">리뷰 QR에서 하면 안 되는 것</a></li>
+          <li><a href="#참고한-자료">참고한 자료</a></li>
+        </ol>
+      </nav>
+
+      <figure class="column-photo"><img src="/assets/column-photos/web-mobile-1200.webp" srcset="/assets/column-photos/web-mobile-480.webp 480w, /assets/column-photos/web-mobile-1200.webp 1200w" sizes="(max-width: 760px) 92vw, 760px" width="1200" height="675" alt="스마트폰과 노트북에서 같은 페이지를 확인하는 모습" decoding="async"><figcaption>AI로 제작한 설명용 이미지</figcaption></figure>
+      <article class="prose mt-10">
+<p>매장 QR코드는 손님이 가게 이름을 검색하지 않고도 <strong>리뷰 쓰기, 예약, 메뉴·홈페이지로 바로 가게</strong> 해 줍니다. QR에는 되도록 우리 홈페이지 주소를 담고, 그 주소가 어디로 이어질지는 홈페이지에서 바꿀 수 있게 만들어 두면 인쇄물을 다시 만들 일이 줄어듭니다. 다만 공식 QR 위에 가짜 QR 스티커를 덧붙이는 사기(큐싱)가 있으니 자주 확인해야 하고, 리뷰 QR에 대가를 거는 이벤트는 피합니다.</p><h2 id="QR-하나에-한-가지-일만">QR 하나에 한 가지 일만</h2><div class="tbl"><table><thead><tr><th>두는 곳</th><th>QR이 여는 곳</th><th>안내 문구 예</th></tr></thead><tbody><tr><td>계산대·영수증</td><td>리뷰 쓰기 페이지</td><td>"오늘 어떠셨는지 들려주세요"</td></tr><tr><td>테이블·대기석</td><td>메뉴·가격 페이지, 와이파이 안내</td><td>"메뉴와 알레르기 정보"</td></tr><tr><td>포장 봉투·명함 크기 카드</td><td>예약·재주문 페이지</td><td>"다음 예약은 여기서"</td></tr><tr><td>가게 밖 유리문</td><td>영업시간·예약 페이지</td><td>"영업시간과 예약"</td></tr></tbody></table></div><p>QR 하나로 여러 가지를 다 하려고 하면 손님이 길을 잃습니다. 무엇이 열리는지 QR 옆에 한 줄로 적어 두면 찍는 손님이 늘고, 손님도 안심하고 찍습니다. 예약 페이지를 어떻게 만들지는 <a href="/columns/booking-system">예약 시스템 칼럼</a>을 참고하세요.</p><h2 id="QR에-담을-주소-나중에-바꿀-수-있게">QR에 담을 주소 — 나중에 바꿀 수 있게</h2><ul><li><strong>일반 QR은 담긴 주소를 바꿀 수 없습니다</strong> — 인쇄한 뒤 리뷰 페이지나 예약 서비스가 바뀌면 QR을 새로 뽑아야 합니다</li><li><strong>"나중에 바꿀 수 있는 QR"(동적 QR)</strong> — QR 생성 서비스의 서버를 거쳐 연결되는 방식이 많아, 그 서비스를 해지하면 QR이 작동하지 않을 수 있습니다. 쓰기 전에 약관을 확인하세요</li><li><strong>우리 <a href="/columns/domain-register">도메인</a>으로 한 번 거치기</strong> — QR에는 <code>가게도메인/review</code>처럼 우리 홈페이지의 짧은 주소를 담고, 그 주소가 실제 리뷰·예약 페이지로 넘어가게 해 두는 방법이 가장 오래 갑니다. 손님이 찍었을 때 우리 가게 주소가 보이니 가짜 QR과도 구별하기 쉽습니다</li></ul><h2 id="만들고-인쇄할-때-확인할-것">만들고 인쇄할 때 확인할 것</h2><ol><li>QR을 만든 뒤 <strong>아이폰·안드로이드 휴대폰으로 직접 찍어</strong> 제대로 열리는지 봅니다</li><li>너무 작게 넣지 말고, 손님이 서 있거나 앉는 거리에서 찍히는지 실제 자리에서 시험합니다</li><li>QR 둘레에 흰 여백을 남기고, 어두운 바탕·반사되는 코팅은 피합니다</li><li><a href="/columns/logo-design">로고</a>를 가운데 넣는다면 작게 넣고 다시 찍어 봅니다</li><li>무엇이 열리는지 적은 안내 문구와 가게 이름을 함께 인쇄합니다</li></ol><h2 id="QR로-몇-명이-왔는지-보기">QR로 몇 명이 왔는지 보기</h2><p>QR에 담는 주소 끝에 <code>?utm_source=store&amp;utm_medium=qr&amp;utm_campaign=table</code> 같은 꼬리표를 붙이면 <a href="/columns/ga4-setup">구글 애널리틱스</a>(GA4)에서 QR로 들어온 방문을 따로 볼 수 있습니다. 계산대 QR과 테이블 QR에 다른 꼬리표를 달면 어느 자리가 효과가 있는지 비교할 수 있습니다. GA4 설정은 <a href="/columns/ga4-setup">GA4 칼럼</a>에 정리했습니다.</p><h2 id="가짜-QR큐싱-막기">가짜 QR(큐싱) 막기</h2><p>경찰청은 공식 QR코드 위에 가짜 QR 스티커를 덧붙여 악성 앱 설치나 개인정보 입력을 유도하는 큐싱 수법을 알리며, QR을 찍은 뒤 열리는 주소가 맞는지 확인하라고 안내했습니다. 매장 QR도 예외가 아닙니다.</p><ul><li><strong>문 열 때 한 번 확인</strong> — QR 위에 다른 스티커가 붙어 있지 않은지 봅니다. 아크릴 거치대 안에 넣거나 코팅해 두면 덧붙이기가 어렵습니다</li><li><strong>가끔 직접 찍어 보기</strong> — 우리 가게 주소로 열리는지 확인합니다</li><li><strong>QR로 결제·개인정보를 받지 않기</strong> — 결제나 계좌 입력을 QR 페이지로 받으면 가짜와 구별하기 어려워집니다. 손님에게도 "저희 QR은 결제를 요구하지 않습니다"라고 적어 두면 좋습니다</li></ul><h2 id="리뷰-QR에서-하면-안-되는-것">리뷰 QR에서 하면 안 되는 것</h2><p>"리뷰 쓰면 음료 서비스"처럼 리뷰에 대가를 거는 이벤트는 플랫폼 정책과 광고 표시 규정에 걸릴 수 있습니다. 좋은 평가만 골라 받거나 별점을 정해 주는 것도 피합니다. QR은 리뷰를 쓰기 쉽게 해 주는 도구일 뿐, 대가 없이 부탁하는 것이 원칙입니다. 정직하게 리뷰를 늘리는 방법은 <a href="/columns/place-review-honest">플레이스 리뷰 칼럼</a>을 보세요.</p><p class="note">이 글은 2026년 12월 기준 공개 자료로 정리한 일반 정보입니다. 큐싱 예방 수칙은 경찰청·한국인터넷진흥원(보호나라) 안내에서, 리뷰 이벤트 기준은 이용하는 플랫폼의 리뷰 운영정책에서 최신 내용을 확인하세요.</p><h2 id="참고한-자료">참고한 자료</h2><ul class="refs"><li><a href="https://www.korea.kr/news/policyNewsView.do?newsId=148926659" rel="noopener" target="_blank">정책브리핑 — 경찰청, 큐싱(QR코드 피싱) 주의 안내</a></li><li><a href="https://www.korea.kr/news/policyNewsView.do?newsId=148935455" rel="noopener" target="_blank">정책브리핑 — 공공장소 가짜 QR 주의 안내</a></li><li><a href="https://www.newsis.com/view/NISX20241023_0002931067" rel="noopener" target="_blank">뉴시스 — 공공장소 가짜 QR 스티커·메일 속 QR로 악성 앱 유도(2024.10)</a></li><li><a href="https://kbthink.com/life/voicephising/qshing.html" rel="noopener" target="_blank">KB Think — 큐싱 사기 예방법</a></li><li><a href="https://www.qrcode-tiger.com/ko/what-is-the-difference-between-static-and-dynamic-qr-code" rel="noopener" target="_blank">QR TIGER — 정적 QR과 동적 QR의 차이</a></li></ul>
+      </article>
+
+      <div class="flex gap-2 flex-wrap mt-10"><span class="text-xs px-3 py-1.5 rounded-full" style="border:1px solid var(--line); color:var(--text-quiet)">#매장 QR코드</span> <span class="text-xs px-3 py-1.5 rounded-full" style="border:1px solid var(--line); color:var(--text-quiet)">#테이블 QR</span> <span class="text-xs px-3 py-1.5 rounded-full" style="border:1px solid var(--line); color:var(--text-quiet)">#큐싱</span></div>
+
+      <section class="cta-box mt-14">
+        <h2 class="disp text-xl">홈페이지, 7일이면 열립니다</h2>
+        <p class="mt-3 text-sm leading-7" style="color: var(--text-dim)">
+          21개 업종 레퍼런스 중 마음에 드는 디자인을 고르시면, 그 위에 사장님 브랜드를 옮겨 드립니다.
+          149,000원(부가세 별도) · 1년 무료 호스팅 · 1년 무제한 텍스트 수정 포함.
+        </p>
+        <div class="flex gap-2.5 mt-6 flex-wrap">
+          <a href="/references" class="px-6 py-3 rounded-full font-bold text-sm" style="background:var(--accent); color:var(--on-accent)">레퍼런스 보기</a>
+          <a href="/contact" class="px-6 py-3 rounded-full font-bold text-sm" style="border:1px solid var(--line); color:var(--text)">무료 상담</a>
+        </div>
+      </section>
+
+      <nav class="pn grid sm:grid-cols-2 gap-3 mt-12" aria-label="이어 읽기">
+        <a href="/columns/customer-photo-consent" rel="prev">
+          <span class="text-xs font-bold" style="color:var(--text-quiet)">← 이전 글</span>
+          <p class="text-sm font-bold mt-1.5 leading-6">손님 사진·영상을 SNS에 올릴 때 — 초상권과 동의 받는 법</p>
+        </a>
+      </nav>
+
+      <section class="mt-14">
+        <h2 class="disp text-lg mb-4">함께 읽으면 좋은 글</h2>
+        <div class="rel grid sm:grid-cols-2 gap-3">
+        <a href="/columns/google-reviews-honest">
+          <span class="text-xs font-bold tracking-widest" style="color:var(--accent)">온라인 마케팅</span>
+          <p class="text-sm font-bold mt-1.5 leading-6">구글 리뷰, 정직하게 늘리고 답하는 법 — 요청 링크·QR, 금지된 방식, 답글</p>
+        </a>
+        <a href="/columns/hair-salon-marketing">
+          <span class="text-xs font-bold tracking-widest" style="color:var(--accent)">온라인 마케팅</span>
+          <p class="text-sm font-bold mt-1.5 leading-6">미용실 마케팅, 무엇부터 할까 — 예약·스타일 사진·재방문, 그리고 가격 표시</p>
+        </a>
+        <a href="/columns/place-review-honest">
+          <span class="text-xs font-bold tracking-widest" style="color:var(--accent)">온라인 마케팅</span>
+          <p class="text-sm font-bold mt-1.5 leading-6">영수증 리뷰와 방문자 리뷰, 무엇이 다르고 어떻게 정직하게 늘릴까</p>
+        </a>
+        <a href="/columns/restaurant-homepage">
+          <span class="text-xs font-bold tracking-widest" style="color:var(--accent)">업종별 제작</span>
+          <p class="text-sm font-bold mt-1.5 leading-6">음식점 홈페이지 제작, 예약 손님을 늘리는 구조</p>
+        </a>
+        </div>
+      </section>
+
+      <div class="mt-12 text-center">
+        <a href="/columns/topic/marketing" class="hub-pill">온라인 마케팅 글 전체 보기 →</a>
+      </div>
+    </main>
+    <footer class="container-x py-12 mt-16 text-xs" style="border-top: 1px solid var(--line); color: var(--text-quiet)">
+      
+      <div class="flex gap-5 justify-center flex-wrap mb-4">
+        <a href="/" class="hover:text-[color:var(--text)]">홈</a>
+        <a href="/references" class="hover:text-[color:var(--text)]">레퍼런스</a>
+        <a href="/columns/" class="hover:text-[color:var(--text)]">칼럼</a>
+        <a href="/pricing" class="hover:text-[color:var(--text)]">가격</a>
+        <a href="/contact" class="hover:text-[color:var(--text)]">상담 신청</a>
+      </div>
+      <p class="text-center">NOAH · 노아홈페이지 — 노아데이터베이스 · 대표: 채희준 · 사업자등록번호: 224-73-00560 · 통신판매업 신고번호: 제2026-인천서해-1228호</p>
+      <p class="mt-1 text-center">본 칼럼은 일반적인 정보 제공을 목적으로 하며, 법률·세무 등 전문 자문을 대체하지 않습니다.</p>
+    </footer>
+    <script src="/assets/js/attrib.js?v=55d85a2e" defer></script>
+  </body>
+</html>

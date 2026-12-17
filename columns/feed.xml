@@ -6,7 +6,23 @@
     <atom:link href="https://noahhomepage.co.kr/columns/feed.xml" rel="self" type="application/rss+xml" />
     <description>홈페이지 제작 비용·업종별 제작·SEO·운영까지 정리한 칼럼</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>손님 사진·영상을 SNS에 올릴 때 — 초상권과 동의 받는 법</title>
+      <link>https://noahhomepage.co.kr/columns/customer-photo-consent</link>
+      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/customer-photo-consent</guid>
+      <description>가게가 손님 사진·영상을 인스타그램·블로그·홈페이지에 올릴 때 지킬 것을 정리했습니다. 촬영 동의와 게시 동의가 다른 이유, 동의서에 넣을 항목, 만 14세 미만 아이의 사진, 우연히 찍힌 손님, 삭제 요청 대응까지.</description>
+      <category>온라인 마케팅</category>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>QR코드로 매장 손님을 리뷰·예약·홈페이지로 — 만들기, 두는 곳, 가짜 QR 막기</title>
+      <link>https://noahhomepage.co.kr/columns/store-qr-code</link>
+      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/store-qr-code</guid>
+      <description>매장에 QR코드를 두어 손님을 리뷰·예약·홈페이지로 안내하는 방법을 정리했습니다. QR에 담을 주소 고르기, 나중에 바꿀 수 있게 만드는 법, 두는 곳과 안내 문구, 방문 측정, 가짜 QR(큐싱) 막기, 리뷰 QR에서 하면 안 되는 것까지.</description>
+      <category>온라인 마케팅</category>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>단골에게 문자 보낼 때 지킬 규칙 — 동의, (광고) 표시, 수신거부, 야간 발송</title>
       <link>https://noahhomepage.co.kr/columns/sms-marketing-rules</link>
@@ -310,22 +326,6 @@
       <description>바이럴 마케팅 대행이 실제로 파는 것, 광고 표시 없이 일반 글처럼 올린 홍보가 제재받은 실제 사례, 견적서에서 확인할 질문과 위험 신호, 대신 돈을 쓸 곳을 정리했습니다.</description>
       <category>온라인 마케팅</category>
       <pubDate>Sat, 28 Nov 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>사장님이 직접 하는 네이버 블로그 마케팅 — 시작 순서와 글감 20개</title>
-      <link>https://noahhomepage.co.kr/columns/owner-naver-blog-start</link>
-      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/owner-naver-blog-start</guid>
-      <description>대행 없이 사장님이 직접 네이버 블로그를 운영할 때의 시작 순서, 글감 고르는 법, 한 편을 쓰는 구성, 글에 가게 장소를 붙여 플레이스와 연결하는 방법을 정리했습니다.</description>
-      <category>온라인 마케팅</category>
-      <pubDate>Fri, 27 Nov 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>인플루언서 마케팅, 작은 가게는 어떻게 할까 — 네이버 인플루언서와 협업 전에 정할 것</title>
-      <link>https://noahhomepage.co.kr/columns/influencer-marketing-naver</link>
-      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/influencer-marketing-naver</guid>
-      <description>작은 가게가 인플루언서와 협업할 때 알아 둘 네이버 인플루언서·브랜드커넥트, 비용을 정하는 요소, 계약 전에 정할 것, 광고 표시 의무까지 정리했습니다. 근거 없는 평균 단가 대신 판단 기준을 담았습니다.</description>
-      <category>온라인 마케팅</category>
-      <pubDate>Fri, 27 Nov 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
