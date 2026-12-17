@@ -53,37 +53,35 @@
       headers: {'X-Noah-Event': event, 'X-Noah-Page': page, 'X-Noah-Source': source}
     }).catch(function () {});
   }
+  // No site-wide prompt. Only the visitor can open these settings in the privacy policy.
   function showAdChoice() {
-    var privacy = page === '/privacy';
-    if (!firstParty || (adChoice && !privacy) || document.getElementById('cc-ad-choice')) return;
-    var panel = document.createElement('section'); panel.id = 'cc-ad-choice';
-    panel.setAttribute('aria-label', '선택 측정 설정');
-    panel.style.cssText = (privacy ? 'margin:16px 0;' : 'position:fixed;bottom:12px;left:12px;z-index:10000;max-width:min(390px,calc(100% - 24px));') +
-      'padding:12px 16px;background:#fff;color:#18202a;border:1px solid #a4a9b2;border-radius:12px;box-shadow:0 3px 18px #0002;font:14px/1.5 sans-serif;text-align:left;';
-    var p = document.createElement('p');
-    p.textContent = '방문 경로와 신청·구매를 집계하고 네이버 광고 성과를 측정합니다. ' + (adChoice ? (adChoice === 'yes' ? '현재 허용 중입니다.' : '현재 거절 상태입니다.') : '측정을 허용하시겠어요?');
-    p.style.margin = '0 0 8px';
-    panel.appendChild(p);
-    [['yes','측정 허용'],['no','거절']].forEach(function(item) {
-      var b = document.createElement('button'); b.type='button'; b.textContent=item[1]; b.disabled=adChoice===item[0];
-      b.style.cssText = 'margin-right:8px;padding:5px 12px;background:white;color:#18202a;border:1px solid #868b94;border-radius:6px;cursor:pointer;';
-      b.onclick=function(){
-        try { localStorage.setItem(adConsentKey,item[0]); }
-        catch (_) { p.textContent='설정을 저장할 수 없습니다. 브라우저의 저장 권한을 확인해 주세요.'; return; }
-        adChoice=item[0];
+    if (!firstParty || page !== '/privacy') return;
+    var settings = document.getElementById('cookie-settings');
+    if (!settings) return;
+    var status = settings.querySelector('[role="status"]');
+    var buttons = settings.querySelectorAll('button[data-choice]');
+    function refresh() {
+      status.textContent = adChoice === 'yes' ? '현재 동의한 상태예요.' : adChoice === 'no' ? '현재 거절한 상태예요.' : '아직 선택하지 않았어요.';
+      buttons.forEach(function(button) {
+        button.disabled = button.dataset.choice === adChoice;
+        button.setAttribute('aria-pressed', String(button.disabled));
+      });
+    }
+    buttons.forEach(function(button) {
+      button.onclick = function() {
+        var choice = button.dataset.choice;
+        try { localStorage.setItem(adConsentKey, choice); }
+        catch (_) { status.textContent = '선택을 저장하지 못했어요. 브라우저의 사이트 데이터 설정을 확인해 주세요.'; return; }
+        adChoice = choice;
         if (adChoice === 'no') {
           try { sessionStorage.removeItem('noah_metrics_channel'); } catch (_) {}
           if (active) { location.reload(); return; }
         } else { startMeasurement(); }
-        panel.remove();
-        if (privacy) showAdChoice();
+        refresh();
       };
-      panel.appendChild(b);
     });
-    if (!privacy) {
-      var link = document.createElement('a'); link.href='/privacy#p8'; link.textContent='개인정보처리방침'; link.style.textDecoration='underline'; panel.appendChild(link);
-    }
-    (privacy && document.querySelector('#p8') || document.body).appendChild(panel);
+    refresh();
+    settings.hidden = false;
   }
   window.addEventListener('storage', function(e) {
     if (active && (e.key === adConsentKey || e.key === null) && e.newValue !== 'yes') location.reload();
