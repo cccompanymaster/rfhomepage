@@ -1,9 +1,7 @@
 /* ============================================================
    홈 첫 화면 — 기기 목업 쇼케이스
-   위 줄: 모니터(데스크톱 화면) · 아래 줄: 휴대폰(모바일 화면). 같은 디자인끼리 세로로 짝.
-   흐름: 고르기(‹ › · 스와이프 · 옆 기기 클릭, 한 디자인에 1초 머물면 두 화면이 스크롤)
-        → 펼쳐 보기(크게 띄워 실제처럼 스크롤)
-        → [다른 디자인 보기] / [홈페이지로 보기] / [이게 좋겠어요!] → 히어로
+   모니터 오른쪽 아래에 휴대폰을 겹쳐 한 쌍으로 배치한다.
+   시안을 펼친 뒤 문의하거나 전체 레퍼런스 목록으로 이동할 수 있다.
    첫 방문(세션당 1회) 자동 표시, 홈 레퍼런스 구간 버튼으로 다시 열 수 있음.
    ============================================================ */
 import { DESIGNS } from './showcase-data.js?v=4d3f9a5c';
@@ -19,7 +17,7 @@ let mode = 'shelf';
 let built = false;
 let leaving = false;
 let trigger = null;
-let geo = { mw: 560, pw: 150, H: 600, W: 1200, narrow: false };
+let geo;
 let items = [];   // [{ mon, phone }]
 
 const $ = (s) => root.querySelector(s);
@@ -69,110 +67,52 @@ function loadNear() {
   });
 }
 
-/* ── 크기 계산 ──
-   넓은 화면: 모니터 + 오른쪽 아래에 겹쳐 선 휴대폰을 한 쌍으로, 가운데 한 쌍을 무대에 꽉 차게.
-   좁은 화면: 위 모니터 · 아래 휴대폰 두 줄, 화면 폭을 거의 다 쓰게. 양옆엔 다음 디자인이 살짝 보임 */
+// 한 쌍의 바깥 크기를 기준으로 화면 너비와 남은 높이에 모두 맞춘다.
+const stage = $('.sc-stage');
 function measure() {
-  const stage = $('.sc-stage');
+  const W = stage.clientWidth;
   const H = stage.clientHeight;
-  const W = root.clientWidth;
-  const narrow = W < 720 || W < root.clientHeight * 0.95;   // 휴대폰·세로로 긴 화면(태블릿 세로)은 위아래 두 줄이 더 크게 보임
-  root.dataset.layout = narrow ? 'rows' : 'pair';
-  if (!narrow) {
-    // 모니터(받침 포함) 높이 = 폭 × 0.725 — 무대 높이의 86%, 화면 폭의 58%까지
-    const mw = Math.floor(Math.min((H * 0.86) / 0.725, W * 0.58, 1180));
-    geo = { mw, pw: Math.round(mw * 0.26), H, W, narrow };
-  } else {
-    const gap = Math.round(Math.max(10, H * 0.03));
-    const mrow = Math.round((H - gap) * 0.5);
-    const prow = H - gap - mrow;
-    const mw = Math.floor(Math.min(mrow / 0.725, W * 0.84));
-    const pw = Math.floor(Math.min((prow * 0.97) / 2.164, mw * 0.42));
-    geo = { mw, pw, mrow, prow, gap, H, W, narrow };
-    root.style.setProperty('--mrow', `${mrow}px`);
-    root.style.setProperty('--prow', `${prow}px`);
-    root.style.setProperty('--row-gap', `${gap}px`);
-  }
-  root.style.setProperty('--mw', `${geo.mw}px`);
-  root.style.setProperty('--pw', `${geo.pw}px`);
+  const compact = W < 720 || W < root.clientHeight * 0.95;
+  const detail = mode === 'detail';
+  const phone = compact ? 0.32 : 0.26;
+  const overlap = compact ? 0.115 : 0.065;
+  const drop = compact ? 0.12 : 0.055;
+  const fit = compact ? (detail ? 0.965 : 0.88) : (detail ? 0.81 : 0.71);
+  const mw = Math.max(1, Math.floor(Math.min(1180, W * fit / (1 + phone - overlap),
+    H * (detail ? 0.96 : 0.9) / (0.725 + drop))));
+  const pw = Math.round(mw * phone);
+  const width = mw + pw - mw * overlap;
+  geo = { W, H, mw, pw, width, drop: mw * drop, compact };
+  root.dataset.layout = compact ? 'compact' : 'wide';
+  root.style.setProperty('--mw', mw + 'px');
+  root.style.setProperty('--pw', pw + 'px');
 }
 
-/* 넓은 화면의 한 쌍: 가운데 x, 배율 k, 기울기 rot → [모니터, 휴대폰] transform.
-   두 줄이 무대 전체에 겹쳐 있고(바닥 = 무대 바닥), 쌍을 세로 가운데에 세움 */
-function pairT(x, k, rot) {
-  const { mw, H } = geo;
-  const monBottom = H / 2 + (mw * 0.725 * k) / 2;
-  const mx = x - mw * k * 0.14;
-  // 휴대폰이 모니터의 오른쪽 메뉴와 작품명을 덮지 않게 기기 사이를 띄운다.
-  const px = mx + mw * k * 0.65;
-  const r = rot ? ` rotateY(${rot}deg)` : '';
-  return [
-    `translateX(-50%) translate(${mx}px, ${monBottom - H}px)${r} scale(${k})`,
-    `translateX(-50%) translate(${px}px, ${monBottom + mw * k * 0.02 - H}px)${r} scale(${k})`,
-  ];
-}
-
-const SCALE = [1, 0.78, 0.64, 0.56];
 function place() {
-  const { mw, H, W, narrow } = geo;
+  const { W, H, mw, pw, width, drop, compact } = geo;
+  const detail = mode === 'detail';
+  const height = mw * 0.725 + drop;
+  const gap = compact ? 12 : 32;
   items.forEach(({ mon, phone }, i) => {
     const off = circ(i);
     const a = Math.abs(off);
-    const sgn = Math.sign(off);
-    let op, mT, pT;
-
-    if (!narrow) {
-      if (mode === 'detail') {
-        // 펼침: 옆 디자인은 치우고 가운데 한 쌍만 조금 더 크게
-        const k = Math.max(1, Math.min(1.12, (H * 0.92) / (mw * 0.725), (W * 0.66) / mw));
-        op = a === 0 ? 1 : 0;
-        [mT, pT] = a === 0 ? pairT(0, k, 0) : pairT(sgn * W * 0.75, 0.7, -sgn * 14);
-      } else {
-        // 고르기: 가운데 크게, 바로 옆 디자인은 화면 가장자리에 반쯤 걸쳐 보이게.
-        // 옆 쌍이 가운데 쌍을 덮지 않도록 기기 크기로 거리를 잡음 (휴대폰 줄이 모니터 줄보다 위에 그려지므로
-        // 왼쪽 옆 쌍의 휴대폰 오른쪽 끝 ≤ 가운데 모니터 왼쪽 끝, 오른쪽 옆 쌍의 모니터 왼쪽 끝 ≥ 가운데 휴대폰 오른쪽 끝)
-        const s = a === 1 ? 0.72 : 0.6;
-        const gap = 32;
-        const dx = Math.max(W * 0.52, mw * 0.64 * (1 + s) + gap);
-        op = a === 0 ? 1 : a === 1 ? 0.55 : 0;
-        [mT, pT] = a === 0 ? pairT(0, 1, 0) : pairT(sgn * (a === 1 ? dx : dx + W * 0.4), s, -sgn * 14);
-      }
-    } else {
-      const { pw, prow, gap } = geo;
-      // 바로 옆 디자인이 화면 폭의 12%쯤 가장자리에 걸쳐 보이게 (같은 줄끼리는 가운데가 위에 그려져 겹쳐도 가려짐)
-      const x = a === 0 ? 0 : sgn * (W * 0.38 + mw * 0.39 + (a - 1) * W * 0.5);
-      const s = SCALE[Math.min(a, 3)];
-      const rot = -sgn * Math.min(a, 3) * 10;
-      op = a === 0 ? 1 : a === 1 ? 0.5 : 0;
-      mT = `translateX(-50%) translateX(${x}px) rotateY(${rot}deg) scale(${s})`;
-      pT = mT;
-      if (mode === 'detail') {
-        if (a !== 0) {
-          op = 0;
-          mT = `translateX(-50%) translateX(${x * 1.5}px) rotateY(${rot}deg) scale(${s * 0.9})`;
-          pT = mT;
-        } else {
-          // 펼침: 비어 있는 두 줄 공간을 한 쌍이 채우도록 키우고 세로 가운데로 (휴대폰은 모니터 오른쪽 아래에 겹침)
-          const HH = geo.mrow + gap + prow;
-          const mh = mw * 0.725;
-          const k = Math.max(1, Math.min(1.12, (HH * 0.86) / mh, (W * 0.84) / mw));
-          const dyMon = HH * 0.5 + (k * mh) / 2 - geo.mrow;
-          const shift = -mw * k * 0.02;
-          mT = `translateX(-50%) translate(${shift}px, ${dyMon}px) scale(${k})`;
-          const dyPhone = geo.mrow + dyMon + mw * k * 0.02 - HH;
-          const kp = Math.min(k * 0.92, (mw * k * 0.36) / pw);
-          pT = `translateX(-50%) translate(${shift + mw * k * 0.36}px, ${dyPhone}px) scale(${kp})`;
-        }
-      }
-    }
-    for (const [el, t] of [[mon, mT], [phone, pT]]) {
-      el.style.transform = t;
-      el.style.opacity = op;
+    const side = Math.sign(off);
+    const visible = a === 0 || (a === 1 && !detail && !compact);
+    const scale = a === 0 ? 1 : 0.72;
+    const distance = Math.max(W * 0.52, width * (1 + scale) / 2 + gap);
+    const x = side * (distance + (a > 1 ? W * 0.45 : 0));
+    const bottom = (height * scale - H) / 2;
+    for (const el of [mon, phone]) {
+      const isPhone = el === phone;
+      const dx = x + (isPhone ? width - pw : mw - width) * scale / 2;
+      const dy = bottom - (isPhone ? 0 : drop * scale);
+      el.style.transform = 'translateX(-50%) translate(' + dx + 'px,' + dy + 'px) rotateY(' + (-side * 14) + 'deg) scale(' + scale + ')';
+      el.style.opacity = visible ? (a === 0 ? 1 : 0.55) : 0;
       el.style.zIndex = String(20 - a);
       el.dataset.off = String(off);
-      el.classList.toggle('is-far', op === 0);
+      el.classList.toggle('is-far', !visible);
     }
-    mon.tabIndex = a === 0 ? 0 : -1;
+    mon.tabIndex = a === 0 && !detail ? 0 : -1;
   });
 }
 
@@ -188,6 +128,8 @@ function select(i, announce = true) {
   $('[data-sc-d-name]').textContent = d.nameKo;
   $('[data-sc-d-tag]').textContent = d.tagKo;
   $('[data-sc="visit"]').href = d.url;
+  $('[data-sc="how"]').href = '/contact?design=' + encodeURIComponent(d.slug) + '#consult-form';
+  measure();
   loadNear();
   place();
   scheduleScroll();
@@ -244,11 +186,12 @@ function setMode(next) {
   root.dataset.mode = next;
   $('[data-sc-bar="shelf"]').hidden = next === 'detail';
   $('[data-sc-bar="detail"]').hidden = next !== 'detail';
+  measure();
   place();
   scheduleScroll();
   const d = DESIGNS[sel];
   if (next === 'detail') {
-    $('.sc-live').textContent = `${d.nameKo}을 펼쳤습니다. 다른 디자인 보기, 홈페이지로 보기, 이게 좋겠어요 버튼이 있습니다.`;
+    $('.sc-live').textContent = `${d.nameKo}을 펼쳤습니다. 이 시안으로 문의하거나 다른 레퍼런스를 볼 수 있습니다.`;
     track('intro_open', { item: d.slug });
     $('[data-sc="how"]').focus({ preventScroll: true });
   } else {
@@ -297,7 +240,6 @@ function start(from = document.activeElement) {
   trigger = from;
   html.classList.add('intro-on');
   build();
-  measure();
   mode = 'shelf';
   root.dataset.mode = 'shelf';
   $('[data-sc-bar="shelf"]').hidden = false;
@@ -309,33 +251,12 @@ function start(from = document.activeElement) {
   requestAnimationFrame(() => (splashOn() ? splash : $('.sc-stage')).focus({ preventScroll: true }));
 }
 
-/* "이게 좋겠어요!" — 고른 디자인을 기억해 상담 신청서·결제·사전정보 시트에 미리 채움 (assets/js/pick.js) */
+/* 문의 시 선택한 시안을 상담 신청서에 전달한다. */
 const PICK_KEY = 'noah_pick';
 function rememberPick(d) {
   try { localStorage.setItem(PICK_KEY, JSON.stringify({ slug: d.slug, nameKo: d.nameKo, ts: Date.now() })); } catch (_) { return false; }
   track('select_item', { item_list_name: 'showcase', items: [{ item_id: d.slug, item_name: d.nameKo }] });
   return true;
-}
-
-/* 히어로로 넘어간 뒤 잠깐 보여주는 안내 — 무엇을 기억했는지 알리고 바로 취소할 수 있게 */
-function pickToast(d) {
-  document.querySelector('.sc-toast')?.remove();
-  const t = document.createElement('div');
-  t.className = 'sc-toast';
-  t.setAttribute('role', 'status');
-  t.innerHTML = '<span class="sc-toast-text"><strong></strong> 디자인을 기억해 둘게요. 상담 신청서에 미리 넣어 드립니다.</span>' +
-    '<a class="sc-toast-go" href="/contact">상담 신청 →</a><button type="button" class="sc-toast-undo">취소</button>';
-  t.querySelector('strong').textContent = d.nameKo;
-  t.querySelector('.sc-toast-undo').addEventListener('click', () => {
-    try { localStorage.removeItem(PICK_KEY); } catch (_) {}
-    t.querySelector('.sc-toast-text').textContent = '기억한 디자인을 지웠어요.';
-    t.querySelector('.sc-toast-go').remove();
-    t.querySelector('.sc-toast-undo').remove();
-    setTimeout(() => t.remove(), 1800);
-  });
-  document.body.appendChild(t);
-  requestAnimationFrame(() => t.classList.add('is-on'));
-  setTimeout(() => { t.classList.remove('is-on'); setTimeout(() => t.remove(), 400); }, 7000);
 }
 
 function exit(method) {
@@ -344,19 +265,16 @@ function exit(method) {
   clearTimeout(scrollTimer);
   const d = DESIGNS[sel];
   track('intro_exit', { method, item: d?.slug });
-  const picked = method === 'how' && d && rememberPick(d);
-  if (picked) window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
   const finish = () => {
     stopScroll();
     html.classList.remove('intro-on', 'intro-leaving');
     root.classList.remove('is-leaving');
-    if (!picked && trigger?.matches('[data-showcase-open]') && trigger.isConnected) {
+    if (trigger?.matches('[data-showcase-open]') && trigger.isConnected) {
       trigger.focus({ preventScroll:true });
       return;
     }
     const h1 = document.querySelector('#hero h1');
     if (h1) { h1.setAttribute('tabindex', '-1'); h1.focus({ preventScroll: true }); }
-    if (picked) pickToast(d);
   };
   html.classList.add('intro-leaving');
   root.classList.add('is-leaving');
@@ -389,7 +307,8 @@ root?.addEventListener('click', (e) => {
   if (act === 'next') return select(sel + 1);
   if (act === 'open') return setMode('detail');
   if (act === 'back') return setMode('shelf');
-  if (act === 'how') return exit('how');
+  if (act === 'how') rememberPick(DESIGNS[sel]);
+  if (act === 'how' || act === 'more') track('intro_exit', { method: act, item: DESIGNS[sel].slug });
   if (act === 'skip') return exit('skip');
   if (act === 'visit') return track('intro_visit', { item: DESIGNS[sel].slug });
   const item = e.target.closest('.sc-item');
@@ -417,7 +336,7 @@ root?.addEventListener('keydown', (e) => {
 });
 
 let resizeRaf = 0;
-window.addEventListener('resize', () => {
+function resizeShowcase() {
   if (!html.classList.contains('intro-on')) return;
   cancelAnimationFrame(resizeRaf);
   resizeRaf = requestAnimationFrame(() => {
@@ -426,7 +345,9 @@ window.addEventListener('resize', () => {
     stopScroll();
     scheduleScroll();
   });
-});
+}
+window.addEventListener('resize', resizeShowcase);
+if ('ResizeObserver' in window) new ResizeObserver(resizeShowcase).observe(stage);
 
 /* 홈 레퍼런스 구간의 "펼쳐 보기" */
 document.querySelectorAll('[data-showcase-open]').forEach((el) => {

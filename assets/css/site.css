@@ -562,3 +562,24 @@ h1, h2, h3 { text-wrap: balance; }
 .opts .badge.ai { background: #ece9ff; color: #4b33c4; }
 .opts .badge.ask { background: #fff1d6; color: #7a4d00; }
 .opts .opt-card.opt-ai { border-color: rgba(75,51,196,.32); background: linear-gradient(160deg, rgba(120,100,255,.08), rgba(255,255,255,0) 60%); }
+
+#consult-form { scroll-margin-top: 88px; }
+#consult-form, #consult-form .grid > div { min-width: 0; }
+#consult-form select { text-overflow: ellipsis; }
+.mnav { overflow-y: auto; overscroll-behavior: contain; z-index: 110; }
+@media (max-height: 580px) {
+  .mnav { padding-block: 12px; }
+  .mnav a { padding-block: 9px; font-size: 19px; }
+}
+@media (max-width: 767px) {
+  #event-banner .event-banner { flex-direction: row; gap: 7px; padding: 8px 36px 8px 12px; min-height: 46px; font-size: 13px; }
+  #event-banner .event-banner__emoji { display: none; }
+  #event-banner .event-banner__cta { font-size: 12px; padding: 5px 8px; }
+  #event-banner .event-banner__close { right: 2px; width: 34px; height: 40px; }
+  main > section.container-x:is(.py-24, .py-28) { padding-block: clamp(44px, 11vw, 64px); }
+  #price .price-card { padding: 20px; }
+  #price .price-card > div:first-child > .text-right { width: 100%; text-align: left; }
+  .field-dark, select.field-dark { font-size: 16px; }
+  body:has(#consult-form:is(:target,:focus-within)) .banner-bottom { display: none; }
+  details.faq summary { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 12px; }
+}

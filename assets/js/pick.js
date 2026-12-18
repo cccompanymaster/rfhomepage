@@ -1,5 +1,5 @@
 /* ============================================================
-   pick.js — 첫 화면 쇼케이스에서 "이게 좋겠어요!"로 고른 디자인을 이어받기
+   pick.js — 첫 화면 쇼케이스에서 "이 시안으로 문의하기"로 고른 디자인을 이어받기
    - 저장: assets/showcase/intro.js 가 localStorage 'noah_pick' 에 { slug, nameKo, ts } 저장
    - 여기서: 상담 신청서·결제 메모·사전정보 시트에 미리 채우고, 채웠다는 사실을 화면에 표시
    - 개인정보 없음(디자인 이름만), 14일 지나면 무시
@@ -18,7 +18,14 @@
   }
   function clear() { try { localStorage.removeItem(KEY); } catch (_) {} }
 
-  const pick = get();
+  // 저장 공간이 차단된 환경이나 공유 링크도 실제 선택지에 있는 시안만 이어받는다.
+  const design = new URLSearchParams(location.search).get('design');
+  const option = design && Array.from(document.querySelectorAll('#cf-ref option[data-slug]'))
+    .find(opt => opt.dataset.slug === design);
+  const pick = option ? { slug: design, nameKo: option.textContent.trim().replace(/^\d+\s+/, ''), ts: Date.now() } : get();
+  if (option) {
+    try { localStorage.setItem(KEY, JSON.stringify(pick)); } catch (_) {}
+  }
   window.NOAH_PICK = { get, clear, current: pick };
   if (!pick) return;
 
@@ -59,7 +66,20 @@
   function run() {
     // 상담 신청서 (/contact): "관심 있는 디자인"
     const ref = document.querySelector('#consult-form select[name="reference"]');
-    if (selectBySlug(ref)) note(ref, '디자인을 미리 넣어 두었어요.');
+    if (selectBySlug(ref)) {
+      const field = ref.parentElement;
+      if (option) field.parentElement.prepend(field);
+      note(ref, '디자인을 미리 넣어 두었어요.');
+      ref.addEventListener('change', () => {
+        field.querySelector('.pick-note')?.remove();
+        clear();
+        const url = new URL(location.href);
+        if (url.searchParams.has('design')) {
+          url.searchParams.delete('design');
+          history.replaceState(history.state, '', url);
+        }
+      }, { once: true });
+    }
 
     // 사전정보 시트 (/intake): "1순위 디자인"
     const first = document.querySelector('select[name="C_1순위"]');

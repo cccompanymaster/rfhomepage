@@ -36,7 +36,7 @@ async function prepare(page) {
   });
   await page.evaluate(() => {
     document.querySelectorAll('.reveal,[data-reveal],.rv,.fade-up,.fade-in').forEach((e) => e.classList.add('is-visible', 'on', 'revealed', 'in', 'visible', 'show', 'active'));
-    document.querySelectorAll('.fab-back').forEach((e) => e.remove());
+    document.querySelectorAll('.fab-back, .noah-preview').forEach((e) => e.remove());
     for (const el of document.querySelectorAll('body *')) {
       const cs = getComputedStyle(el);
       if (cs.position !== 'fixed' && cs.position !== 'sticky') continue;

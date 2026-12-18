@@ -104,3 +104,8 @@
   .ref-filters select{font-size:13px;padding-left:2px}
   #showroom[data-mode="mobile"] .edition-copy h2{font-size:16px;min-height:1.3em}
 }
+
+@media (max-width: 1024px) {
+  #showroom .ref-filters select {font-size:16px;min-height:44px}
+  #showroom .ref-filters button {min-height:44px}
+}

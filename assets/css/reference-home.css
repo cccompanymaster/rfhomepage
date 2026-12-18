@@ -1,0 +1,33 @@
+/* 시안의 자체 헤더와 분리한 노아홈페이지 복귀 영역 */
+.noah-preview {
+  height: 44px;
+  padding-inline: clamp(12px, 3vw, 40px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #101218;
+  color: #fff;
+  font: 600 14px/1.2 'Pretendard Variable', system-ui, sans-serif;
+  letter-spacing: -.025em;
+}
+.noah-preview a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  text-decoration: none;
+  color: inherit;
+}
+.noah-preview a:last-child { font-size: 13px; color: #dbdfe8; }
+.noah-preview a:hover { color: #ffad87; }
+.noah-preview a:focus-visible { outline: 2px solid #ffad87; outline-offset: -2px; }
+.noah-preview ~ header:not(.hd) { margin-top: 44px; }
+/* 고정형 헤더 시안은 복귀 영역 바로 아래에서 스크롤을 따라간다. */
+.noah-preview.is-pinned { position: sticky; top: 0; z-index: 81; }
+.noah-preview.is-pinned ~ header.hd { top: 44px; }
+@media (max-width: 450px) {
+  .noah-preview.is-pinned ~ .hd #hd-tel { display: none; }
+  .noah-preview.is-pinned ~ .hd :is(.btn-cta,.btn-p) {
+    padding-inline: 12px !important; white-space: nowrap;
+  }
+}

@@ -17,11 +17,13 @@
   count.before(sectors);
   sectors.addEventListener('change', () => select('category', sectors.value || 'all', 'all'));
 
+  const small = window.matchMedia('(max-width: 720px)');
   function render() {
     const url = new URL(location.href);
     const selection = url.searchParams.get('category');
     const category = Array.from(filters).some(tag => tag.dataset.filter === selection) ? selection : 'all';
-    const mode = url.searchParams.get('view') === 'mobile' ? 'mobile' : 'desktop';
+    const view = url.searchParams.get('view');
+    const mode = ['desktop', 'mobile'].includes(view) ? view : (small.matches ? 'mobile' : 'desktop');
     gallery.dataset.mode = mode;
     sectors.value = ['all', 'new'].includes(category) ? '' : category;
     screens.forEach(tab => tab.setAttribute('aria-pressed', String(tab.dataset.screen === mode)));
@@ -44,8 +46,9 @@
     render();
   }
 
-  screens.forEach(tab => tab.addEventListener('click', () => select('view', tab.dataset.screen, 'desktop')));
+  screens.forEach(tab => tab.addEventListener('click', () => select('view', tab.dataset.screen)));
   filters.forEach(tab => tab.addEventListener('click', () => select('category', tab.dataset.filter, 'all')));
+  small.addEventListener('change', render);
   window.addEventListener('pageshow', render);
   render();
 })();
