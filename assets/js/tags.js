@@ -155,9 +155,8 @@
   }
   startMeasurement();
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded',showAdChoice,{once:true}); else showAdChoice();
-  if (TAG_IDS.clarity && !legal) {
-    window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
-    load('https://www.clarity.ms/tag/' + encodeURIComponent(TAG_IDS.clarity));
+  if (production && TAG_IDS.clarity && !legal && adChoice !== 'no') {
+    load('/assets/js/experience.js?v=d37573026d&project=' + encodeURIComponent(TAG_IDS.clarity));
   }
 
   function fanOut(name, params) {
