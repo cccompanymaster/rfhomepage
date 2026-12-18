@@ -73,7 +73,7 @@
 - [홈페이지 예약 기능, 직접 만들까 네이버 예약을 붙일까](https://noahhomepage.co.kr/columns/booking-system): 방법별·업종별 비교
 - [제작 과정·자주 묻는 질문](https://noahhomepage.co.kr/process#faq): 포함 항목, 수정 범위, 호스팅·도메인
 
-## 홈페이지 제작 칼럼 (169편)
+## 홈페이지 제작 칼럼 (171편)
 
 - [칼럼 전체](https://noahhomepage.co.kr/columns/)
 - [비용·견적](https://noahhomepage.co.kr/columns/topic/cost): 제작비 구성, 견적 비교 기준
@@ -89,6 +89,8 @@
 
 ### 칼럼별 질문과 답변 (최신순)
 
+- [동네 카페 마케팅은 무엇부터 해야 하나요?](https://noahhomepage.co.kr/columns/coffee-shop-marketing) — 네이버·카카오·구글 지도에 메뉴·가격·영업시간·사진을 정확히 올리는 것이 먼저입니다. 그다음 시그니처 메뉴와 공간을 SNS에 꾸준히 보여 주고, 스탬프와 메시지로 단골을 챙기세요.
+- [작은 가게도 유튜브 쇼츠를 해야 하나요?](https://noahhomepage.co.kr/columns/youtube-shorts-start) — 가게 이름으로 브랜드 계정 채널을 만들고, 만드는 과정·매장 모습·자주 받는 질문을 3분 이내 세로 영상으로 꾸준히 올려 보세요. 쇼츠 설명란 링크는 눌리지 않으니 채널 프로필에 홈페이지를 걸어 둡니다.
 - [매장에 QR코드를 두면 어떤 점이 좋나요?](https://noahhomepage.co.kr/columns/store-qr-code) — 손님이 검색 없이 바로 리뷰·예약·메뉴 페이지로 갈 수 있습니다. QR에는 우리 홈페이지 주소를 담아 나중에 연결 페이지를 바꿀 수 있게 하고, 가짜 QR 스티커가 덧붙지 않았는지 자주 확인하세요.
 - [손님 사진을 가게 SNS에 올려도 되나요?](https://noahhomepage.co.kr/columns/customer-photo-consent) — 얼굴을 알아볼 수 있는 사진은 손님에게 어디에, 얼마 동안 올릴지 알리고 게시 동의를 받은 뒤 올려야 합니다. 찍는 데 동의했다고 올려도 된다는 뜻은 아니고, 만 14세 미만은 보호자 동의가 필요합니다.
 - [가게에 악성 리뷰가 달리면 어떻게 해야 하나요?](https://noahhomepage.co.kr/columns/bad-review-response) — 먼저 화면을 캡처해 두고, 사실과 다른 부분만 짚는 차분한 답글을 답니다. 허위 사실이나 비방이면 플랫폼에 게시중단을 요청할 수 있지만, 솔직한 불만 후기는 지우기 어렵고 숨기거나 대가로 삭제를 요구하면 안 됩니다.

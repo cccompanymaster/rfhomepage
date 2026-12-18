@@ -1029,6 +1029,18 @@
       "kw": "매장 QR코드",
       "slug": "store-qr-code",
       "cluster": "marketing"
+    },
+    {
+      "n": 170,
+      "kw": "유튜브 쇼츠",
+      "slug": "youtube-shorts-start",
+      "cluster": "marketing"
+    },
+    {
+      "n": 171,
+      "kw": "커피숍 마케팅",
+      "slug": "coffee-shop-marketing",
+      "cluster": "marketing"
     }
   ]
 }

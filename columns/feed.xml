@@ -6,7 +6,23 @@
     <atom:link href="https://noahhomepage.co.kr/columns/feed.xml" rel="self" type="application/rss+xml" />
     <description>홈페이지 제작 비용·업종별 제작·SEO·운영까지 정리한 칼럼</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>유튜브 쇼츠, 작은 가게가 시작하는 법 — 채널 만들기, 무엇을 찍을지, 지킬 것</title>
+      <link>https://noahhomepage.co.kr/columns/youtube-shorts-start</link>
+      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/youtube-shorts-start</guid>
+      <description>작은 가게가 유튜브 쇼츠를 시작하는 순서를 정리했습니다. 가게 이름으로 채널 만들기, 쇼츠 길이와 링크 규칙, 무엇을 찍을지, 찍고 올리는 요령, 음악 저작권과 출연 동의, 협찬 영상의 광고 표시까지.</description>
+      <category>온라인 마케팅</category>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>카페(커피숍) 마케팅, 무엇부터 할까 — 지도 정보, 메뉴 사진, 단골, 그리고 가격·컵 규칙</title>
+      <link>https://noahhomepage.co.kr/columns/coffee-shop-marketing</link>
+      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/coffee-shop-marketing</guid>
+      <description>동네 카페(커피숍)가 마케팅을 시작하는 순서를 정리했습니다. 네이버·카카오·구글 지도 정보 정리, 시그니처 메뉴와 공간 보여 주기, 스탬프와 메시지로 단골 만들기, 정직한 리뷰, 가격 게시와 일회용 컵 정책처럼 미리 챙길 규칙까지.</description>
+      <category>온라인 마케팅</category>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>손님 사진·영상을 SNS에 올릴 때 — 초상권과 동의 받는 법</title>
       <link>https://noahhomepage.co.kr/columns/customer-photo-consent</link>
@@ -310,22 +326,6 @@
       <description>검색어 자동완성에 가게 이름을 띄워 준다는 상품이 실제로 하는 일, 검색어 조작이 형사처벌된 사례와 네이버의 금지 정책, 이미 종료된 연관검색어 상품, 대신 할 수 있는 일을 정리했습니다.</description>
       <category>온라인 마케팅</category>
       <pubDate>Sun, 29 Nov 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>네이버 브랜드 커넥트란 — 작은 가게·스마트스토어가 창작자와 협업하는 네 가지 방법</title>
-      <link>https://noahhomepage.co.kr/columns/naver-brand-connect</link>
-      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/naver-brand-connect</guid>
-      <description>네이버 브랜드 커넥트가 무엇인지, 캠페인 제안·모집형 캠페인·쇼핑 커넥트·공동구매 네 가지 협업 방식의 차이, 시작 전에 정할 것과 광고 표시 의무까지 정리했습니다.</description>
-      <category>온라인 마케팅</category>
-      <pubDate>Sat, 28 Nov 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>바이럴 마케팅 대행, 무엇을 사는 건가 — 견적서에서 &#x27;광고 아닌 척&#x27;을 걸러 내는 법</title>
-      <link>https://noahhomepage.co.kr/columns/viral-marketing-agency-risk</link>
-      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/viral-marketing-agency-risk</guid>
-      <description>바이럴 마케팅 대행이 실제로 파는 것, 광고 표시 없이 일반 글처럼 올린 홍보가 제재받은 실제 사례, 견적서에서 확인할 질문과 위험 신호, 대신 돈을 쓸 곳을 정리했습니다.</description>
-      <category>온라인 마케팅</category>
-      <pubDate>Sat, 28 Nov 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
