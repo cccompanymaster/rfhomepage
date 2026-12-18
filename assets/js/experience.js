@@ -82,6 +82,7 @@
     if (!form || form.closest('[role="search"]') || el.type === 'search') return '';
     const route = location.pathname.split('/')[1].replace(/\.html$/, '');
     if (form.querySelector('input[type="password"]')) return 'membership';
+    if (form.id === 'home-consult-form') return 'home_price';
     if (form.id.includes('brochure')) return 'brochure';
     if (form.closest('.consult,.quote,.quick-consult') || site === 'xn--y43bx4q.kr') return 'quote';
     if (['shop','checkout'].includes(route)) return 'order';
@@ -104,7 +105,11 @@
     if (noah || ark) {
       const channel = link.protocol === 'tel:' ? 'call' : host === 'pf.kakao.com' ? 'kakao' :
         host === 'talk.naver.com' ? 'naver_talk' : '';
-      if (channel) mark('contact_' + channel, {}, '');
+      if (channel) {
+        const placement = link.dataset.ctaLocation === 'home_price' ? 'home_price' :
+          link.closest('#showcase-intro') ? 'showroom' : 'site';
+        mark('contact_' + channel, noah ? { cta_location: placement } : {}, '');
+      }
     }
     if (host === location.hostname && /^\/(column|columns|blog|articles|guide)\//.test(location.pathname)
       && !/^\/(column|columns|blog|articles|guide)(\/|$)/.test(link.pathname)) mark('content_to_service');

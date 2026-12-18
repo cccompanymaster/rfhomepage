@@ -156,7 +156,7 @@
   startMeasurement();
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded',showAdChoice,{once:true}); else showAdChoice();
   if (production && TAG_IDS.clarity && !legal && adChoice !== 'no') {
-    load('/assets/js/experience.js?v=d37573026d&project=' + encodeURIComponent(TAG_IDS.clarity));
+    load('/assets/js/experience.js?v=17a800db5c&project=' + encodeURIComponent(TAG_IDS.clarity));
   }
 
   function fanOut(name, params) {
