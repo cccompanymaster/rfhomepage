@@ -1041,6 +1041,18 @@
       "kw": "커피숍 마케팅",
       "slug": "coffee-shop-marketing",
       "cluster": "marketing"
+    },
+    {
+      "n": 172,
+      "kw": "펜션 마케팅",
+      "slug": "pension-marketing",
+      "cluster": "marketing"
+    },
+    {
+      "n": 173,
+      "kw": "부동산 중개 광고",
+      "slug": "realestate-agency-ad-rules",
+      "cluster": "marketing"
     }
   ]
 }
