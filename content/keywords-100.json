@@ -1053,6 +1053,18 @@
       "kw": "부동산 중개 광고",
       "slug": "realestate-agency-ad-rules",
       "cluster": "marketing"
+    },
+    {
+      "n": 174,
+      "kw": "펫샵 마케팅",
+      "slug": "pet-shop-marketing",
+      "cluster": "marketing"
+    },
+    {
+      "n": 175,
+      "kw": "휴무 공지",
+      "slug": "holiday-closure-notice",
+      "cluster": "ops"
     }
   ]
 }

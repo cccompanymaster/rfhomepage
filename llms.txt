@@ -73,7 +73,7 @@
 - [홈페이지 예약 기능, 직접 만들까 네이버 예약을 붙일까](https://noahhomepage.co.kr/columns/booking-system): 방법별·업종별 비교
 - [제작 과정·자주 묻는 질문](https://noahhomepage.co.kr/process#faq): 포함 항목, 수정 범위, 호스팅·도메인
 
-## 홈페이지 제작 칼럼 (173편)
+## 홈페이지 제작 칼럼 (175편)
 
 - [칼럼 전체](https://noahhomepage.co.kr/columns/)
 - [비용·견적](https://noahhomepage.co.kr/columns/topic/cost): 제작비 구성, 견적 비교 기준
@@ -89,6 +89,8 @@
 
 ### 칼럼별 질문과 답변 (최신순)
 
+- [명절에 쉬면 어디에 휴무를 알려야 하나요?](https://noahhomepage.co.kr/columns/holiday-closure-notice) — 휴무 날짜가 정해지면 네이버·카카오·구글 지도의 영업시간, 홈페이지 공지·팝업, 배달앱·예약 시스템, SNS를 같은 날 한꺼번에 바꾸세요. 예약 손님에게는 따로 연락하고, 연휴가 끝나면 원래대로 돌려놓습니다.
+- [애견미용실·펫샵 마케팅은 무엇부터 해야 하나요?](https://noahhomepage.co.kr/columns/pet-shop-marketing) — 먼저 동물미용업 등 맞는 영업 등록을 갖추고, 지도 앱에 미용 가격·소요 시간·예약 방법을 정확히 올리세요. 미용 전후 사진은 보호자 동의를 받아 쓰고, 다음 미용 시기 안내로 단골을 챙깁니다.
 - [공인중개사 사무소가 매물 광고를 할 때 무엇을 지켜야 하나요?](https://noahhomepage.co.kr/columns/realestate-agency-ad-rules) — 모든 광고에 사무소 명칭·소재지·연락처·등록번호와 개업공인중개사 이름을 적고, 인터넷 광고에는 매물 정보를 더 적습니다. 없는 매물·거래 끝난 매물·거짓 가격 광고는 금지되고 과태료가 최대 500만 원입니다.
 - [펜션 직예약을 늘리려면 무엇부터 해야 하나요?](https://noahhomepage.co.kr/columns/pension-marketing) — 예약 플랫폼으로 처음 손님을 만나고, 네이버·구글 같은 무료 노출과 홈페이지로 직예약 길을 함께 열어 두세요. 다녀간 손님에게는 동의를 받아 다음 예약 소식을 직접 전하는 것이 직예약을 늘리는 가장 확실한 길입니다.
 - [동네 카페 마케팅은 무엇부터 해야 하나요?](https://noahhomepage.co.kr/columns/coffee-shop-marketing) — 네이버·카카오·구글 지도에 메뉴·가격·영업시간·사진을 정확히 올리는 것이 먼저입니다. 그다음 시그니처 메뉴와 공간을 SNS에 꾸준히 보여 주고, 스탬프와 메시지로 단골을 챙기세요.
