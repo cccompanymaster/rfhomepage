@@ -159,6 +159,11 @@ export default {
     if (path === '/admin') return redirect('/admin/');
 
     const ok = await validSession(request, env);
+    if (path === '/admin/google') {
+      if (!ok) return redirect('/admin/');
+      if (request.method !== 'GET') return respond('허용되지 않는 요청입니다.', 405, TEXT);
+      return env.SEARCH.fetch('https://search.internal/' + url.search);
+    }
     if (path === '/admin/data.json' || path === '/admin/metrics.json') {
       if (!ok) return respond('{"error":"login"}', 401, 'application/json; charset=utf-8');
       if (path === '/admin/metrics.json') {

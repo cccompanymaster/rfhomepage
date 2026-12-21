@@ -30,3 +30,8 @@ new_sqlite_classes = ["SiteMetrics"]
 type = "Text"
 globs = ["**/sitemap.xml", "sitemap.xml"]
 fallthrough = true
+
+[[services]]
+binding = "SEARCH"
+service = "cc-search-monitor"
+entrypoint = "HomeReport"

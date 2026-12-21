@@ -830,6 +830,7 @@ def build_rss(cols):
   <channel>
     <title>NOAH 홈페이지 제작 칼럼</title>
     <link>{SITE}/columns/</link>
+    <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
     <atom:link href="{SITE}/columns/feed.xml" rel="self" type="application/rss+xml" />
     <description>홈페이지 제작 비용·업종별 제작·SEO·운영까지 정리한 칼럼</description>
     <language>ko</language>
