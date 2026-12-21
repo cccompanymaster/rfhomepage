@@ -73,7 +73,7 @@
 - [홈페이지 예약 기능, 직접 만들까 네이버 예약을 붙일까](https://noahhomepage.co.kr/columns/booking-system): 방법별·업종별 비교
 - [제작 과정·자주 묻는 질문](https://noahhomepage.co.kr/process#faq): 포함 항목, 수정 범위, 호스팅·도메인
 
-## 홈페이지 제작 칼럼 (175편)
+## 홈페이지 제작 칼럼 (177편)
 
 - [칼럼 전체](https://noahhomepage.co.kr/columns/)
 - [비용·견적](https://noahhomepage.co.kr/columns/topic/cost): 제작비 구성, 견적 비교 기준
@@ -89,6 +89,8 @@
 
 ### 칼럼별 질문과 답변 (최신순)
 
+- [홈페이지 문의가 들어오면 바로 알 수 있게 하려면 어떻게 하나요?](https://noahhomepage.co.kr/columns/contact-form-notification) — 문의가 들어올 때 사장님 메일로 알림을 보내고 휴대폰 메일 앱 알림을 켜 두는 것이 가장 간단합니다. 구글 시트에 함께 기록해 두면 놓친 문의를 다시 볼 수 있고, 발송 한도와 스팸함도 미리 점검하세요.
+- [가격을 올릴 때 손님에게 어떻게 알려야 하나요?](https://noahhomepage.co.kr/columns/price-increase-notice) — 인상 2~4주 전에 매장·지도 앱·홈페이지·SNS에 같은 날짜와 새 가격을 알리고, 이유는 짧고 솔직하게 적습니다. 정기결제는 손님 동의를 다시 받아야 하고, 이미 판 이용권은 산 조건대로 지킵니다.
 - [명절에 쉬면 어디에 휴무를 알려야 하나요?](https://noahhomepage.co.kr/columns/holiday-closure-notice) — 휴무 날짜가 정해지면 네이버·카카오·구글 지도의 영업시간, 홈페이지 공지·팝업, 배달앱·예약 시스템, SNS를 같은 날 한꺼번에 바꾸세요. 예약 손님에게는 따로 연락하고, 연휴가 끝나면 원래대로 돌려놓습니다.
 - [애견미용실·펫샵 마케팅은 무엇부터 해야 하나요?](https://noahhomepage.co.kr/columns/pet-shop-marketing) — 먼저 동물미용업 등 맞는 영업 등록을 갖추고, 지도 앱에 미용 가격·소요 시간·예약 방법을 정확히 올리세요. 미용 전후 사진은 보호자 동의를 받아 쓰고, 다음 미용 시기 안내로 단골을 챙깁니다.
 - [공인중개사 사무소가 매물 광고를 할 때 무엇을 지켜야 하나요?](https://noahhomepage.co.kr/columns/realestate-agency-ad-rules) — 모든 광고에 사무소 명칭·소재지·연락처·등록번호와 개업공인중개사 이름을 적고, 인터넷 광고에는 매물 정보를 더 적습니다. 없는 매물·거래 끝난 매물·거짓 가격 광고는 금지되고 과태료가 최대 500만 원입니다.

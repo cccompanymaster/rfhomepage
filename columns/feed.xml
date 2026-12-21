@@ -6,7 +6,23 @@
     <atom:link href="https://noahhomepage.co.kr/columns/feed.xml" rel="self" type="application/rss+xml" />
     <description>홈페이지 제작 비용·업종별 제작·SEO·운영까지 정리한 칼럼</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 20 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>새해 가격 인상, 손님에게 어떻게 알릴까 — 알리는 순서, 문구, 바꿀 곳, 지킬 것</title>
+      <link>https://noahhomepage.co.kr/columns/price-increase-notice</link>
+      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/price-increase-notice</guid>
+      <description>가게 가격을 올릴 때 손님에게 알리는 순서를 정리했습니다. 몇 주 전부터 어디에 알릴지, 공지 문구 쓰는 법, 매장·지도 앱·홈페이지·배달앱에서 바꿀 곳, 정기결제 동의와 이미 판 이용권, 인상 뒤 할인 표시처럼 꼭 지킬 것까지.</description>
+      <category>운영·유지보수</category>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>홈페이지 문의, 바로 알림 받는 법 — 메일·구글 시트·메신저, 놓치지 않는 구조</title>
+      <link>https://noahhomepage.co.kr/columns/contact-form-notification</link>
+      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/contact-form-notification</guid>
+      <description>홈페이지 문의를 놓치지 않고 바로 받는 방법을 정리했습니다. 메일·구글 시트·구글 설문지·메신저 알림의 차이, 구글 시트와 메일을 함께 쓰는 구조와 발송 한도, 알림이 안 올 때 점검 순서, 손님 자동 답장과 개인정보 관리까지.</description>
+      <category>운영·유지보수</category>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>반려동물 미용·용품 가게 마케팅 — 영업 등록부터 예약·사진·단골까지</title>
       <link>https://noahhomepage.co.kr/columns/pet-shop-marketing</link>
@@ -310,22 +326,6 @@
       <description>네이버 클립(숏폼)을 가게 홍보에 쓰는 방법을 정리했습니다. 장소·쇼핑 정보 태그와 플레이스 연결, 클립 리뷰, 사장님이 직접 찍을 때 담을 내용, 창작자 협업 시 광고 표시, 클립만으로 부족한 이유까지.</description>
       <category>온라인 마케팅</category>
       <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>스마트스토어 마케팅·광고 시작하기 — 상품 정보, 단골, 광고 순서로</title>
-      <link>https://noahhomepage.co.kr/columns/smartstore-marketing-start</link>
-      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/smartstore-marketing-start</guid>
-      <description>스마트스토어를 연 뒤 무엇부터 할지 정리했습니다. 네이버 쇼핑 검색이 보는 세 가지, 상품명·카테고리 정리, 알림받기·쿠폰으로 단골 만들기, 쇼핑검색광고와 외부 유입, 하지 말아야 할 것까지.</description>
-      <category>온라인 마케팅</category>
-      <pubDate>Tue, 01 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>스마트스토어 리뷰, 정직하게 늘리는 법 — 요청하는 때, 혜택 주는 법, 하면 안 되는 것</title>
-      <link>https://noahhomepage.co.kr/columns/smartstore-review-honest</link>
-      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/smartstore-review-honest</guid>
-      <description>스마트스토어 리뷰를 정직하게 늘리는 방법을 정리했습니다. 리뷰를 부탁하는 때와 방법, 혜택을 주는 원칙, 체험단 리뷰의 대가 표시, 가구매·빈 박스 후기로 제재받은 실제 사례, 나쁜 리뷰에 답하는 법까지.</description>
-      <category>온라인 마케팅</category>
-      <pubDate>Tue, 01 Dec 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>

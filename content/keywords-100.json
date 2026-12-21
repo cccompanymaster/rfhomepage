@@ -1065,6 +1065,18 @@
       "kw": "휴무 공지",
       "slug": "holiday-closure-notice",
       "cluster": "ops"
+    },
+    {
+      "n": 176,
+      "kw": "가격 인상 공지",
+      "slug": "price-increase-notice",
+      "cluster": "ops"
+    },
+    {
+      "n": 177,
+      "kw": "문의 알림",
+      "slug": "contact-form-notification",
+      "cluster": "ops"
     }
   ]
 }
