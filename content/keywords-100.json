@@ -1077,6 +1077,18 @@
       "kw": "문의 알림",
       "slug": "contact-form-notification",
       "cluster": "ops"
+    },
+    {
+      "n": 178,
+      "kw": "오시는 길",
+      "slug": "directions-map-page",
+      "cluster": "guide"
+    },
+    {
+      "n": 179,
+      "kw": "FAQ 페이지",
+      "slug": "faq-page",
+      "cluster": "guide"
     }
   ]
 }
