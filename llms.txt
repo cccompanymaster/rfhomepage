@@ -73,7 +73,7 @@
 - [홈페이지 예약 기능, 직접 만들까 네이버 예약을 붙일까](https://noahhomepage.co.kr/columns/booking-system): 방법별·업종별 비교
 - [제작 과정·자주 묻는 질문](https://noahhomepage.co.kr/process#faq): 포함 항목, 수정 범위, 호스팅·도메인
 
-## 홈페이지 제작 칼럼 (179편)
+## 홈페이지 제작 칼럼 (181편)
 
 - [칼럼 전체](https://noahhomepage.co.kr/columns/)
 - [비용·견적](https://noahhomepage.co.kr/columns/topic/cost): 제작비 구성, 견적 비교 기준
@@ -89,6 +89,8 @@
 
 ### 칼럼별 질문과 답변 (최신순)
 
+- [광고에 '1위', '최고' 같은 표현을 써도 되나요?](https://noahhomepage.co.kr/columns/superlative-ad-claims) — 쓸 수는 있지만 사실을 증명할 객관적 근거가 있어야 합니다. 누가, 언제, 어떤 범위로 조사한 1위인지 표현 바로 옆에 알아보기 쉽게 적고, 근거가 없으면 '최고' 대신 구체적인 사실로 바꿔 쓰세요.
+- [작은 홈페이지에도 쿠키 동의 배너가 필요한가요?](https://noahhomepage.co.kr/columns/cookie-consent-banner) — 국내 손님 대상의 작은 홈페이지라면 먼저 개인정보처리방침에 쓰는 분석·광고 도구와 쿠키 거부 방법을 정확히 적는 것이 기본입니다. 유럽 손님을 받거나 맞춤형 광고를 한다면 동의 배너와 더 엄격한 기준을 따로 확인하세요.
 - [홈페이지 FAQ 페이지는 어떻게 만들어야 하나요?](https://noahhomepage.co.kr/columns/faq-page) — 실제로 자주 받는 질문을 골라 첫 문장에 답부터 쓰고, 예약·가격·주차·환불처럼 주제별로 묶으세요. 구글은 2026년 5월부터 FAQ 리치 결과를 보여 주지 않으니 검색 모양보다 손님이 바로 결정하게 돕는 데 집중합니다.
 - [홈페이지 '오시는 길'에는 무엇을 넣어야 하나요?](https://noahhomepage.co.kr/columns/directions-map-page) — 주소·가까운 역과 출구·주차·건물 입구를 글로 먼저 쓰고, 지도는 그 아래 하나만 넣습니다. 손님 휴대폰에서 바로 열리는 네이버 지도·카카오맵·구글 지도 버튼을 함께 두면 길 찾기가 쉬워집니다.
 - [홈페이지 문의가 들어오면 바로 알 수 있게 하려면 어떻게 하나요?](https://noahhomepage.co.kr/columns/contact-form-notification) — 문의가 들어올 때 사장님 메일로 알림을 보내고 휴대폰 메일 앱 알림을 켜 두는 것이 가장 간단합니다. 구글 시트에 함께 기록해 두면 놓친 문의를 다시 볼 수 있고, 발송 한도와 스팸함도 미리 점검하세요.

@@ -1089,6 +1089,18 @@
       "kw": "FAQ 페이지",
       "slug": "faq-page",
       "cluster": "guide"
+    },
+    {
+      "n": 180,
+      "kw": "쿠키 동의",
+      "slug": "cookie-consent-banner",
+      "cluster": "guide"
+    },
+    {
+      "n": 181,
+      "kw": "1위 광고",
+      "slug": "superlative-ad-claims",
+      "cluster": "marketing"
     }
   ]
 }
