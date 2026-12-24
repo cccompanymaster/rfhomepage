@@ -1101,6 +1101,18 @@
       "kw": "1위 광고",
       "slug": "superlative-ad-claims",
       "cluster": "marketing"
+    },
+    {
+      "n": 182,
+      "kw": "경품 이벤트",
+      "slug": "prize-event-rules",
+      "cluster": "marketing"
+    },
+    {
+      "n": 183,
+      "kw": "가격 표시 의무",
+      "slug": "price-display-rules",
+      "cluster": "ops"
     }
   ]
 }
