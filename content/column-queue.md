@@ -93,8 +93,8 @@
 | 발행 2026-12-23 /columns/superlative-ad-claims | '최초·최고·1위' 표현, 광고에 써도 될까 | 최상급표현 | 비교광고, 1위광고 | 표시광고법 실증 책임·비교 광고 기준은 두 곳 이상 확인. 업종별(의료·학원) 추가 제한은 기존 칼럼 연결 |
 | 발행 2026-12-24 /columns/prize-event-rules | 경품·추첨 이벤트 열 때 지킬 것 | 경품이벤트 | 추첨이벤트, SNS이벤트 | 경품 한도·제세공과금·당첨자 개인정보는 두 곳 이상 확인. 리뷰·팔로우 대가 이벤트의 위험은 기존 리뷰 칼럼 연결 |
 | 발행 2026-12-24 /columns/price-display-rules | 가격 표시 의무, 우리 가게도 해당될까 | 가격표시제 | 옥외가격표시, 가격게시의무 | 업종·면적 기준은 법령·공식 안내 두 곳 이상 확인. /columns/hair-salon-marketing·restaurant-marketing-start 의 가격 표시 부분과 겹치지 않게 '업종 공통 기준' |
-| 대기 | 상호·로고 상표 등록, 작은 가게도 해야 할까 | 상표등록 | 상호상표, 상표출원 | 출원 수수료는 공식 안내 두 곳 이상 확인. /columns/logo-design 과 겹치지 않게 '권리 지키기' 관점. 분쟁 합의금 평균 금액 금지 |
-| 대기 | 인스타그램 비즈니스 계정 운영 기본 | 인스타그램운영 | 인스타비즈니스계정, 인스타프로필 | /columns/instagram-vs-homepage·instagram-ads-start 와 겹치지 않게 '무료 계정 운영'(프로필·하이라이트·게시물) 관점 |
+| 발행 2026-12-25 /columns/trademark-registration | 상호·로고 상표 등록, 작은 가게도 해야 할까 | 상표등록 | 상호상표, 상표출원 | 출원 수수료는 공식 안내 두 곳 이상 확인. /columns/logo-design 과 겹치지 않게 '권리 지키기' 관점. 분쟁 합의금 평균 금액 금지 |
+| 발행 2026-12-25 /columns/instagram-business-account | 인스타그램 비즈니스 계정 운영 기본 | 인스타그램운영 | 인스타비즈니스계정, 인스타프로필 | /columns/instagram-vs-homepage·instagram-ads-start 와 겹치지 않게 '무료 계정 운영'(프로필·하이라이트·게시물) 관점 |
 | 대기 | 네이버 톡톡으로 손님 문의 받기 | 네이버톡톡 | 톡톡상담, 톡톡파트너센터 | 절차는 공식 안내로 확인된 것만. /columns/kakao-channel-regulars 와 겹치지 않게 '톡톡' 한정 |
 | 대기 | 배달앱 가게 정보·리뷰 관리 기본 | 배달앱마케팅 | 배민, 쿠팡이츠, 배달앱리뷰 | 수수료·광고비 숫자는 두 곳 이상 확인된 것만. /columns/restaurant-marketing-start·bad-review-response 와 연결 |
 | 대기 | 네일·속눈썹 샵 마케팅, 무엇부터 할까 | 네일샵마케팅 | 속눈썹연장마케팅, 뷰티샵홍보 | /columns/hair-salon-marketing·skincare-shop 과 겹치지 않게. 시술 사진 동의는 /columns/customer-photo-consent 연결 |

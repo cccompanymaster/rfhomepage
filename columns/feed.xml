@@ -7,7 +7,23 @@
     <atom:link href="https://noahhomepage.co.kr/columns/feed.xml" rel="self" type="application/rss+xml" />
     <description>홈페이지 제작 비용·업종별 제작·SEO·운영까지 정리한 칼럼</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>상호·로고 상표 등록, 작은 가게도 해야 할까 — 상호와 상표의 차이, 검색·출원·비용</title>
+      <link>https://noahhomepage.co.kr/columns/trademark-registration</link>
+      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/trademark-registration</guid>
+      <description>작은 가게가 가게 이름과 로고를 상표로 등록해야 하는지 정리했습니다. 사업자등록(상호)과 상표권의 차이, 먼저 출원한 사람이 권리를 갖는 선출원주의, 먼저 쓰던 이름을 남이 등록했을 때, 출원 전 검색과 상품류 고르기, 출원료·등록료, 로고 저작권과 도메인까지.</description>
+      <category>제작 가이드</category>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>인스타그램 비즈니스 계정 운영 기본 — 전환, 프로필, 게시물, 검색 노출 설정</title>
+      <link>https://noahhomepage.co.kr/columns/instagram-business-account</link>
+      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/instagram-business-account</guid>
+      <description>가게 인스타그램을 비즈니스(프로페셔널) 계정으로 운영하는 기본을 정리했습니다. 무료 전환 방법, 프로필에 채울 것, 3:4로 바뀐 프로필 격자와 게시물 형식, 2025년부터 검색엔진에 보이는 공개 게시물과 설정, 운영할 때 지킬 것, 인사이트로 성과 보기까지.</description>
+      <category>온라인 마케팅</category>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>경품·추첨 이벤트 열 때 지킬 것 — 공지 문구, 세금 22%, 당첨자 정보, SNS 규칙</title>
       <link>https://noahhomepage.co.kr/columns/prize-event-rules</link>
@@ -311,22 +327,6 @@
       <description>홈페이지에 고객 후기를 올릴 때 지킬 것을 정리했습니다. 대가를 준 후기의 표시, 불만 후기를 숨겼다가 제재받은 사례와 2026년 사용후기 정보공개 제도, 고객 동의, AI 가상인물 표시 의무, 병원·학원처럼 따로 조심할 업종까지.</description>
       <category>운영·유지보수</category>
       <pubDate>Sun, 06 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>구글 상위노출 대행, 무엇을 해 주고 무엇은 약속할 수 없나 — 구글이 밝힌 기준으로 고르기</title>
-      <link>https://noahhomepage.co.kr/columns/google-seo-agency-check</link>
-      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/google-seo-agency-check</guid>
-      <description>구글 상위노출(SEO) 대행이 정상적으로 해 줄 수 있는 일과 약속할 수 없는 일을 정리했습니다. 2026년 6월 구글이 새로 낸 외부 SEO 업체 안내, 스팸 정책에 걸리는 제안, 상담 때 물어볼 질문까지.</description>
-      <category>온라인 마케팅</category>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>AI 상위노출(AEO·GEO) 대행, 무엇을 사는 건가 — &#x27;AI 답변에 우리 가게가 나오게&#x27; 상품 고르는 법</title>
-      <link>https://noahhomepage.co.kr/columns/ai-seo-agency-check</link>
-      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/ai-seo-agency-check</guid>
-      <description>AEO·GEO라 불리는 AI 상위노출 대행이 실제로 하는 일을 정리했습니다. 구글·OpenAI가 밝힌 기준, 2026년 6월 구글이 AEO·GEO 서비스에 대해 낸 주의, &#x27;AI 노출 점수&#x27;를 볼 때 주의할 점, 상품을 고를 때 물어볼 것까지.</description>
-      <category>온라인 마케팅</category>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>

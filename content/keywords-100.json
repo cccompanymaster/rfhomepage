@@ -1113,6 +1113,18 @@
       "kw": "가격 표시 의무",
       "slug": "price-display-rules",
       "cluster": "ops"
+    },
+    {
+      "n": 184,
+      "kw": "상표 등록",
+      "slug": "trademark-registration",
+      "cluster": "guide"
+    },
+    {
+      "n": 185,
+      "kw": "인스타그램 운영",
+      "slug": "instagram-business-account",
+      "cluster": "marketing"
     }
   ]
 }
