@@ -7,7 +7,23 @@
     <atom:link href="https://noahhomepage.co.kr/columns/feed.xml" rel="self" type="application/rss+xml" />
     <description>홈페이지 제작 비용·업종별 제작·SEO·운영까지 정리한 칼럼</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 25 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>네이버 톡톡으로 손님 문의 받기 — 계정 만들기, 연결할 곳, 답장 운영 규칙</title>
+      <link>https://noahhomepage.co.kr/columns/naver-talktalk</link>
+      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/naver-talktalk</guid>
+      <description>네이버 톡톡으로 손님 문의를 받는 법을 정리했습니다. 톡톡이 맞는 가게, 파트너센터 계정 만들기와 검수, 플레이스·홈페이지에 연결하기, 카카오톡 채널·전화와의 역할 나누기, 답장 시간과 담당자 정하기, 광고 메시지와 개인정보 주의점까지.</description>
+      <category>온라인 마케팅</category>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>배달앱 가게 정보·리뷰 관리 기본 — 메뉴·원산지 표시, 수수료 구조, 리뷰 답글</title>
+      <link>https://noahhomepage.co.kr/columns/delivery-app-management</link>
+      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/delivery-app-management</guid>
+      <description>배달앱 가게를 운영할 때 기본을 정리했습니다. 가게 정보와 메뉴 사진, 배달앱 화면과 포장재의 원산지 표시, 2025년 상생 요금제의 수수료 구조, 2026년 공정위가 제재한 최혜대우 요구, 리뷰 답글과 리뷰 이벤트 주의점, 손님 정보 다루기까지.</description>
+      <category>온라인 마케팅</category>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>상호·로고 상표 등록, 작은 가게도 해야 할까 — 상호와 상표의 차이, 검색·출원·비용</title>
       <link>https://noahhomepage.co.kr/columns/trademark-registration</link>
@@ -311,22 +327,6 @@
       <description>웹 접근성이 무엇이고 작은 가게 홈페이지와 어떤 관계가 있는지 정리했습니다. 장애인차별금지법에 따른 의무가 넓어져 온 과정, 키오스크·모바일 앱까지 넓어진 흐름, 작은 홈페이지가 오늘 고칠 수 있는 점검 목록까지.</description>
       <category>제작 가이드</category>
       <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>홈페이지 팝업 배너, 언제 쓰고 어떻게 만들까 — 모바일에서 손님을 쫓지 않는 법</title>
-      <link>https://noahhomepage.co.kr/columns/homepage-popup-banner</link>
-      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/homepage-popup-banner</guid>
-      <description>홈페이지 팝업 배너를 써도 되는 때와 피할 때, 구글이 말하는 &#x27;방해형 팝업&#x27;, 모바일에서 거슬리지 않게 만드는 조건, 팝업 대신 쓸 수 있는 방법까지 정리했습니다.</description>
-      <category>운영·유지보수</category>
-      <pubDate>Sun, 06 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>홈페이지에 고객 후기 올릴 때 지킬 것 — 표시, 숨기지 않기, 동의, AI 가상 후기</title>
-      <link>https://noahhomepage.co.kr/columns/homepage-customer-reviews</link>
-      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/homepage-customer-reviews</guid>
-      <description>홈페이지에 고객 후기를 올릴 때 지킬 것을 정리했습니다. 대가를 준 후기의 표시, 불만 후기를 숨겼다가 제재받은 사례와 2026년 사용후기 정보공개 제도, 고객 동의, AI 가상인물 표시 의무, 병원·학원처럼 따로 조심할 업종까지.</description>
-      <category>운영·유지보수</category>
-      <pubDate>Sun, 06 Dec 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>

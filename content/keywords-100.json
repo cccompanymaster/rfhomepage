@@ -1125,6 +1125,18 @@
       "kw": "인스타그램 운영",
       "slug": "instagram-business-account",
       "cluster": "marketing"
+    },
+    {
+      "n": 186,
+      "kw": "네이버 톡톡",
+      "slug": "naver-talktalk",
+      "cluster": "marketing"
+    },
+    {
+      "n": 187,
+      "kw": "배달앱 관리",
+      "slug": "delivery-app-management",
+      "cluster": "marketing"
     }
   ]
 }

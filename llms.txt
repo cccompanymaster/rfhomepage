@@ -73,7 +73,7 @@
 - [홈페이지 예약 기능, 직접 만들까 네이버 예약을 붙일까](https://noahhomepage.co.kr/columns/booking-system): 방법별·업종별 비교
 - [제작 과정·자주 묻는 질문](https://noahhomepage.co.kr/process#faq): 포함 항목, 수정 범위, 호스팅·도메인
 
-## 홈페이지 제작 칼럼 (185편)
+## 홈페이지 제작 칼럼 (187편)
 
 - [칼럼 전체](https://noahhomepage.co.kr/columns/)
 - [비용·견적](https://noahhomepage.co.kr/columns/topic/cost): 제작비 구성, 견적 비교 기준
@@ -89,6 +89,8 @@
 
 ### 칼럼별 질문과 답변 (최신순)
 
+- [배달앱 가게는 무엇부터 관리해야 하나요?](https://noahhomepage.co.kr/columns/delivery-app-management) — 메뉴·가격·영업시간과 원산지를 앱 화면과 포장재에 정확히 표시하는 것이 먼저입니다. 수수료와 배달비 구조를 알고 메뉴 가격을 정하고, 리뷰에는 짧게라도 꾸준히 답하며 대가를 건 리뷰 이벤트는 조심하세요.
+- [네이버 톡톡으로 손님 문의를 받으려면 어떻게 하나요?](https://noahhomepage.co.kr/columns/naver-talktalk) — 톡톡 파트너센터에서 가게 계정을 만들어 검수를 받고, 네이버 플레이스와 홈페이지에 톡톡 문의를 연결하세요. 알림을 누가 언제 확인할지 정하고, 답할 수 있는 시간을 프로필에 적어 두는 것이 운영의 핵심입니다.
 - [가게 인스타그램은 어떻게 시작해야 하나요?](https://noahhomepage.co.kr/columns/instagram-business-account) — 개인 계정을 무료로 프로페셔널(비즈니스) 계정으로 바꾸고, 프로필에 무엇을 파는지·어디인지·영업시간·홈페이지 링크를 채우세요. 게시물은 3:4 세로 비율에 맞추고 중요한 정보는 하이라이트로 고정해 둡니다.
 - [작은 가게도 가게 이름을 상표로 등록해야 하나요?](https://noahhomepage.co.kr/columns/trademark-registration) — 가게 이름을 오래 쓸 생각이라면 해 두는 것이 좋습니다. 사업자등록만으로는 상표권이 생기지 않고 먼저 출원한 사람이 권리를 갖기 때문입니다. 출원 전 KIPRIS에서 비슷한 상표를 찾아보고, 업종에 맞는 상품류를 골라 출원하세요.
 - [우리 가게도 가격을 밖에 게시해야 하나요?](https://noahhomepage.co.kr/columns/price-display-rules) — 음식점은 신고 면적 150㎡ 이상, 이·미용실은 66㎡ 이상이면 가게 밖에도 가격을 게시하고, 가격은 부가세·재료비를 포함한 최종 가격으로 적습니다. 병원·학원·소매점·온라인 판매는 업종별 표시 규정을 따로 확인하세요.
