@@ -1137,6 +1137,18 @@
       "kw": "배달앱 관리",
       "slug": "delivery-app-management",
       "cluster": "marketing"
+    },
+    {
+      "n": 188,
+      "kw": "네일샵 마케팅",
+      "slug": "nail-lash-shop-marketing",
+      "cluster": "marketing"
+    },
+    {
+      "n": 189,
+      "kw": "원데이클래스 마케팅",
+      "slug": "oneday-class-marketing",
+      "cluster": "marketing"
     }
   ]
 }

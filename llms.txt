@@ -73,7 +73,7 @@
 - [홈페이지 예약 기능, 직접 만들까 네이버 예약을 붙일까](https://noahhomepage.co.kr/columns/booking-system): 방법별·업종별 비교
 - [제작 과정·자주 묻는 질문](https://noahhomepage.co.kr/process#faq): 포함 항목, 수정 범위, 호스팅·도메인
 
-## 홈페이지 제작 칼럼 (187편)
+## 홈페이지 제작 칼럼 (189편)
 
 - [칼럼 전체](https://noahhomepage.co.kr/columns/)
 - [비용·견적](https://noahhomepage.co.kr/columns/topic/cost): 제작비 구성, 견적 비교 기준
@@ -89,6 +89,8 @@
 
 ### 칼럼별 질문과 답변 (최신순)
 
+- [공방 원데이클래스 수강생은 어떻게 모으나요?](https://noahhomepage.co.kr/columns/oneday-class-marketing) — 수업마다 무엇을 만들고 몇 시간 걸리는지, 재료비 포함 가격, 최소 인원과 취소·환불 규정을 한 페이지에 정리하세요. 처음엔 클래스 플랫폼으로 손님을 만나고, 다녀간 손님에게는 홈페이지·SNS로 직접 다음 수업을 알립니다.
+- [네일·속눈썹 샵 마케팅은 무엇부터 해야 하나요?](https://noahhomepage.co.kr/columns/nail-lash-shop-marketing) — 업종에 맞는 미용업 신고와 면허를 먼저 갖추고, 디자인 사진과 가격·소요 시간을 지도 앱과 인스타그램에 정리하세요. 손님 손·얼굴이 나온 사진은 동의를 받아 쓰고, 다음 방문 시기 안내로 단골을 만듭니다.
 - [배달앱 가게는 무엇부터 관리해야 하나요?](https://noahhomepage.co.kr/columns/delivery-app-management) — 메뉴·가격·영업시간과 원산지를 앱 화면과 포장재에 정확히 표시하는 것이 먼저입니다. 수수료와 배달비 구조를 알고 메뉴 가격을 정하고, 리뷰에는 짧게라도 꾸준히 답하며 대가를 건 리뷰 이벤트는 조심하세요.
 - [네이버 톡톡으로 손님 문의를 받으려면 어떻게 하나요?](https://noahhomepage.co.kr/columns/naver-talktalk) — 톡톡 파트너센터에서 가게 계정을 만들어 검수를 받고, 네이버 플레이스와 홈페이지에 톡톡 문의를 연결하세요. 알림을 누가 언제 확인할지 정하고, 답할 수 있는 시간을 프로필에 적어 두는 것이 운영의 핵심입니다.
 - [가게 인스타그램은 어떻게 시작해야 하나요?](https://noahhomepage.co.kr/columns/instagram-business-account) — 개인 계정을 무료로 프로페셔널(비즈니스) 계정으로 바꾸고, 프로필에 무엇을 파는지·어디인지·영업시간·홈페이지 링크를 채우세요. 게시물은 3:4 세로 비율에 맞추고 중요한 정보는 하이라이트로 고정해 둡니다.
