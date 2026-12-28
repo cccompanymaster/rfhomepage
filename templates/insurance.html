@@ -290,15 +290,15 @@
       const options = [...document.querySelectorAll('.options button')];
       const subjects = [
         {
-          file:'on-first',alt:'이사한 집 창가에 화분을 놓는 여성',position:'50% 47%',
+          file:'/assets/images/editions/on-first.webp',alt:'이사한 집 창가에 화분을 놓는 여성',position:'50% 47%',
           questions:['제 이름으로 가입한 보험은 어떻게 찾나요?','보험료를 내는 사람과 보장받는 사람은 어디에 적혀 있나요?','이사 후 연락처와 우편물 주소는 어디서 바꾸나요?','혼자 보험금을 청구하려면 무엇부터 확인하나요?']
         },
         {
-          file:'on-together',alt:'이삿짐을 풀다 마주 앉아 식사하는 두 사람',position:'50% 51%',
+          file:'/assets/images/editions/on-together.webp',alt:'이삿짐을 풀다 마주 앉아 식사하는 두 사람',position:'50% 51%',
           questions:['두 사람이 각자 내는 보험료를 한눈에 정리할 수 있나요?','서로 어떤 상황에서 보장받는지 어디서 확인하나요?','가족 관계가 바뀌면 보험사에 무엇을 물어봐야 하나요?','둘 중 한 사람이 대신 보험금을 청구할 때 필요한 서류는 뭔가요?']
         },
         {
-          file:'on-craft',alt:'작업실에서 나무 그릇을 다듬는 은퇴 준비자',position:'50% 42%',
+          file:'/assets/images/editions/on-craft.webp',alt:'작업실에서 나무 그릇을 다듬는 은퇴 준비자',position:'50% 42%',
           questions:['은퇴 후에도 계속 내는 보험료는 얼마인가요?','납입이 끝나는 날과 보장이 끝나는 날을 어디서 구분하나요?','직장 단체보험은 퇴직 후 어떻게 달라지나요?','다음 갱신 시점과 변경 조건은 어디서 확인하나요?']
         }
       ];
@@ -307,7 +307,7 @@
         const item=subjects[index];
         const selected=selections[index];
         $('topic').textContent=options[index].textContent;
-        $('moment').src='/assets/images/editions/'+item.file+'.webp';
+        $('moment').src=item.file;
         $('moment').alt=item.alt;
         $('moment').style.objectPosition=item.position;
         options.forEach((option,i)=>option.setAttribute('aria-pressed',i===index));

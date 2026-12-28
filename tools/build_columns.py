@@ -254,6 +254,22 @@ def load_all():
     return out
 
 
+# Link established guides to the concrete next task, even across topic clusters.
+NEXT_READ = {
+    'form-design': ['contact-form-notification'],
+    'contact-form-spam': ['contact-form-notification'],
+    'cafe-homepage': ['coffee-shop-marketing'],
+    'pension-homepage': ['pension-marketing'],
+    'booking-system': ['pension-marketing', 'holiday-closure-notice'],
+    'naver-place': ['holiday-closure-notice', 'pet-shop-marketing'],
+    'local-seo': ['pet-shop-marketing', 'coffee-shop-marketing'],
+    'price-table': ['price-increase-notice'],
+    'price-display-rules': ['price-increase-notice'],
+    'instagram-business-account': ['youtube-shorts-start'],
+    'instagram-vs-homepage': ['youtube-shorts-start'],
+}
+
+
 def related(art, all_cols):
     # Stable ties keep a new article from reshuffling the whole archive.
     import hashlib
@@ -266,7 +282,12 @@ def related(art, all_cols):
     pool = [a for a in all_cols if a['slug'] != art['slug']]
     same = sorted((a for a in pool if a['cluster'] == art['cluster']), key=rank)
     other = sorted((a for a in pool if a['cluster'] != art['cluster']), key=rank)
-    return (same[:3] + other[:1] + same[3:] + other[1:])[:4]
+    ranked = (same[:3] + other[:1] + same[3:] + other[1:])[:4]
+    by_slug = {a['slug']: a for a in pool}
+    for slug in NEXT_READ.get(art['slug'], []):
+        if slug in by_slug and by_slug[slug] not in ranked:
+            ranked.append(by_slug[slug])
+    return ranked
 
 
 def reference_links(body):
@@ -929,9 +950,21 @@ def sync_counts(cols):
         link = rf'(<a href="/columns/topic/{re.escape(cl)}" class="hub-link">\s*<span class="hub-n">)\d+편'
         s2 = re.sub(link, lambda m: m[1] + f'{count}편', s2)
     recent = sorted(cols, key=lambda a: (a['date'], a['n']), reverse=True)[:3]
+    selected = {a['slug'] for a in recent}
+    useful = [('업종별 홍보', [('coffee-shop-marketing', '카페'), ('pension-marketing', '펜션'),
+                          ('pet-shop-marketing', '반려동물 매장'), ('youtube-shorts-start', '유튜브 쇼츠 시작하기')]),
+              ('고객 안내', [('contact-form-notification', '문의 알림 받기'), ('holiday-closure-notice', '휴무 공지 쓰기'),
+                          ('price-increase-notice', '가격 인상 안내하기')])]
+    published = {a['slug'] for a in cols}
+    guides = []
+    for label, items in useful:
+        entries = [f'<a class="tap-link underline underline-offset-4" href="/columns/{slug}">{text}</a>'
+                   for slug, text in items if slug in published and slug not in selected]
+        if entries:
+            guides.append(f'      <p class="mt-3 text-sm"><strong>{label}</strong>　' + ' · '.join(entries) + '</p>')
     rows = [f'          <li><a class="tap-link" href="/columns/{a["slug"]}">{esc(a["title"])}</a></li>' for a in recent]
     links = '\n'.join(['<!-- recent-columns -->', '      <h3 class="mt-8 mb-3 text-lg font-bold">최근 칼럼</h3>',
-                       '      <ul class="space-y-3 text-sm">', *rows, '      </ul>', '      <!-- /recent-columns -->'])
+                       '      <ul class="space-y-3 text-sm">', *rows, '      </ul>', *guides, '      <!-- /recent-columns -->'])
     s2 = re.sub(r'<!-- recent-columns -->.*?<!-- /recent-columns -->', lambda _: links, s2, flags=re.S)
     if s2 != s:
         open(p, 'w', encoding='utf-8').write(s2)

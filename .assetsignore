@@ -2,6 +2,7 @@
 # https://developers.cloudflare.com/workers/static-assets/binding/#ignoring-assets
 
 .git/
+.git
 .github/
 .gitignore
 .assetsignore

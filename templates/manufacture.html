@@ -294,15 +294,15 @@
 
       const $ = id=>document.getElementById(id);
       const frames=[
-        ['02-calipers','외경 측정','금속 부품의 외경을 측정하는 작업자'],
-        ['01-monitor','CNC 가공','CNC 장비를 다루는 모습'],
-        ['04-cmm','치수 검사','측정기를 이용한 부품 검사']
+        ['/assets/images/manufacture/02-calipers.webp','외경 측정','금속 부품의 외경을 측정하는 작업자'],
+        ['/assets/images/manufacture/01-monitor.webp','CNC 가공','CNC 장비를 다루는 모습'],
+        ['/assets/images/manufacture/04-cmm.webp','치수 검사','측정기를 이용한 부품 검사']
       ];
       let active=0;
       function show(delta){
         active=(active+delta+frames.length)%frames.length;
         const [file,name,alt]=frames[active];
-        $('scene').src='/assets/images/manufacture/'+file+'.webp';
+        $('scene').src=file;
         $('scene').alt=alt;
         $('frame').textContent=name;
         $('number').textContent='0'+(active+1)+' / 03';
