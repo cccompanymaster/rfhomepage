@@ -1161,6 +1161,18 @@
       "kw": "동물병원 마케팅",
       "slug": "vet-clinic-marketing",
       "cluster": "marketing"
+    },
+    {
+      "n": 192,
+      "kw": "명절 선물세트",
+      "slug": "seollal-gift-set-orders",
+      "cluster": "ops"
+    },
+    {
+      "n": 193,
+      "kw": "구글 색인 안됨",
+      "slug": "google-not-indexed",
+      "cluster": "seo"
     }
   ]
 }

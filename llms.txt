@@ -73,7 +73,7 @@
 - [홈페이지 예약 기능, 직접 만들까 네이버 예약을 붙일까](https://noahhomepage.co.kr/columns/booking-system): 방법별·업종별 비교
 - [제작 과정·자주 묻는 질문](https://noahhomepage.co.kr/process#faq): 포함 항목, 수정 범위, 호스팅·도메인
 
-## 홈페이지 제작 칼럼 (191편)
+## 홈페이지 제작 칼럼 (193편)
 
 - [칼럼 전체](https://noahhomepage.co.kr/columns/)
 - [비용·견적](https://noahhomepage.co.kr/columns/topic/cost): 제작비 구성, 견적 비교 기준
@@ -89,6 +89,8 @@
 
 ### 칼럼별 질문과 답변 (최신순)
 
+- [구글 서치콘솔에서 '현재 색인이 생성되지 않음'이 뜨면 어떻게 하나요?](https://noahhomepage.co.kr/columns/google-not-indexed) — '발견됨'은 구글이 주소만 알고 아직 읽지 않은 상태, '크롤링됨'은 읽었지만 색인을 미룬 상태입니다. 먼저 noindex·robots.txt 같은 차단이 없는지 보고, 내용과 내부 링크를 보강한 뒤 색인을 요청하고 일주일 이상 기다리세요.
+- [설 선물세트를 팔 때 무엇을 조심해야 하나요?](https://noahhomepage.co.kr/columns/seollal-gift-set-orders) — 할인 전 가격은 실제로 팔던 가격으로 적고, 선물세트 포장은 과대포장 기준에 맞춥니다. 원산지를 정확히 표시하고, 온라인 주문은 발송일과 청약철회 조건을 미리 알리며 택배 마감에 맞춘 주문 마감일을 공지하세요.
 - [동물병원 홍보는 무엇부터 해야 하나요?](https://noahhomepage.co.kr/columns/vet-clinic-marketing) — 모든 동물병원은 진찰·입원·백신 같은 주요 진료비를 병원 안과 홈페이지에 게시하고, 수술 같은 중대 진료 전에는 설명과 동의를 받아야 합니다. 그 위에 수의사·진료 과목·진료 시간을 정확히 알리는 것부터 시작하세요.
 - [사진관·스튜디오 마케팅은 무엇부터 해야 하나요?](https://noahhomepage.co.kr/columns/photo-studio-marketing) — 촬영 전에 기본 가격과 함께 원본 파일·보정·앨범·액자 같은 추가 비용을 모두 알리는 것이 먼저입니다. 샘플 사진은 손님 동의를 받아 쓰고, 여권·증명사진은 규정상 과도한 보정이 안 된다는 점도 미리 안내하세요.
 - [공방 원데이클래스 수강생은 어떻게 모으나요?](https://noahhomepage.co.kr/columns/oneday-class-marketing) — 수업마다 무엇을 만들고 몇 시간 걸리는지, 재료비 포함 가격, 최소 인원과 취소·환불 규정을 한 페이지에 정리하세요. 처음엔 클래스 플랫폼으로 손님을 만나고, 다녀간 손님에게는 홈페이지·SNS로 직접 다음 수업을 알립니다.

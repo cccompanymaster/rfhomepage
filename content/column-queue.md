@@ -101,8 +101,8 @@
 | 발행 2026-12-27 /columns/oneday-class-marketing | 공방·원데이클래스 마케팅 | 원데이클래스 | 공방마케팅, 클래스예약 | 예약·환불 규정 안내, 플랫폼 수수료 숫자는 확인된 것만 |
 | 발행 2026-12-29 /columns/photo-studio-marketing | 사진관·스튜디오 마케팅 | 사진관마케팅 | 스튜디오마케팅, 프로필사진 | 샘플 사진 초상권 동의(/columns/customer-photo-consent)·가격 공개. 보정 과장 표현 주의 |
 | 발행 2026-12-29 /columns/vet-clinic-marketing | 동물병원 마케팅과 광고 규칙 | 동물병원마케팅 | 동물병원홍보 | 수의사법 광고 제한은 두 곳 이상 확인. 대기 중인 '반려동물 미용·용품 가게' 주제와 겹치지 않게 진료 광고 관점 |
-| 대기 | 설 선물세트·명절 주문 받을 때 지킬 것 | 명절선물세트 | 설선물, 선물세트판매 | 정가 부풀리기(/columns/discount-event-ad-rules)·택배 마감 안내(/columns/holiday-closure-notice) 연결. 식품 표시·배송 기준은 확인된 것만 |
-| 대기 | 구글에 페이지가 색인되지 않을 때 — 서치콘솔 상태별 대처 | 색인안됨 | 크롤링됨-색인안됨, 발견됨-현재색인안됨 | /columns/search-console·sitemap-submit 과 겹치지 않게 '미색인 상태 해석'. 구글 공식 도움말 기준 |
+| 발행 2026-12-29 /columns/seollal-gift-set-orders | 설 선물세트·명절 주문 받을 때 지킬 것 | 명절선물세트 | 설선물, 선물세트판매 | 정가 부풀리기(/columns/discount-event-ad-rules)·택배 마감 안내(/columns/holiday-closure-notice) 연결. 식품 표시·배송 기준은 확인된 것만 |
+| 발행 2026-12-29 /columns/google-not-indexed | 구글에 페이지가 색인되지 않을 때 — 서치콘솔 상태별 대처 | 색인안됨 | 크롤링됨-색인안됨, 발견됨-현재색인안됨 | /columns/search-console·sitemap-submit 과 겹치지 않게 '미색인 상태 해석'. 구글 공식 도움말 기준 |
 | 대기 | 홈페이지 검색 유입이 갑자기 줄었을 때 — 원인 찾는 순서 | 유입감소 | 트래픽급감, 검색유입감소 | /columns/ranking-problems(처음부터 안 오름)·no-inquiries-checklist 와 겹치지 않게 '갑자기 줄었을 때'. 구글 업데이트 날짜는 공식 발표로 확인 |
 | 대기 | 가게 정보 구조화 데이터(LocalBusiness), 무엇이 되고 무엇은 안 되나 | 구조화데이터 | 스키마마크업, LocalBusiness | /columns/faq-page(FAQ 리치 결과 종료)와 연결. 구글 지원 범위는 공식 문서로 확인. 노출 약속 금지 |
 | 대기 | 홈페이지 AI 상담 챗봇, 작은 가게에 필요할까 | AI챗봇 | 챗봇상담, 홈페이지챗봇 | 잘못된 답변 책임·개인정보·요금은 확인된 것만. 상담 대체·매출 효과 약속 금지 |
