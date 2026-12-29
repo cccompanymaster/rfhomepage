@@ -99,8 +99,8 @@
 | 발행 2026-12-26 /columns/delivery-app-management | 배달앱 가게 정보·리뷰 관리 기본 | 배달앱마케팅 | 배민, 쿠팡이츠, 배달앱리뷰 | 수수료·광고비 숫자는 두 곳 이상 확인된 것만. /columns/restaurant-marketing-start·bad-review-response 와 연결 |
 | 발행 2026-12-27 /columns/nail-lash-shop-marketing | 네일·속눈썹 샵 마케팅, 무엇부터 할까 | 네일샵마케팅 | 속눈썹연장마케팅, 뷰티샵홍보 | /columns/hair-salon-marketing·skincare-shop 과 겹치지 않게. 시술 사진 동의는 /columns/customer-photo-consent 연결 |
 | 발행 2026-12-27 /columns/oneday-class-marketing | 공방·원데이클래스 마케팅 | 원데이클래스 | 공방마케팅, 클래스예약 | 예약·환불 규정 안내, 플랫폼 수수료 숫자는 확인된 것만 |
-| 대기 | 사진관·스튜디오 마케팅 | 사진관마케팅 | 스튜디오마케팅, 프로필사진 | 샘플 사진 초상권 동의(/columns/customer-photo-consent)·가격 공개. 보정 과장 표현 주의 |
-| 대기 | 동물병원 마케팅과 광고 규칙 | 동물병원마케팅 | 동물병원홍보 | 수의사법 광고 제한은 두 곳 이상 확인. 대기 중인 '반려동물 미용·용품 가게' 주제와 겹치지 않게 진료 광고 관점 |
+| 발행 2026-12-29 /columns/photo-studio-marketing | 사진관·스튜디오 마케팅 | 사진관마케팅 | 스튜디오마케팅, 프로필사진 | 샘플 사진 초상권 동의(/columns/customer-photo-consent)·가격 공개. 보정 과장 표현 주의 |
+| 발행 2026-12-29 /columns/vet-clinic-marketing | 동물병원 마케팅과 광고 규칙 | 동물병원마케팅 | 동물병원홍보 | 수의사법 광고 제한은 두 곳 이상 확인. 대기 중인 '반려동물 미용·용품 가게' 주제와 겹치지 않게 진료 광고 관점 |
 | 대기 | 설 선물세트·명절 주문 받을 때 지킬 것 | 명절선물세트 | 설선물, 선물세트판매 | 정가 부풀리기(/columns/discount-event-ad-rules)·택배 마감 안내(/columns/holiday-closure-notice) 연결. 식품 표시·배송 기준은 확인된 것만 |
 | 대기 | 구글에 페이지가 색인되지 않을 때 — 서치콘솔 상태별 대처 | 색인안됨 | 크롤링됨-색인안됨, 발견됨-현재색인안됨 | /columns/search-console·sitemap-submit 과 겹치지 않게 '미색인 상태 해석'. 구글 공식 도움말 기준 |
 | 대기 | 홈페이지 검색 유입이 갑자기 줄었을 때 — 원인 찾는 순서 | 유입감소 | 트래픽급감, 검색유입감소 | /columns/ranking-problems(처음부터 안 오름)·no-inquiries-checklist 와 겹치지 않게 '갑자기 줄었을 때'. 구글 업데이트 날짜는 공식 발표로 확인 |

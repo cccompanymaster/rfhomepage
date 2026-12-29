@@ -7,7 +7,23 @@
     <atom:link href="https://noahhomepage.co.kr/columns/feed.xml" rel="self" type="application/rss+xml" />
     <description>홈페이지 제작 비용·업종별 제작·SEO·운영까지 정리한 칼럼</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 27 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>사진관·스튜디오 마케팅 — 추가 비용 공개, 원본 파일 안내, 샘플 사진 동의, 보정의 선</title>
+      <link>https://noahhomepage.co.kr/columns/photo-studio-marketing</link>
+      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/photo-studio-marketing</guid>
+      <description>사진관·스튜디오가 손님을 모을 때 지킬 것을 정리했습니다. 원본 파일·보정·앨범·액자 같은 추가 비용을 촬영 전에 알리는 법, 사진 저작권과 원본 파일 계약, 샘플 사진 동의와 도용 금지, 여권·증명사진 보정 규정, 채널별 운영과 광고 문구까지.</description>
+      <category>온라인 마케팅</category>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>동물병원 마케팅과 광고 규칙 — 진료비 게시, 설명·동의, 광고 문구, 채널 운영</title>
+      <link>https://noahhomepage.co.kr/columns/vet-clinic-marketing</link>
+      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/vet-clinic-marketing</guid>
+      <description>동물병원이 홍보할 때 먼저 지킬 규칙을 정리했습니다. 2024년부터 모든 동물병원에 적용된 진료비 게시 의무와 게시 위치, 수술 같은 중대 진료 전 설명·동의와 비용 고지, 광고 문구의 선과 논의 중인 법안, 지도 앱·홈페이지·SNS 운영까지.</description>
+      <category>온라인 마케팅</category>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>네일·속눈썹 샵 마케팅, 무엇부터 할까 — 영업 신고, 포트폴리오, 예약, 지킬 선</title>
       <link>https://noahhomepage.co.kr/columns/nail-lash-shop-marketing</link>
@@ -311,22 +327,6 @@
       <description>카카오톡 채널을 단골 관리에 쓰는 법을 정리했습니다. 일반 채널과 비즈니스 채널의 차이, 친구 모으는 법, 1:1 채팅 운영, 정보성 알림톡과 광고성 메시지의 차이, 광고 메시지를 보낼 때 지킬 수신 동의·(광고) 표시·야간 발송 규칙까지.</description>
       <category>온라인 마케팅</category>
       <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>홈페이지 문의 폼 스팸, 막는 법 — 손님 문의는 살리고 봇만 거르는 순서</title>
-      <link>https://noahhomepage.co.kr/columns/contact-form-spam</link>
-      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/contact-form-spam</guid>
-      <description>홈페이지 상담·문의 폼에 쌓이는 스팸을 줄이는 방법을 정리했습니다. 숨김 칸(허니팟), 제출 시간 확인, 캡차(Turnstile·reCAPTCHA), 서버 쪽 확인과 필터, 막다가 진짜 손님을 놓치지 않는 법까지.</description>
-      <category>운영·유지보수</category>
-      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>카카오맵에 가게 등록하는 법 — 매장관리로 직접 올리고 정보 지키기</title>
-      <link>https://noahhomepage.co.kr/columns/kakao-map-register</link>
-      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/kakao-map-register</guid>
-      <description>카카오맵에 가게를 등록하고 관리하는 법을 정리했습니다. 카카오비즈니스 매장관리로 직접 등록하는 흐름, 등록 뒤 챙길 영업시간·후기 답글·소식, 네이버 플레이스·구글 비즈니스 프로필과 정보를 똑같이 맞추는 법까지.</description>
-      <category>SEO·검색노출</category>
-      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>

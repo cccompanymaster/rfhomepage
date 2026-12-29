@@ -1149,6 +1149,18 @@
       "kw": "원데이클래스 마케팅",
       "slug": "oneday-class-marketing",
       "cluster": "marketing"
+    },
+    {
+      "n": 190,
+      "kw": "사진관 마케팅",
+      "slug": "photo-studio-marketing",
+      "cluster": "marketing"
+    },
+    {
+      "n": 191,
+      "kw": "동물병원 마케팅",
+      "slug": "vet-clinic-marketing",
+      "cluster": "marketing"
     }
   ]
 }
