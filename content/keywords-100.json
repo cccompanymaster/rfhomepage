@@ -1173,6 +1173,18 @@
       "kw": "구글 색인 안됨",
       "slug": "google-not-indexed",
       "cluster": "seo"
+    },
+    {
+      "n": 194,
+      "kw": "검색 유입 감소",
+      "slug": "search-traffic-drop",
+      "cluster": "seo"
+    },
+    {
+      "n": 195,
+      "kw": "LocalBusiness 구조화 데이터",
+      "slug": "localbusiness-schema",
+      "cluster": "seo"
     }
   ]
 }

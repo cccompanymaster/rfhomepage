@@ -103,8 +103,8 @@
 | 발행 2026-12-29 /columns/vet-clinic-marketing | 동물병원 마케팅과 광고 규칙 | 동물병원마케팅 | 동물병원홍보 | 수의사법 광고 제한은 두 곳 이상 확인. 대기 중인 '반려동물 미용·용품 가게' 주제와 겹치지 않게 진료 광고 관점 |
 | 발행 2026-12-29 /columns/seollal-gift-set-orders | 설 선물세트·명절 주문 받을 때 지킬 것 | 명절선물세트 | 설선물, 선물세트판매 | 정가 부풀리기(/columns/discount-event-ad-rules)·택배 마감 안내(/columns/holiday-closure-notice) 연결. 식품 표시·배송 기준은 확인된 것만 |
 | 발행 2026-12-29 /columns/google-not-indexed | 구글에 페이지가 색인되지 않을 때 — 서치콘솔 상태별 대처 | 색인안됨 | 크롤링됨-색인안됨, 발견됨-현재색인안됨 | /columns/search-console·sitemap-submit 과 겹치지 않게 '미색인 상태 해석'. 구글 공식 도움말 기준 |
-| 대기 | 홈페이지 검색 유입이 갑자기 줄었을 때 — 원인 찾는 순서 | 유입감소 | 트래픽급감, 검색유입감소 | /columns/ranking-problems(처음부터 안 오름)·no-inquiries-checklist 와 겹치지 않게 '갑자기 줄었을 때'. 구글 업데이트 날짜는 공식 발표로 확인 |
-| 대기 | 가게 정보 구조화 데이터(LocalBusiness), 무엇이 되고 무엇은 안 되나 | 구조화데이터 | 스키마마크업, LocalBusiness | /columns/faq-page(FAQ 리치 결과 종료)와 연결. 구글 지원 범위는 공식 문서로 확인. 노출 약속 금지 |
+| 발행 2026-12-30 /columns/search-traffic-drop | 홈페이지 검색 유입이 갑자기 줄었을 때 — 원인 찾는 순서 | 유입감소 | 트래픽급감, 검색유입감소 | /columns/ranking-problems(처음부터 안 오름)·no-inquiries-checklist 와 겹치지 않게 '갑자기 줄었을 때'. 구글 업데이트 날짜는 공식 발표로 확인 |
+| 발행 2026-12-30 /columns/localbusiness-schema | 가게 정보 구조화 데이터(LocalBusiness), 무엇이 되고 무엇은 안 되나 | 구조화데이터 | 스키마마크업, LocalBusiness | /columns/faq-page(FAQ 리치 결과 종료)와 연결. 구글 지원 범위는 공식 문서로 확인. 노출 약속 금지 |
 | 대기 | 홈페이지 AI 상담 챗봇, 작은 가게에 필요할까 | AI챗봇 | 챗봇상담, 홈페이지챗봇 | 잘못된 답변 책임·개인정보·요금은 확인된 것만. 상담 대체·매출 효과 약속 금지 |
 | 대기 | AI로 홈페이지·블로그 글 쓸 때 — 구글 기준과 검수 | AI글쓰기 | AI콘텐츠, 챗GPT글쓰기 | 구글의 생성형 AI 콘텐츠 안내·대량 생성 스팸 정책 기준. /columns/ai-image·ai-search-visibility 와 겹치지 않게 '글 쓰는 쪽' |
 | 대기 | 예약 노쇼, 예약금·위약금 어디까지 받을 수 있나 | 노쇼 | 예약금, 위약금 | 소비자분쟁해결기준(외식업 등) 기준은 두 곳 이상 확인. 업종별 차이 |
