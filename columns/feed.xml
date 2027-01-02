@@ -7,7 +7,23 @@
     <atom:link href="https://noahhomepage.co.kr/columns/feed.xml" rel="self" type="application/rss+xml" />
     <description>홈페이지 제작 비용·업종별 제작·SEO·운영까지 정리한 칼럼</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>작은 가게에 AI 상담 챗봇이 필요할까? 주차 문의와 예약 문의로 판단하는 법</title>
+      <link>https://noahhomepage.co.kr/columns/small-shop-ai-chatbot</link>
+      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/small-shop-ai-chatbot</guid>
+      <description>주차, 예약 변경, 환불 문의를 예로 들어 FAQ만으로 충분한 가게와 AI 챗봇을 시험할 만한 가게를 구분합니다. 상담원에게 넘길 문구와 휴대폰에서 확인할 항목도 담았습니다.</description>
+      <category>운영·유지보수</category>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>AI로 쓴 홈페이지·블로그 글, 구글 기준에 맞춰 어디부터 고칠까?</title>
+      <link>https://noahhomepage.co.kr/columns/ai-writing-editor-checklist</link>
+      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/ai-writing-editor-checklist</guid>
+      <description>AI 사용 여부보다 손님이 믿고 쓸 수 있는 답인지부터 봅니다. 가상의 사진관 원고를 예로 들어 초안의 과장, 메타 설명, 반복 글을 걸러내는 발행 전 검수표를 제공합니다.</description>
+      <category>SEO·검색노출</category>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>홈페이지 검색 유입이 갑자기 줄었을 때 — 원인 찾는 순서</title>
       <link>https://noahhomepage.co.kr/columns/search-traffic-drop</link>
@@ -311,22 +327,6 @@
       <description>필라테스·요가·헬스장 마케팅을 시작하는 순서를 정리했습니다. 손님이 등록 전에 확인하는 것, 체험 수업으로 이어지는 채널별 할 일, 장기 할인과 환불 기준(위약금 10%), 2026년 요가·필라테스 표준약관, 광고 문구에서 조심할 것까지.</description>
       <category>온라인 마케팅</category>
       <pubDate>Sat, 12 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>구글 리뷰, 정직하게 늘리고 답하는 법 — 요청 링크·QR, 금지된 방식, 답글</title>
-      <link>https://noahhomepage.co.kr/columns/google-reviews-honest</link>
-      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/google-reviews-honest</guid>
-      <description>구글 지도 리뷰를 정직하게 늘리고 답하는 법을 정리했습니다. 리뷰 요청 링크·QR 만드는 곳, 구글이 금지하는 방식(대가 리뷰·직원 리뷰·나쁜 리뷰 삭제 대가), 위반 시 제재, 좋은 답글과 나쁜 리뷰 대응까지.</description>
-      <category>온라인 마케팅</category>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>미용실 마케팅, 무엇부터 할까 — 예약·스타일 사진·재방문, 그리고 가격 표시</title>
-      <link>https://noahhomepage.co.kr/columns/hair-salon-marketing</link>
-      <guid isPermaLink="true">https://noahhomepage.co.kr/columns/hair-salon-marketing</guid>
-      <description>미용실 마케팅을 시작하는 순서를 정리했습니다. 네이버 예약과 디자이너 지명, 인스타그램 스타일 사진과 손님 동의, 리뷰, 재방문 알림, 그리고 마케팅보다 먼저 지킬 최종 가격 표시(66㎡ 이상 옥외 요금표)까지.</description>
-      <category>온라인 마케팅</category>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>

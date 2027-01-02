@@ -1185,6 +1185,18 @@
       "kw": "LocalBusiness 구조화 데이터",
       "slug": "localbusiness-schema",
       "cluster": "seo"
+    },
+    {
+      "n": 196,
+      "kw": "AI챗봇",
+      "slug": "small-shop-ai-chatbot",
+      "cluster": "ops"
+    },
+    {
+      "n": 197,
+      "kw": "AI글쓰기",
+      "slug": "ai-writing-editor-checklist",
+      "cluster": "seo"
     }
   ]
 }
